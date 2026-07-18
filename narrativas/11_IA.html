@@ -624,7 +624,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Deep Blue&nbsp;<span class="chain-person">— IBM</span></h3>
       </div>
       <div class="chain-body"><p><strong>IBM Deep Blue</strong> vence a <strong>Garry Kasparov</strong> en un match de 6 partidas (Filadelfia, mayo 1997): 3.5–2.5. El equipo lo componen <strong>Feng-hsiung Hsu</strong>, <strong>Murray Campbell</strong> y <strong>Joe Hoane</strong>, entre otros. Deep Blue evalúa 200 millones de posiciones por segundo con hardware dedicado.</p><p>No aprende. Busca con fuerza bruta + función de evaluación heurística ajustada por gran maestros. Es IA simbólica llevada al límite. Kasparov acusa a IBM de trampa; IBM rechaza su petición de revisar los logs. La polémica dura décadas.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> AlphaGo (2016) como comparación · <strong>Depende de:</strong> <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> AlphaGo (2016) como comparación · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
     </div>
     <div class="chain-item" id="1998-lenet-5-yann-lecun">
       <div class="chain-head">
@@ -687,7 +687,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">AlphaGo&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
       <div class="chain-body"><p><strong>DeepMind</strong> (Demis Hassabis, David Silver y equipo) vence a <strong>Lee Sedol</strong> en Go: 4–1 (Seúl, marzo 2016). Go tiene más posiciones que átomos en el universo observable. La fuerza bruta no alcanza.</p><p>AlphaGo combina redes de política (qué jugada hacer), redes de valor (qué tan buena es una posición) y MCTS (Monte Carlo Tree Search). El entrenamiento: primero aprendizaje supervisado con 160.000 partidas humanas, luego reinforcement learning contra sí mismo.</p><p>La jugada 37 del partido 2 — un movimiento que ningún humano habría jugado, que resultó ganador — es el momento en que el mundo comprende que el sistema no imita humanos; los supera.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Algoritmos agénticos (2024) · <strong>Depende de:</strong> AlexNet (2012), <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Algoritmos agénticos (2024) · <strong>Depende de:</strong> AlexNet (2012), <a href="02_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
     </div>
     <div class="chain-item" id="2017-transformer-vaswani-et-al">
       <div class="chain-head">
@@ -1196,21 +1196,21 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2006-cuda">12_PARALELISMO#2006 · CUDA</a> → hace viable entrenar AlexNet en 2012</li>
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2017-tensor-cores">12_PARALELISMO#2017 · Tensor Cores</a> → hardware para entrenar Transformers</li>
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#tpu-v1">12_PARALELISMO#TPU v1</a> → habilita escalar modelos de Google a partir de 2016</li>
-      <li><span class="arrow">↗</span>De <a href="07_SOFTWARE.html#1958-lisp">07_SOFTWARE#1958 · LISP</a> → lengua franca de la IA simbólica, sustrato de sistemas expertos</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a> → lógica de búsqueda en árbol usada por Deep Blue y AlphaGo</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#2017-attention">15_ALGORITMOS#2017 · Attention</a> → algoritmo base del Transformer</li>
+      <li><span class="arrow">↗</span>De <a href="05_SOFTWARE.html#1958-lisp">07_SOFTWARE#1958 · LISP</a> → lengua franca de la IA simbólica, sustrato de sistemas expertos</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a> → lógica de búsqueda en árbol usada por Deep Blue y AlphaGo</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#2017-attention">15_ALGORITMOS#2017 · Attention</a> → algoritmo base del Transformer</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
       <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#tpu-v5p">12_PARALELISMO#TPU v5p</a> (diseño de hardware específico)</li>
       <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#etched-sohu">12_PARALELISMO#Etched Sohu</a> (ASIC dedicado a Transformers)</li>
-      <li><span class="arrow">↘</span>De ChatGPT (2022) → habilita <a href="09_DATOS.html#mcp-protocol">09_DATOS#MCP Protocol</a> (estándar agente↔datos)</li>
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="14_SIMULACION.html#world-models-sora">14_SIMULACION#World Models/Sora</a> (modelos generativos físicos)</li>
-      <li><span class="arrow">↘</span>De AlphaFold 2 (2021) → habilita <a href="14_SIMULACION.html#foundation-simulation">14_SIMULACION#Foundation Simulation</a></li>
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="10_ROBOTICA.html#humanoides-comerciales">10_ROBOTICA#Humanoides comerciales</a></li>
-      <li><span class="arrow">↘</span>De Claude Opus 4.7 (2026) → habilita <a href="09_DATOS.html#agentic-memory">09_DATOS#Agentic Memory</a></li>
+      <li><span class="arrow">↘</span>De ChatGPT (2022) → habilita <a href="10_DATA.html#mcp-protocol">09_DATOS#MCP Protocol</a> (estándar agente↔datos)</li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="15_SIMULACION.html#world-models-sora">14_SIMULACION#World Models/Sora</a> (modelos generativos físicos)</li>
+      <li><span class="arrow">↘</span>De AlphaFold 2 (2021) → habilita <a href="15_SIMULACION.html#foundation-simulation">14_SIMULACION#Foundation Simulation</a></li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="08_ROBOTICA.html#humanoides-comerciales">10_ROBOTICA#Humanoides comerciales</a></li>
+      <li><span class="arrow">↘</span>De Claude Opus 4.7 (2026) → habilita <a href="10_DATA.html#agentic-memory">09_DATOS#Agentic Memory</a></li>
       <li><span class="arrow">↘</span>De Backpropagation (1986) → Nobel 2024 como reconocimiento institucional</li>
-      <li><span class="arrow">↘</span>De AlexNet (2012) → habilita <a href="14_SIMULACION.html#alphafold-1">14_SIMULACION#AlphaFold 1</a> como primer demo científica</li>
+      <li><span class="arrow">↘</span>De AlexNet (2012) → habilita <a href="15_SIMULACION.html#alphafold-1">14_SIMULACION#AlphaFold 1</a> como primer demo científica</li>
     </ul>
   </section>
 
@@ -1222,7 +1222,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <ul class="next-list">
       <li>Si te interesa cómo el hardware aceleró el deep learning → <a href="12_PARALELISMO.html">12_PARALELISMO</a></li>
-      <li>Si quieres seguir la rama robótica y física → <a href="14_SIMULACION.html">14_SIMULACION</a></li>
+      <li>Si quieres seguir la rama robótica y física → <a href="15_SIMULACION.html">14_SIMULACION</a></li>
       <li>Si te interesa el límite cuántico de lo que computan las máquinas → <a href="13_CUANTICA.html">13_CUANTICA</a></li>
     </ul>
   </section>

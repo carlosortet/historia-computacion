@@ -642,7 +642,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Estimación ruptura RSA&nbsp;<span class="chain-person">— Gidney, Ekerå</span></h3>
       </div>
       <div class="chain-body"><p><strong>Craig Gidney</strong> (Google) y <strong>Martin Ekerå</strong> (Royal Institute of Technology, KTH) publican en 2019 la estimación de recursos para romper RSA-2048: ~20 millones de qubits físicos en 8 horas. Optimizaciones de Gidney (2024) reducen la estimación a ~1.300 qubits lógicos × 1 semana de cómputo.</p><p>La traducción práctica: con los chips actuales (Willow demuestra qubits lógicos pero a pequeña escala, Heron sin qubits lógicos demostrados en número suficiente), la amenaza efectiva a RSA está a más de una década. Pero "harvest now, decrypt later" es la amenaza real: adversarios pueden capturar tráfico cifrado hoy y descifrarlo cuando tengan el hardware. Esto justifica migrar a criptografía post-cuántica (PQC, NIST ha estandarizado las primeras primitivas en 2024) antes de que el hardware madure.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> urgencia migración a PQC · <strong>Depende de:</strong> Algoritmo de Shor (1994), RSA <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> urgencia migración a PQC · <strong>Depende de:</strong> Algoritmo de Shor (1994), RSA <a href="02_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a></div>
     </div>
     <div class="chain-item" id="2025-ms-majorana-1-microsoft">
       <div class="chain-head">
@@ -796,15 +796,15 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
       <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1931-incompletitud">01_LOGICA#1931 · Incompletitud</a> → Gödel y la indecidibilidad inspiran la búsqueda de los límites de la computación, contexto del que surge la computación cuántica</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1971-cook-levin">15_ALGORITMOS#1971 · Cook-Levin</a> → la frontera NP justifica buscar ventaja cuántica en problemas intratables</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> → RSA es el cifrado que Shor amenaza, justificando la financiación del campo</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1971-cook-levin">15_ALGORITMOS#1971 · Cook-Levin</a> → la frontera NP justifica buscar ventaja cuántica en problemas intratables</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> → RSA es el cifrado que Shor amenaza, justificando la financiación del campo</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↘</span>De Algoritmo de Shor (1994) → amenaza directa a <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> (cripto clásica)</li>
+      <li><span class="arrow">↘</span>De Algoritmo de Shor (1994) → amenaza directa a <a href="02_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> (cripto clásica)</li>
       <li><span class="arrow">↘</span>De Feynman (1982) → paralelo conceptual con <a href="15_SIMULACION.html#1947-monte-carlo">15_SIMULACION#1947 · Monte Carlo</a> (ambos atacan simulación física)</li>
       <li><span class="arrow">↘</span>De Sycamore/Willow → presión sobre <a href="14_SUPERCOMPUTACION.html">14_SUPERCOMPUTACION</a> para mantener relevancia en benchmarks</li>
-      <li><span class="arrow">↘</span>De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a <a href="09_DATOS.html#pgvector-iceberg">09_DATOS#pgvector+Iceberg</a> y toda la seguridad de datos</li>
+      <li><span class="arrow">↘</span>De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a <a href="10_DATA.html#pgvector-iceberg">09_DATOS#pgvector+Iceberg</a> y toda la seguridad de datos</li>
     </ul>
   </section>
 

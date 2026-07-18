@@ -552,7 +552,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Unimate&nbsp;<span class="chain-person">— George Devol, Joseph Engelberger</span></h3>
       </div>
       <div class="chain-body"><p><strong>George Devol</strong> patenta el concepto en 1954; <strong>Joseph Engelberger</strong> (llamado "padre de la robótica industrial") negocia la implementación con General Motors. Unimate se instala en la planta de GM en Ewing Township, New Jersey, en 1961: manipula piezas metálicas calientes (die castings) en la línea de montaje, una tarea peligrosa para humanos.</p><p>El robot pesa 1.800 kg, tiene 6 grados de libertad hidráulicos y sigue instrucciones almacenadas en un tambor magnético. Sin sensores de visión, sin IA: pura programación de trayectoria. Las fábricas de automóviles de GM, Ford y Chrysler lo adoptan en los años 60 y 70. Es la fundación de 60 años de robótica industrial.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> · <strong>Depende de:</strong> <a href="02_ARQ.html#1948-aut-matas-autoreplicantes">02_ARQ#1948 · Autómatas autoreplicantes</a> (paralelo conceptual: la idea de máquinas que se replican en fábricas)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> · <strong>Depende de:</strong> <a href="03_ARQUITECTURA.html#1948-aut-matas-autoreplicantes">02_ARQ#1948 · Autómatas autoreplicantes</a> (paralelo conceptual: la idea de máquinas que se replican en fábricas)</div>
     </div>
     <div class="chain-item" id="1972-shakey-sri-charles-rosen-nils-nilsson-bertram-raphael">
       <div class="chain-head">
@@ -561,7 +561,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Shakey · SRI&nbsp;<span class="chain-person">— Charles Rosen, Nils Nilsson, Bertram Raphael</span></h3>
       </div>
       <div class="chain-body"><p><strong>SRI International</strong> construye Shakey entre 1966 y 1972. El equipo, liderado por <strong>Charles Rosen</strong> y con contribuciones de <strong>Nils Nilsson</strong> y <strong>Bertram Raphael</strong>, combina por primera vez tres capacidades en un solo sistema: visión por computador (cámara de TV), planificación simbólica (planificador STRIPS — Stanford Research Institute Problem Solver) y movimiento físico autónomo.</p><p>Shakey se mueve a ~1 m/min, tarda minutos en planificar cada acción y solo opera en un entorno de bloques simples. Pero demuestra que un robot puede razonar sobre su entorno antes de actuar. STRIPS influye en toda la planificación en IA durante décadas. El nombre viene del temblor que producían sus motores.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> (paralelo) · <strong>Depende de:</strong> <a href="03_IA.html#1958-perceptr-n">03_IA#1958 · Perceptrón</a> (el conexionismo temprano habilita la visión)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> (paralelo) · <strong>Depende de:</strong> <a href="11_IA.html#1958-perceptr-n">03_IA#1958 · Perceptrón</a> (el conexionismo temprano habilita la visión)</div>
     </div>
     <div class="chain-item" id="1978-puma-600-victor-scheinman-unimation">
       <div class="chain-head">
@@ -606,7 +606,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Humanoides comerciales&nbsp;<span class="chain-person">— múltiples empresas</span></h3>
       </div>
       <div class="chain-body"><p>Primera ola comercial de robots humanoides: <strong>Figure 01</strong> (Figure AI, Brett Adcock), <strong>Tesla Optimus Gen 2</strong> (Elon Musk, liderazgo de ingeniería por <strong>Milan Kovac</strong>), <strong>1X NEO</strong> (Halodi Robotics, Norway), <strong>Apptronik Apollo</strong> (Jeff Cardenas, University of Texas), <strong>Unitree H1</strong> (Wang Xingxing, China).</p><p>El habilitador común: servomotores eléctricos económicos (costes caídos 10× en una década por la industria de los drones y los VEs) más modelos de lenguaje grandes que permiten razonamiento de sentido común. Amazon contrata 750 robots Figure para sus almacenes en 2024. BMW integra Figure en su planta de Spartanburg, Carolina del Sur.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <strong>Depende de:</strong> <a href="03_IA.html#2017-transformer">03_IA#2017 · Transformer</a> · <a href="07_MICRO_PC.html#2012-raspberry-pi">07_MICRO_PC#2012 · Raspberry Pi</a> (hardware barato como puente)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <strong>Depende de:</strong> <a href="11_IA.html#2017-transformer">03_IA#2017 · Transformer</a> · <a href="07_MICRO_PC.html#2012-raspberry-pi">07_MICRO_PC#2012 · Raspberry Pi</a> (hardware barato como puente)</div>
     </div>
     <div class="chain-item" id="2024-robot-foundation-models-sergey-levine-equipo-physical-intelligence">
       <div class="chain-head">
@@ -615,7 +615,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Robot Foundation Models&nbsp;<span class="chain-person">— Sergey Levine, equipo Physical Intelligence</span></h3>
       </div>
       <div class="chain-body"><p>Los modelos VLA (Vision-Language-Action) se materializan en 2023-2024. Hitos: - <strong>Google RT-2</strong> (julio 2023): primer modelo que combina lenguaje + visión + acción. - <strong>Open X-Embodiment / RT-X</strong> (octubre 2023): dataset de 22 robots diferentes con 527 skills. - <strong>OpenVLA</strong> (junio 2024, <strong>Moo Jin Kim</strong> et al., Stanford): modelo open source VLA. - <strong>π0</strong> de Physical Intelligence (31 octubre 2024, <strong>Sergey Levine</strong> + <strong>Chelsea Finn</strong> + equipo): primer modelo generalista multi-tarea entrenado en datasets cross-embodiment. Maneja doblar ropa, cargar lavavajillas, montar cajas.</p><p>La robótica deja de programarse tarea a tarea. Un modelo único maneja miles de tareas en distintas plataformas físicas.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2027-robot-fm-cross-embodiment-esp">#2027 · Robot FM cross-embodiment (esp.)</a> · <strong>Depende de:</strong> <a href="03_IA.html#2017-transformer">03_IA#2017 · Transformer</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2027-robot-fm-cross-embodiment-esp">#2027 · Robot FM cross-embodiment (esp.)</a> · <strong>Depende de:</strong> <a href="11_IA.html#2017-transformer">03_IA#2017 · Transformer</a></div>
     </div>
     <div class="chain-item" id="2027-robot-fm-cross-embodiment-esp-expectativa-industria">
       <div class="chain-head">
@@ -624,7 +624,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Robot FM cross-embodiment (esp.)&nbsp;<span class="chain-person">— expectativa industria</span></h3>
       </div>
       <div class="chain-body"><p>Próxima frontera esperada: modelos VLA verdaderamente generalistas que transfieren entre plataformas físicas radicalmente distintas (humanoide, brazo industrial, dron, vehículo) sin fine-tuning. Los candidatos son los sucesores de π0 (π2/π3), RT-3 y sucesores de OpenVLA escalando a billion+ trayectorias de entrenamiento.</p><p>El paralelismo con los LLMs es explícito en la industria: un único modelo de lenguaje entiende inglés, francés y código; un único modelo robótico debería entender Spot, Figure y un brazo KUKA.</p></div>
-      <div class="chain-rel"><strong>Depende de:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <a href="03_IA.html#2025-nvidia-cosmos-genesis-2">03_IA#2025 · NVIDIA Cosmos · Genesis 2</a> (simulación sintética de datos de entrenamiento) · <a href="03_IA.html#2026-claude-opus-4-7-1m">03_IA#2026 · Claude Opus 4.7 · 1M</a> (razonamiento de alto nivel para planificación)</div>
+      <div class="chain-rel"><strong>Depende de:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <a href="11_IA.html#2025-nvidia-cosmos-genesis-2">03_IA#2025 · NVIDIA Cosmos · Genesis 2</a> (simulación sintética de datos de entrenamiento) · <a href="11_IA.html#2026-claude-opus-4-7-1m">03_IA#2026 · Claude Opus 4.7 · 1M</a> (razonamiento de alto nivel para planificación)</div>
     </div>
   </section>
 
@@ -768,12 +768,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↗</span>De <a href="03_IA.html#1958-perceptr-n">03_IA#1958 · Perceptrón</a> → habilita Shakey (visión temprana y razonamiento conexionista)</li>
-      <li><span class="arrow">↗</span>De <a href="02_ARQ.html#1948-aut-matas-autoreplicantes">02_ARQ#1948 · Autómatas autoreplicantes</a> → paralelo conceptual con Unimate (máquinas que replican tareas humanas en fábricas)</li>
-      <li><span class="arrow">↗</span>De <a href="03_IA.html#2017-transformer">03_IA#2017 · Transformer</a> → habilita Humanoides comerciales y Robot Foundation Models (el LLM como cerebro del robot)</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#1958-perceptr-n">03_IA#1958 · Perceptrón</a> → habilita Shakey (visión temprana y razonamiento conexionista)</li>
+      <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1948-aut-matas-autoreplicantes">02_ARQ#1948 · Autómatas autoreplicantes</a> → paralelo conceptual con Unimate (máquinas que replican tareas humanas en fábricas)</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#2017-transformer">03_IA#2017 · Transformer</a> → habilita Humanoides comerciales y Robot Foundation Models (el LLM como cerebro del robot)</li>
       <li><span class="arrow">↗</span>De <a href="07_MICRO_PC.html#2012-raspberry-pi">07_MICRO_PC#2012 · Raspberry Pi</a> → habilita Humanoides comerciales (hardware barato como puente para prototipado)</li>
-      <li><span class="arrow">↗</span>De <a href="10_SIM.html#2025-nvidia-cosmos-genesis-2">10_SIM#2025 · NVIDIA Cosmos · Genesis 2</a> → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)</li>
-      <li><span class="arrow">↗</span>De <a href="03_IA.html#2026-claude-opus-4-7-1m">03_IA#2026 · Claude Opus 4.7 · 1M</a> → habilita Robot FM cross-embodiment (razonamiento de alto nivel)</li>
+      <li><span class="arrow">↗</span>De <a href="15_SIMULACION.html#2025-nvidia-cosmos-genesis-2">10_SIM#2025 · NVIDIA Cosmos · Genesis 2</a> → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#2026-claude-opus-4-7-1m">03_IA#2026 · Claude Opus 4.7 · 1M</a> → habilita Robot FM cross-embodiment (razonamiento de alto nivel)</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
@@ -788,8 +788,8 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <hr class="section-rule">
     <ul class="next-list">
-      <li>Si te interesa la IA que hace razonar a los robots → <a href="03_IA.html">03_IA</a></li>
-      <li>Si quieres ver los entornos de simulación donde se entrenan → <a href="10_SIM.html">10_SIM</a></li>
+      <li>Si te interesa la IA que hace razonar a los robots → <a href="11_IA.html">03_IA</a></li>
+      <li>Si quieres ver los entornos de simulación donde se entrenan → <a href="15_SIMULACION.html">10_SIM</a></li>
       <li>Si te interesa el hardware de bajo coste que democratiza la robótica → <a href="07_MICRO_PC.html">07_MICRO_PC</a></li>
     </ul>
   </section>

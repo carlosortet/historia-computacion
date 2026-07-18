@@ -561,7 +561,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Weather (ENIAC)&nbsp;<span class="chain-person">— Charney, Fjørtoft, von Neumann</span></h3>
       </div>
       <div class="chain-body"><p><strong>Jules Charney</strong> (MIT), <strong>Ragnar Fjørtoft</strong> (meteorólogo noruego) y <strong>John von Neumann</strong> ejecutan la primera predicción meteorológica numérica en ENIAC (abril 1950, Princeton). Calculan un pronóstico de 24 horas para Norteamérica usando ecuaciones de cuasi-geostrofía simplificadas. El cálculo tarda 24 horas — el mismo tiempo que predice.</p><p>En 1955, la <strong>Joint Numerical Weather Prediction Unit</strong> (USAF + USNavy + USWB) ya produce predicciones operacionales diarias. El tiempo de cómputo cae por debajo del tiempo real a finales de los 50.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> CFD industrial (1989) · <strong>Depende de:</strong> Monte Carlo (1947), <a href="02_ELECTRONICA.html#1946-eniac">02_ELECTRONICA#1946 · ENIAC</a> como hardware</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> CFD industrial (1989) · <strong>Depende de:</strong> Monte Carlo (1947), <a href="04_ELECTRONICA.html#1946-eniac">02_ELECTRONICA#1946 · ENIAC</a> como hardware</div>
     </div>
     <div class="chain-item" id="1973-spice-donald-pederson">
       <div class="chain-head">
@@ -570,7 +570,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">SPICE&nbsp;<span class="chain-person">— Donald Pederson</span></h3>
       </div>
       <div class="chain-body"><p><strong>Donald Pederson</strong> y equipo en <strong>UC Berkeley</strong> crean SPICE (Simulation Program with Integrated Circuit Emphasis): simulador de circuitos analógicos y digitales. Open source desde el primer día — Pederson insiste en que el código sea público para facilitar la adopción universitaria.</p><p>SPICE resuelve las ecuaciones diferenciales de los componentes electrónicos (transistores, condensadores, resistencias) y predice el comportamiento del circuito antes de fabricarlo. Antes de SPICE, los diseñadores de chips construían prototipos físicos para cada iteración — proceso lento y caro.</p><p>Sin SPICE no se diseña ningún chip moderno. Todos los EDA tools (Electronic Design Automation) de la industria descienden o compiten con SPICE.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> CFD industrial (1989) como paralelo de simulación especializada · <strong>Depende de:</strong> <a href="02_ELECTRONICA.html#1959-circuito-integrado">02_ELECTRONICA#1959 · Circuito integrado</a> — SPICE nace para simular ICs</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> CFD industrial (1989) como paralelo de simulación especializada · <strong>Depende de:</strong> <a href="04_ELECTRONICA.html#1959-circuito-integrado">02_ELECTRONICA#1959 · Circuito integrado</a> — SPICE nace para simular ICs</div>
     </div>
     <div class="chain-item" id="1989-cfd-industrial-boeing-y-aeronautica">
       <div class="chain-head">
@@ -633,7 +633,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">NVIDIA Cosmos · Genesis 2&nbsp;<span class="chain-person">— NVIDIA</span></h3>
       </div>
       <div class="chain-body"><p><strong>NVIDIA</strong> anuncia Cosmos en CES (6 ene 2025): plataforma de "world foundation models" específicamente diseñados para entrenar robots y vehículos autónomos en entornos sintéticos. Los modelos de Cosmos generan escenas físicamente coherentes desde descripciones textuales o imágenes de referencia.</p><p><strong>Genesis 2</strong> (sucesor open source del simulador Genesis): simulador de propósito general para robótica y física, compatible con los modelos de Cosmos como backend.</p><p>La lógica operativa: si necesitas millones de trayectorias de robot para entrenar una política robótica y el mundo real solo genera miles, la simulación genera los millones restantes. El ratio simulación/realidad pasa de 1:1 a 1000:1.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Foundation Simulation (2027) · <strong>Depende de:</strong> World Models (2024), <a href="10_ROBOTICA.html#robot-foundation-models">10_ROBOTICA#Robot Foundation Models</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Foundation Simulation (2027) · <strong>Depende de:</strong> World Models (2024), <a href="08_ROBOTICA.html#robot-foundation-models">10_ROBOTICA#Robot Foundation Models</a></div>
     </div>
     <div class="chain-item" id="2027-foundation-simulation-esp-convergencia">
       <div class="chain-head">
@@ -642,7 +642,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Foundation simulation (esp.)&nbsp;<span class="chain-person">— convergencia</span></h3>
       </div>
       <div class="chain-body"><p>Convergencia esperada: un único modelo de fundación capaz de simular cualquier entorno físico — mecánico, fluido, biológico, social — con prompts en lenguaje natural. Sora + AlphaFold + Cosmos en una capa unificada. Si describes "simula el plegamiento de esta proteína en un solvente acuoso a 37°C durante 10 microsegundos", el modelo genera la trayectoria.</p><p>La clave técnica habilitante: los modelos de fundación unificados aprenden física transferible entre dominios — la dinámica de fluidos comparte estructura matemática con la dinámica molecular que comparte estructura con los mercados financieros.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> realidad como query; el mundo físico como dataset de validación · <strong>Depende de:</strong> NVIDIA Cosmos (2025), <a href="11_IA.html#2021-alphafold-2">11_IA#2021 · AlphaFold 2</a> como caso de demostración, <a href="10_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> en paralelo</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> realidad como query; el mundo físico como dataset de validación · <strong>Depende de:</strong> NVIDIA Cosmos (2025), <a href="11_IA.html#2021-alphafold-2">11_IA#2021 · AlphaFold 2</a> como caso de demostración, <a href="08_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> en paralelo</div>
     </div>
   </section>
 
@@ -715,19 +715,19 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
       <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1948-aut-matas-autoreplicantes">03_ARQUITECTURA#1948 · Autómatas autoreplicantes</a> → von Neumann conecta autómatas con A New Kind of Science</li>
-      <li><span class="arrow">↗</span>De <a href="02_ELECTRONICA.html#1946-eniac">02_ELECTRONICA#1946 · ENIAC</a> → hardware para la primera predicción meteorológica (1950)</li>
-      <li><span class="arrow">↗</span>De <a href="02_ELECTRONICA.html#1959-circuito-integrado">02_ELECTRONICA#1959 · Circuito integrado</a> → SPICE nace para simular ICs</li>
+      <li><span class="arrow">↗</span>De <a href="04_ELECTRONICA.html#1946-eniac">02_ELECTRONICA#1946 · ENIAC</a> → hardware para la primera predicción meteorológica (1950)</li>
+      <li><span class="arrow">↗</span>De <a href="04_ELECTRONICA.html#1959-circuito-integrado">02_ELECTRONICA#1959 · Circuito integrado</a> → SPICE nace para simular ICs</li>
       <li><span class="arrow">↗</span>De <a href="11_IA.html#2023-gpt-4">11_IA#2023 · GPT-4</a> → habilita los World Models como modelos generativos de física</li>
       <li><span class="arrow">↗</span>De <a href="11_IA.html#2021-alphafold-2">11_IA#2021 · AlphaFold 2</a> → demuestra que la IA puede resolver problemas de simulación científica</li>
       <li><span class="arrow">↗</span>De <a href="13_CUANTICA.html#1982-simulaci-n-cu-ntica">13_CUANTICA#1982 · Simulación cuántica</a> → Feynman propone simular física con física (paralelo conceptual con Monte Carlo)</li>
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html">12_PARALELISMO</a> → GPUs como acelerador de CFD, Omniverse, Cosmos</li>
-      <li><span class="arrow">↗</span>De <a href="10_ROBOTICA.html#robot-foundation-models">10_ROBOTICA#Robot Foundation Models</a> → π0 y RT-2 consumen simulación como fuente de datos de entrenamiento</li>
+      <li><span class="arrow">↗</span>De <a href="08_ROBOTICA.html#robot-foundation-models">10_ROBOTICA#Robot Foundation Models</a> → π0 y RT-2 consumen simulación como fuente de datos de entrenamiento</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↘</span>De Omniverse/Digital Twins → habilita <a href="10_ROBOTICA.html#humanoides-comerciales">10_ROBOTICA#Humanoides comerciales</a> (entrenamiento en entornos sintéticos)</li>
-      <li><span class="arrow">↘</span>De NVIDIA Cosmos (2025) → habilita <a href="10_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> (datos sintéticos a escala)</li>
-      <li><span class="arrow">↘</span>De Foundation Simulation (2027) → paralelo con <a href="10_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> (misma frontera)</li>
+      <li><span class="arrow">↘</span>De Omniverse/Digital Twins → habilita <a href="08_ROBOTICA.html#humanoides-comerciales">10_ROBOTICA#Humanoides comerciales</a> (entrenamiento en entornos sintéticos)</li>
+      <li><span class="arrow">↘</span>De NVIDIA Cosmos (2025) → habilita <a href="08_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> (datos sintéticos a escala)</li>
+      <li><span class="arrow">↘</span>De Foundation Simulation (2027) → paralelo con <a href="08_ROBOTICA.html#robot-fm-cross-embodiment">10_ROBOTICA#Robot FM cross-embodiment</a> (misma frontera)</li>
       <li><span class="arrow">↘</span>De PhysX/Bullet → motores de juego como infraestructura de simulación física general</li>
     </ul>
   </section>
@@ -739,7 +739,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <hr class="section-rule">
     <ul class="next-list">
-      <li>Si te interesa la robótica que usa estas simulaciones → <a href="10_ROBOTICA.html">10_ROBOTICA</a></li>
+      <li>Si te interesa la robótica que usa estas simulaciones → <a href="08_ROBOTICA.html">10_ROBOTICA</a></li>
       <li>Si te interesa la IA que aprende a simular mundos → <a href="11_IA.html">11_IA</a></li>
       <li>Si te interesa la supercomputación que ejecuta estas simulaciones → <a href="14_SUPERCOMPUTACION.html">14_SUPERCOMPUTACION</a></li>
     </ul>
