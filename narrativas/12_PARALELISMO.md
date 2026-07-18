@@ -157,7 +157,7 @@ NVLink 6 aumenta el ancho de banda inter-GPU, crítico para modelos que no caben
 
 El concepto: una "AI factory" en un package. Ya no un servidor con CPU separada y GPU separada, sino una unidad integrada para entrenar y servir modelos.
 
-**Conduce a:** convergencia CPU+GPU+NPU en un package · **Depende de:** NVIDIA Rubin (2026), [[08_PC#Apple M6]]
+**Conduce a:** convergencia CPU+GPU+NPU en un package · **Depende de:** NVIDIA Rubin (2026), [[07_MICRO_PC#2027 · Apple M6 + Vera (esp.)]]
 
 ---
 
@@ -181,15 +181,15 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[11_IA#2017 · Transformer]] → impulsa el diseño de Tensor Cores y TPU v5/v7 específicos para Transformers
 - ↗ De [[11_IA#2012 · AlexNet]] → primer caso de uso que justifica CUDA para IA
 - ↗ De [[11_IA#2022 · ChatGPT]] → explosión de demanda que hace rentable el silicio especializado
-- ↗ De [[07_SOFTWARE#1991 · Python]] → Python como frontend de CUDA; sin Python no hay ecosistema IA sobre GPU
+- ↗ De [[06_PARADIGMAS#1991 · Python]] → Python como frontend de CUDA; sin Python no hay ecosistema IA sobre GPU
 
 Lo que esta columna **aporta** a otras columnas:
 - ↘ De CUDA (2006) → habilita [[11_IA#2012 · AlexNet]] (entrenamiento viable en 2× GTX 580)
-- ↘ De CUDA (2006) → habilita [[14_SUPERCOMPUTACION#2022 · Frontier]] (GPUs AMD como acelerador del primer exascale)
-- ↘ De Tensor Cores (2017) → habilita [[08_PC#2026 · NVIDIA Rubin]] y cadena de chips avanzados
-- ↘ De OpenCL (2009) → habilita [[14_SUPERCOMPUTACION#Aurora]] como arquitectura Intel alternativa
-- ↘ De TPU v2 (2017) → habilita [[11_IA#2023 · Gemini Ultra]] (entrenamiento sobre hardware propio)
-- ↘ De Rubin (2026) → habilita [[08_PC#Apple M6 + Vera]] como plataforma unificada
+- ↘ De CUDA (2006) → habilita [[14_SUPERCOMPUTACION#2022 · Frontier · 1 EF]] (GPUs AMD como acelerador del primer exascale)
+- ↘ De Tensor Cores (2017) → habilita [[#2026 · NVIDIA Rubin]] y cadena de chips avanzados
+- ↘ De OpenCL (2009) → habilita [[14_SUPERCOMPUTACION#2024 · Aurora]] como arquitectura Intel alternativa
+- ↘ De TPU v2 (2017) → habilita [[11_IA#2023 · Gemini Ultra → 2.5]] (entrenamiento sobre hardware propio)
+- ↘ De Rubin (2026) → habilita [[07_MICRO_PC#2027 · Apple M6 + Vera (esp.)]] como plataforma unificada
 
 ## Lectura siguiente
 

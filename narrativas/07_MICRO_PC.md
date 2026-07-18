@@ -21,7 +21,7 @@ El relato empieza con un lápiz óptico sobre una pantalla en el MIT en 1963 y t
 
 Sketchpad inventa la GUI, las restricciones declarativas, la herencia visual y la programación interactiva en un solo trabajo. Sutherland recibe el Turing Award en 1988. Sin Sketchpad no existe el concepto de interacción visual con ordenadores.
 
-**Conduce a:** [[#1968 · Mother of All Demos]] · **Depende de:** [[02_ELE#1959 · Circuito integrado]] (hardware que hace posible el TX-2)
+**Conduce a:** [[#1968 · Mother of All Demos]] · **Depende de:** [[04_ELECTRONICA#1959 · Circuito integrado]] (hardware que hace posible el TX-2)
 
 ---
 
@@ -41,7 +41,7 @@ El sistema NLS (oN-Line System) corre en un SDS 940 en Menlo Park; la conexión 
 
 Primer microprocesador comercial. Inaugura el modelo "ordenador en un chip" y la posibilidad de que cualquier dispositivo tenga lógica programable. La factura de diseño la paga Busicom; Intel negocia quedarse los derechos para otros usos.
 
-**Conduce a:** [[#1972 · Intel 8008]] · **Depende de:** [[02_ELE#1959 · Circuito integrado]] (el IC es la condición de posibilidad del micro)
+**Conduce a:** [[#1972 · Intel 8008]] · **Depende de:** [[04_ELECTRONICA#1959 · Circuito integrado]] (el IC es la condición de posibilidad del micro)
 
 ---
 
@@ -131,7 +131,7 @@ El **Macintosh** (24 de enero de 1984, presentado con el anuncio "1984" de Ridle
 
 Llevar Smalltalk/PARC al mercado de consumo. El sistema de ficheros, el Finder y el sistema de fuentes tipográficas de calidad imprenta que Jobs impone (tras su clase de caligrafía en Reed College) cambian la comunicación visual en pantalla.
 
-**Conduce a:** [[#1985 · Intel 80386]] · [[#1993 · Mosaic browser]] (dependencia cruzada)
+**Conduce a:** [[#1985 · Intel 80386]] · [[09_INTERNET#1993 · Mosaic browser]] (dependencia cruzada)
 
 ---
 
@@ -187,7 +187,7 @@ El iPhone es la inflexión de plataforma más grande desde el IBM PC. ARM pasa a
 
 Android funda el duopolio iOS/Android. En 2024 supera el 70% del mercado global de smartphones. Demuestra que open source puede liderar en consumo masivo. La decisión de liberarlo sin royalties obliga a todos los fabricantes a abandonar Symbian y Windows Mobile.
 
-**Conduce a:** [[#2024 · NPU mainstream]] · **Depende de:** [[04_SOFTWARE#1991 · Linux kernel]]
+**Conduce a:** [[#2024 · NPU mainstream]] · **Depende de:** [[05_SOFTWARE#1991 · Linux kernel]]
 
 ---
 
@@ -257,7 +257,7 @@ La carrera de nodos se reabre. Apple mantiene la ventaja en eficiencia energéti
 
 Convergencia CPU+GPU+NPU: el "computer for AI" deja de ser un cluster de racks y se convierte en un único package que cabe en un servidor de 1U.
 
-**Depende de:** [[05_GPU#2026 · NVIDIA Rubin]] (Rubin GPU es la pareja de Vera CPU)
+**Depende de:** [[12_PARALELISMO#2026 · NVIDIA Rubin]] (Rubin GPU es la pareja de Vera CPU)
 
 ---
 
@@ -301,11 +301,11 @@ Convergencia CPU+GPU+NPU: el "computer for AI" deja de ser un cluster de racks y
 
 Lo que esta columna **recibe** de otras columnas:
 
-- ↗ De [[02_ELE#1959 · Circuito integrado]] → habilita el Intel 4004 (el IC es condición de posibilidad del microprocesador)
+- ↗ De [[04_ELECTRONICA#1959 · Circuito integrado]] → habilita el Intel 4004 (el IC es condición de posibilidad del microprocesador)
 - ↗ De [[06_PARADIGMAS#1980 · Smalltalk-80]] → habilita el Macintosh (la GUI de Mac hereda Smalltalk/PARC)
-- ↗ De [[04_SOFTWARE#1991 · Linux kernel]] → habilita Android (Android es Linux para móvil)
-- ↗ De [[05_GPU#2026 · NVIDIA Rubin]] → habilita Apple M6 + Vera (convergencia CPU+GPU en un paquete)
-- ↗ De [[02_ELE#2022 · Transistor GAA]] → habilita Apple M5 + Intel 18A (nuevo nodo de proceso)
+- ↗ De [[05_SOFTWARE#1991 · Linux kernel]] → habilita Android (Android es Linux para móvil)
+- ↗ De [[12_PARALELISMO#2026 · NVIDIA Rubin]] → habilita Apple M6 + Vera (convergencia CPU+GPU en un paquete)
+- ↗ De [[04_ELECTRONICA#2022 · Transistor GAA]] → habilita Apple M5 + Intel 18A (nuevo nodo de proceso)
 
 Lo que esta columna **aporta** a otras columnas:
 
@@ -313,12 +313,12 @@ Lo que esta columna **aporta** a otras columnas:
 - ↘ iPhone → habilita [[08_ROBOTICA#2024 · Humanoides comerciales]] (plataforma ARM barata y sensores maduros)
 - ↘ Raspberry Pi → habilita [[08_ROBOTICA#2024 · Humanoides comerciales]] (hardware educativo → prototipado robótico)
 - ↘ Android → habilita [[#2024 · NPU mainstream]] (Android pioneer en NPU móvil con chips Kirin/Exynos)
-- ↘ RISC → habilita [[#2007 · iPhone]] y [[#2020 · Apple M1]] (arquitectura que hace eficiente el silicio móvil)
+- ↘ RISC → habilita [[#2007 · iPhone (ARM mobile)]] y [[#2020 · Apple M1 · ARM]] (arquitectura que hace eficiente el silicio móvil)
 
 ## Lectura siguiente
 
-- Si te interesa la evolución de los chips aceleradores de IA (GPU, TPU) → [[05_GPU]]
-- Si quieres seguir la capa de software que corre sobre este hardware → [[04_SOFTWARE]]
+- Si te interesa la evolución de los chips aceleradores de IA (GPU, TPU) → [[12_PARALELISMO]]
+- Si quieres seguir la capa de software que corre sobre este hardware → [[05_SOFTWARE]]
 - Si quieres ver cómo este hardware alimenta la robótica → [[08_ROBOTICA]]
 
 ## Fuente

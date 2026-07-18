@@ -21,7 +21,7 @@ La simulación como disciplina computacional nace en el Manhattan Project con Mo
 
 El método: si no puedes integrar una función analíticamente, muestrea muchos puntos aleatorios y promedia. Con suficientes muestras, el promedio converge al valor real. Funciona en 100 dimensiones igual que en 2.
 
-**Conduce a:** Meteorología numérica en ENIAC (1950) · **Depende de:** [[03_ARQUITECTURA#1945 · Von Neumann]] — es el mismo equipo del Manhattan Project
+**Conduce a:** Meteorología numérica en ENIAC (1950) · **Depende de:** [[03_ARQUITECTURA#1945 · Programa almacenado]] — es el mismo equipo del Manhattan Project
 
 ---
 
@@ -31,7 +31,7 @@ El método: si no puedes integrar una función analíticamente, muestrea muchos 
 
 En 1955, la **Joint Numerical Weather Prediction Unit** (USAF + USNavy + USWB) ya produce predicciones operacionales diarias. El tiempo de cómputo cae por debajo del tiempo real a finales de los 50.
 
-**Conduce a:** CFD industrial (1989) · **Depende de:** Monte Carlo (1947), [[02_ELECTRONICA#1946 · ENIAC]] como hardware
+**Conduce a:** CFD industrial (1989) · **Depende de:** Monte Carlo (1947), [[04_ELECTRONICA#1946 · ENIAC]] como hardware
 
 ---
 
@@ -43,7 +43,7 @@ SPICE resuelve las ecuaciones diferenciales de los componentes electrónicos (tr
 
 Sin SPICE no se diseña ningún chip moderno. Todos los EDA tools (Electronic Design Automation) de la industria descienden o compiten con SPICE.
 
-**Conduce a:** CFD industrial (1989) como paralelo de simulación especializada · **Depende de:** [[02_ELECTRONICA#1959 · Circuito integrado]] — SPICE nace para simular ICs
+**Conduce a:** CFD industrial (1989) como paralelo de simulación especializada · **Depende de:** [[04_ELECTRONICA#1959 · Circuito integrado]] — SPICE nace para simular ICs
 
 ---
 
@@ -121,7 +121,7 @@ La transición conceptual: la simulación deja de programarse con ecuaciones dif
 
 La lógica operativa: si necesitas millones de trayectorias de robot para entrenar una política robótica y el mundo real solo genera miles, la simulación genera los millones restantes. El ratio simulación/realidad pasa de 1:1 a 1000:1.
 
-**Conduce a:** Foundation Simulation (2027) · **Depende de:** World Models (2024), [[10_ROBOTICA#Robot Foundation Models]]
+**Conduce a:** Foundation Simulation (2027) · **Depende de:** World Models (2024), [[08_ROBOTICA#2024 · Robot Foundation Models]]
 
 ---
 
@@ -131,7 +131,7 @@ Convergencia esperada: un único modelo de fundación capaz de simular cualquier
 
 La clave técnica habilitante: los modelos de fundación unificados aprenden física transferible entre dominios — la dinámica de fluidos comparte estructura matemática con la dinámica molecular que comparte estructura con los mercados financieros.
 
-**Conduce a:** realidad como query; el mundo físico como dataset de validación · **Depende de:** NVIDIA Cosmos (2025), [[11_IA#2021 · AlphaFold 2]] como caso de demostración, [[10_ROBOTICA#Robot FM cross-embodiment]] en paralelo
+**Conduce a:** realidad como query; el mundo físico como dataset de validación · **Depende de:** NVIDIA Cosmos (2025), [[11_IA#2021 · AlphaFold 2]] como caso de demostración, [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] en paralelo
 
 ---
 
@@ -151,23 +151,23 @@ La clave técnica habilitante: los modelos de fundación unificados aprenden fí
 
 Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[03_ARQUITECTURA#1948 · Autómatas autoreplicantes]] → von Neumann conecta autómatas con A New Kind of Science
-- ↗ De [[02_ELECTRONICA#1946 · ENIAC]] → hardware para la primera predicción meteorológica (1950)
-- ↗ De [[02_ELECTRONICA#1959 · Circuito integrado]] → SPICE nace para simular ICs
+- ↗ De [[04_ELECTRONICA#1946 · ENIAC]] → hardware para la primera predicción meteorológica (1950)
+- ↗ De [[04_ELECTRONICA#1959 · Circuito integrado]] → SPICE nace para simular ICs
 - ↗ De [[11_IA#2023 · GPT-4]] → habilita los World Models como modelos generativos de física
 - ↗ De [[11_IA#2021 · AlphaFold 2]] → demuestra que la IA puede resolver problemas de simulación científica
 - ↗ De [[13_CUANTICA#1982 · Simulación cuántica]] → Feynman propone simular física con física (paralelo conceptual con Monte Carlo)
 - ↗ De [[12_PARALELISMO]] → GPUs como acelerador de CFD, Omniverse, Cosmos
-- ↗ De [[10_ROBOTICA#Robot Foundation Models]] → π0 y RT-2 consumen simulación como fuente de datos de entrenamiento
+- ↗ De [[08_ROBOTICA#2024 · Robot Foundation Models]] → π0 y RT-2 consumen simulación como fuente de datos de entrenamiento
 
 Lo que esta columna **aporta** a otras columnas:
-- ↘ De Omniverse/Digital Twins → habilita [[10_ROBOTICA#Humanoides comerciales]] (entrenamiento en entornos sintéticos)
-- ↘ De NVIDIA Cosmos (2025) → habilita [[10_ROBOTICA#Robot FM cross-embodiment]] (datos sintéticos a escala)
-- ↘ De Foundation Simulation (2027) → paralelo con [[10_ROBOTICA#Robot FM cross-embodiment]] (misma frontera)
+- ↘ De Omniverse/Digital Twins → habilita [[08_ROBOTICA#2024 · Humanoides comerciales]] (entrenamiento en entornos sintéticos)
+- ↘ De NVIDIA Cosmos (2025) → habilita [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] (datos sintéticos a escala)
+- ↘ De Foundation Simulation (2027) → paralelo con [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] (misma frontera)
 - ↘ De PhysX/Bullet → motores de juego como infraestructura de simulación física general
 
 ## Lectura siguiente
 
-- Si te interesa la robótica que usa estas simulaciones → [[10_ROBOTICA]]
+- Si te interesa la robótica que usa estas simulaciones → [[08_ROBOTICA]]
 - Si te interesa la IA que aprende a simular mundos → [[11_IA]]
 - Si te interesa la supercomputación que ejecuta estas simulaciones → [[14_SUPERCOMPUTACION]]
 

@@ -187,25 +187,25 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[03_ARQUITECTURA#1944 · Harvard Mark I]] → donde Hopper aprende a programar
 - ↗ De [[03_ARQUITECTURA#1962 · Manchester Atlas]] → la memoria virtual habilita los sistemas operativos multitarea (Unix)
 - ↗ De [[04_ELECTRONICA#1959 · Circuito integrado]] → el hardware que hace posible que el software sea práctico
-- ↗ De [[IA#2017 · Transformer]] → Copilot y los agentes de código usan transformers como motor
+- ↗ De [[11_IA#2017 · Transformer]] → Copilot y los agentes de código usan transformers como motor
 
 Lo que esta columna **aporta** a otras columnas:
 
-- ↘ De Unix (1969) → habilita [[DATA#1970 · Modelo relacional]] (bases de datos en entornos Unix); [[NET#1969 · ARPANET]] — Unix es el SO de los servidores ARPANET
-- ↘ De LISP (1958) → habilita [[IA]] — sistemas expertos, programación funcional, Word2Vec como herencia cultural
-- ↘ De Linux (1991) → habilita [[NET#2006 · AWS]] — los servidores cloud corren Linux; Android (2008)
-- ↘ De Docker (2013) → habilita [[NET#2014 · Kubernetes]]
-- ↘ De Copilot (2021) → habilita [[IA#2024 · Coding agents]] como categoría de producto
-- ↘ De COBOL (1959) → sustrato de [[ARQ#1964 · IBM System/360]] — COBOL corre en S/360 durante décadas
+- ↘ De Unix (1969) → habilita [[10_DATA#1970 · Modelo relacional]] (bases de datos en entornos Unix); [[09_INTERNET#1969 · ARPANET]] — Unix es el SO de los servidores ARPANET
+- ↘ De LISP (1958) → habilita [[11_IA]] — sistemas expertos, programación funcional, Word2Vec como herencia cultural
+- ↘ De Linux (1991) → habilita [[09_INTERNET#2006 · AWS · cloud pública]] — los servidores cloud corren Linux; Android (2008)
+- ↘ De Docker (2013) → habilita [[09_INTERNET#2014 · Kubernetes]]
+- ↘ De Copilot (2021) → habilita [[#2024 · Coding agents]] como categoría de producto
+- ↘ De COBOL (1959) → sustrato de [[03_ARQUITECTURA#1964 · IBM System/360]] — COBOL corre en S/360 durante décadas
 
 ---
 
 ## Lectura siguiente
 
 - Si te interesa la cadena de paradigmas de programación (POO, funcional, agile) → POO en el grafo
-- Si quieres ver cómo el software de sistemas se convierte en infraestructura cloud → [[NET]] en el grafo
+- Si quieres ver cómo el software de sistemas se convierte en infraestructura cloud → [[09_INTERNET]] en el grafo
 - Si quieres la arquitectura de las máquinas que ejecutan este software → [[03_ARQUITECTURA]]
-- Si quieres ver cómo el software se encuentra con la inteligencia artificial → [[IA]] en el grafo
+- Si quieres ver cómo el software se encuentra con la inteligencia artificial → [[11_IA]] en el grafo
 
 ---
 

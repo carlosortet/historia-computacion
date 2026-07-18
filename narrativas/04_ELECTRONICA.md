@@ -129,16 +129,16 @@ Lo que esta columna **recibe** de otras columnas:
 
 - ↗ De [[01_LOGICA#1937 · Lógica → circuitos]] → Shannon demuestra que la lógica booleana se implementa en relés — esto es la licencia teórica de Z3, Colossus y ENIAC
 - ↗ De [[03_ARQUITECTURA#1945 · Programa almacenado]] → Von Neumann proporciona la arquitectura que ENIAC parcialmente precede y que el Manchester Baby implementa
-- ↗ De [[02_ALGORITMOS#2017 · AMD Ryzen / Zen]] (PC) → chiplet architecture que influye en el pivote post-Moore
+- ↗ De [[07_MICRO_PC#2017 · AMD Ryzen / Zen]] (PC) → arquitectura de chiplets que influye en el pivote post-Moore
 
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ De ENIAC (1946) → habilita Monte Carlo (simulación), backpropagation práctica, y toda la computación científica
-- ↘ De IC (1959) → habilita [[PC]] completo — Intel 4004, la cadena de microprocesadores
-- ↘ De IC (1959) → habilita [[NET#1969 · ARPANET]] — el circuito integrado hace factible la miniaturización de routers
+- ↘ De IC (1959) → habilita [[07_MICRO_PC]] completo — Intel 4004, la cadena de microprocesadores
+- ↘ De IC (1959) → habilita [[09_INTERNET#1969 · ARPANET]] — el circuito integrado hace factible la miniaturización de routers
 - ↘ De IC (1959) → habilita SPICE (simulación de circuitos integrados)
 - ↘ De Transistor (1947) → habilita toda la industria semiconductora; sustrato de GPU, CPU, TPU
-- ↘ De GAA (2022) → habilita [[PC]] — Apple M5 (2026), Intel 18A
+- ↘ De GAA (2022) → habilita [[07_MICRO_PC]] — Apple M5 (2026), Intel 18A
 
 ---
 

@@ -21,7 +21,7 @@ En 1961, un brazo hidráulico mueve piezas calientes en una cadena de montaje de
 
 El robot pesa 1.800 kg, tiene 6 grados de libertad hidráulicos y sigue instrucciones almacenadas en un tambor magnético. Sin sensores de visión, sin IA: pura programación de trayectoria. Las fábricas de automóviles de GM, Ford y Chrysler lo adoptan en los años 60 y 70. Es la fundación de 60 años de robótica industrial.
 
-**Conduce a:** [[#1978 · PUMA 600]] · **Depende de:** [[02_ARQ#1948 · Autómatas autoreplicantes]] (paralelo conceptual: la idea de máquinas que se replican en fábricas)
+**Conduce a:** [[#1978 · PUMA 600]] · **Depende de:** [[03_ARQUITECTURA#1948 · Autómatas autoreplicantes]] (paralelo conceptual: la idea de máquinas que se replican en fábricas)
 
 ---
 
@@ -31,7 +31,7 @@ El robot pesa 1.800 kg, tiene 6 grados de libertad hidráulicos y sigue instrucc
 
 Shakey se mueve a ~1 m/min, tarda minutos en planificar cada acción y solo opera en un entorno de bloques simples. Pero demuestra que un robot puede razonar sobre su entorno antes de actuar. STRIPS influye en toda la planificación en IA durante décadas. El nombre viene del temblor que producían sus motores.
 
-**Conduce a:** [[#1978 · PUMA 600]] (paralelo) · **Depende de:** [[03_IA#1958 · Perceptrón]] (el conexionismo temprano habilita la visión)
+**Conduce a:** [[#1978 · PUMA 600]] (paralelo) · **Depende de:** [[11_IA#1958 · Perceptrón]] (el conexionismo temprano habilita la visión)
 
 ---
 
@@ -81,7 +81,7 @@ Primera ola comercial de robots humanoides: **Figure 01** (Figure AI, Brett Adco
 
 El habilitador común: servomotores eléctricos económicos (costes caídos 10× en una década por la industria de los drones y los VEs) más modelos de lenguaje grandes que permiten razonamiento de sentido común. Amazon contrata 750 robots Figure para sus almacenes en 2024. BMW integra Figure en su planta de Spartanburg, Carolina del Sur.
 
-**Conduce a:** [[#2024 · Robot Foundation Models]] · **Depende de:** [[03_IA#2017 · Transformer]] · [[07_MICRO_PC#2012 · Raspberry Pi]] (hardware barato como puente)
+**Conduce a:** [[#2024 · Robot Foundation Models]] · **Depende de:** [[11_IA#2017 · Transformer]] · [[07_MICRO_PC#2012 · Raspberry Pi]] (hardware barato como puente)
 
 ---
 
@@ -95,7 +95,7 @@ Los modelos VLA (Vision-Language-Action) se materializan en 2023-2024. Hitos:
 
 La robótica deja de programarse tarea a tarea. Un modelo único maneja miles de tareas en distintas plataformas físicas.
 
-**Conduce a:** [[#2027 · Robot FM cross-embodiment (esp.)]] · **Depende de:** [[03_IA#2017 · Transformer]]
+**Conduce a:** [[#2027 · Robot FM cross-embodiment (esp.)]] · **Depende de:** [[11_IA#2017 · Transformer]]
 
 ---
 
@@ -105,7 +105,7 @@ Próxima frontera esperada: modelos VLA verdaderamente generalistas que transfie
 
 El paralelismo con los LLMs es explícito en la industria: un único modelo de lenguaje entiende inglés, francés y código; un único modelo robótico debería entender Spot, Figure y un brazo KUKA.
 
-**Depende de:** [[#2024 · Robot Foundation Models]] · [[03_IA#2025 · NVIDIA Cosmos · Genesis 2]] (simulación sintética de datos de entrenamiento) · [[03_IA#2026 · Claude Opus 4.7 · 1M]] (razonamiento de alto nivel para planificación)
+**Depende de:** [[#2024 · Robot Foundation Models]] · [[15_SIMULACION#2025 · NVIDIA Cosmos · Genesis 2]] (simulación sintética de datos de entrenamiento) · [[11_IA#2026 · Claude Opus 4.7 · 1M]] (razonamiento de alto nivel para planificación)
 
 ---
 
@@ -137,12 +137,12 @@ El paralelismo con los LLMs es explícito en la industria: un único modelo de l
 
 Lo que esta columna **recibe** de otras columnas:
 
-- ↗ De [[03_IA#1958 · Perceptrón]] → habilita Shakey (visión temprana y razonamiento conexionista)
-- ↗ De [[02_ARQ#1948 · Autómatas autoreplicantes]] → paralelo conceptual con Unimate (máquinas que replican tareas humanas en fábricas)
-- ↗ De [[03_IA#2017 · Transformer]] → habilita Humanoides comerciales y Robot Foundation Models (el LLM como cerebro del robot)
+- ↗ De [[11_IA#1958 · Perceptrón]] → habilita Shakey (visión temprana y razonamiento conexionista)
+- ↗ De [[03_ARQUITECTURA#1948 · Autómatas autoreplicantes]] → paralelo conceptual con Unimate (máquinas que replican tareas humanas en fábricas)
+- ↗ De [[11_IA#2017 · Transformer]] → habilita Humanoides comerciales y Robot Foundation Models (el LLM como cerebro del robot)
 - ↗ De [[07_MICRO_PC#2012 · Raspberry Pi]] → habilita Humanoides comerciales (hardware barato como puente para prototipado)
-- ↗ De [[10_SIM#2025 · NVIDIA Cosmos · Genesis 2]] → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)
-- ↗ De [[03_IA#2026 · Claude Opus 4.7 · 1M]] → habilita Robot FM cross-embodiment (razonamiento de alto nivel)
+- ↗ De [[15_SIMULACION#2025 · NVIDIA Cosmos · Genesis 2]] → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)
+- ↗ De [[11_IA#2026 · Claude Opus 4.7 · 1M]] → habilita Robot FM cross-embodiment (razonamiento de alto nivel)
 
 Lo que esta columna **aporta** a otras columnas:
 
@@ -150,8 +150,8 @@ Lo que esta columna **aporta** a otras columnas:
 
 ## Lectura siguiente
 
-- Si te interesa la IA que hace razonar a los robots → [[03_IA]]
-- Si quieres ver los entornos de simulación donde se entrenan → [[10_SIM]]
+- Si te interesa la IA que hace razonar a los robots → [[11_IA]]
+- Si quieres ver los entornos de simulación donde se entrenan → [[15_SIMULACION]]
 - Si te interesa el hardware de bajo coste que democratiza la robótica → [[07_MICRO_PC]]
 
 ## Fuente

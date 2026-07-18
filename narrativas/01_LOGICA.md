@@ -127,7 +127,7 @@ Lo que esta columna **aporta** a otras columnas:
 - ↘ De Shannon 1937 → habilita [[04_ELECTRONICA#1941 · Z3]], [[04_ELECTRONICA#1944 · Colossus]], [[04_ELECTRONICA#1946 · ENIAC]] — puente lógica-electrónica
 - ↘ De Church (lambda calculus) → habilita [[05_SOFTWARE#1958 · LISP]] y toda la programación funcional
 - ↘ De Gödel → habilita [[02_ALGORITMOS#1971 · Cook-Levin · NP]] (vía cadena Gödel → Turing → complejidad)
-- ↘ De Shannon 1948 → habilita TCP/IP y toda la comunicación digital — sustrato matemático de [[NET]]
+- ↘ De Shannon 1948 → habilita TCP/IP y toda la comunicación digital — sustrato matemático de [[09_INTERNET]]
 - ↘ De Lean 4 → habilita [[#2024 · AlphaProof / AlphaGeometry]]
 
 ---

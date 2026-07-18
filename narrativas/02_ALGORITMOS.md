@@ -156,26 +156,26 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[01_LOGICA#1931 · Incompletitud · Entscheidungsproblem]] → Gödel habilita Cook-Levin (los límites de lo demostrable inspiran los límites de lo computable)
 - ↗ De [[04_ELECTRONICA#1946 · ENIAC]] → ENIAC hace viable el Monte Carlo (simulación); hardware que ejecuta los algoritmos
 - ↗ De [[05_SOFTWARE#1958 · LISP]] → Word2Vec hereda representación simbólica; ecosistema que ejecuta algoritmos
-- ↗ De [[IA#2013 · Word2Vec]] → embeddings que el mecanismo de atención opera
-- ↗ De [[IA#2016 · AlphaGo]] → MCTS demostrado, base de algoritmos agénticos
+- ↗ De [[11_IA#2013 · Word2Vec]] → embeddings que el mecanismo de atención opera
+- ↗ De [[11_IA#2016 · AlphaGo]] → MCTS demostrado, base de algoritmos agénticos
 
 Lo que esta columna **aporta** a otras columnas:
 
-- ↘ De Dijkstra (1956) → habilita [[NET#1969 · ARPANET]] — routing de internet
-- ↘ De Cook-Levin (1971) → habilita [[CUA#1994 · Algoritmo de Shor]] — complejidad computacional de la factorización
-- ↘ De RSA (1977) → bajo amenaza de [[CUA#1994 · Algoritmo de Shor]]
-- ↘ De MapReduce (2004) → habilita [[DATA#2007 · NoSQL · BigTable · Dynamo]]; [[NET#2006 · AWS · cloud pública]]
-- ↘ De Attention (2017) → parallel con [[IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
-- ↘ De Algoritmos agénticos (2024) → parallel con [[IA#2026 · Claude Opus 4.7 · 1M]]
+- ↘ De Dijkstra (1956) → habilita [[09_INTERNET#1969 · ARPANET]] — routing de internet
+- ↘ De Cook-Levin (1971) → habilita [[13_CUANTICA#1994 · Algoritmo de Shor]] — complejidad computacional de la factorización
+- ↘ De RSA (1977) → bajo amenaza de [[13_CUANTICA#1994 · Algoritmo de Shor]]
+- ↘ De MapReduce (2004) → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]]; [[09_INTERNET#2006 · AWS · cloud pública]]
+- ↘ De Attention (2017) → parallel con [[11_IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
+- ↘ De Algoritmos agénticos (2024) → parallel con [[11_IA#2026 · Claude Opus 4.7 · 1M]]
 - ↘ De TAOCP (1968) → habilita [[01_LOGICA#2021 · Lean 4 + mathlib]] (formalización como práctica)
 
 ---
 
 ## Lectura siguiente
 
-- Si te interesa cómo los algoritmos de búsqueda se aplican en IA (Deep Blue, AlphaGo, agentes) → [[IA]] en el grafo
-- Si quieres ver cómo RSA y Diffie-Hellman quedan bajo amenaza cuántica → [[CUA]] en el grafo
-- Si quieres la cadena que convierte MapReduce en infraestructura cloud → [[NET]] en el grafo
+- Si te interesa cómo los algoritmos de búsqueda se aplican en IA (Deep Blue, AlphaGo, agentes) → [[11_IA]] en el grafo
+- Si quieres ver cómo RSA y Diffie-Hellman quedan bajo amenaza cuántica → [[13_CUANTICA]] en el grafo
+- Si quieres la cadena que convierte MapReduce en infraestructura cloud → [[09_INTERNET]] en el grafo
 - Si quieres la cadena lógica que da fundamento a Cook-Levin → [[01_LOGICA]]
 
 ---

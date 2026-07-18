@@ -23,7 +23,7 @@ En 1970, los datos se almacenaban con modelos jerárquicos o de red (IMS de IBM,
 
 IBM tarda 8 años en implementar la idea. Irónicamente, Oracle la implementa primero.
 
-**Conduce a:** [[#1974 · IBM System R]] · **Depende de:** [[04_SOFTWARE#1969 · Unix]] (el ecosistema Unix/C es el entorno de desarrollo de los primeros RDBMS)
+**Conduce a:** [[#1974 · IBM System R]] · **Depende de:** [[05_SOFTWARE#1969 · Unix]] (el ecosistema Unix/C es el entorno de desarrollo de los primeros RDBMS)
 
 ---
 
@@ -53,7 +53,7 @@ Oracle se adelanta a IBM en comercializar la idea que IBM había inventado. Elli
 
 BLAST es el algoritmo más citado de la biología computacional. Es el sustrato técnico del Human Genome Project (1990-2003). Conceptualmente, BLAST es el precursor de la búsqueda vectorial: encontrar el elemento más similar en un espacio de alta dimensión, no el elemento exacto.
 
-**Conduce a:** [[#2017 · FAISS (Meta)]] (puente conceptual) · [[03_IA#2018 · AlphaFold 1]] (la bioinformática habilita la IA biológica)
+**Conduce a:** [[#2017 · FAISS (Meta)]] (puente conceptual) · [[11_IA#2018 · AlphaFold 1]] (la bioinformática habilita la IA biológica)
 
 ---
 
@@ -73,7 +73,7 @@ Ambos democratizan el RDBMS a coste cero. Hasta entonces, Oracle DB costaba dece
 
 El problema: MySQL no escala horizontalmente. Cuando tienes 1.000 servidores y petabytes de datos, las garantías ACID del modelo relacional son demasiado caras. El movimiento NoSQL produce CouchDB (2005), Cassandra (Facebook, 2008, open source 2009), MongoDB (2009). El patrón MapReduce de Google (2004) habilita el procesamiento masivo sobre estos almacenes.
 
-**Conduce a:** [[#2019 · Vector DBs · Pinecone+]] · **Depende de:** [[09_INTERNET#2006 · AWS · cloud pública]] (Amazon Dynamo nace de las necesidades de AWS) · [[08_ALG#2004 · MapReduce]] (el procesamiento distribuido masivo habilita el modelo NoSQL)
+**Conduce a:** [[#2019 · Vector DBs · Pinecone+]] · **Depende de:** [[09_INTERNET#2006 · AWS · cloud pública]] (Amazon Dynamo nace de las necesidades de AWS) · [[02_ALGORITMOS#2004 · MapReduce]] (el procesamiento distribuido masivo habilita el modelo NoSQL)
 
 ---
 
@@ -83,7 +83,7 @@ El problema: MySQL no escala horizontalmente. Cuando tienes 1.000 servidores y p
 
 El algoritmo usa quantización de productos e índices HNSW (Hierarchical Navigable Small World). FAISS hace prácticas las búsquedas de similitud a escala. Sin FAISS, las bases de datos vectoriales y el RAG (Retrieval-Augmented Generation) no existirían en su forma actual.
 
-**Conduce a:** [[#2019 · Vector DBs · Pinecone+]] · **Depende de:** [[03_IA#2017 · Transformer]] (los embeddings del Transformer son lo que se indexa)
+**Conduce a:** [[#2019 · Vector DBs · Pinecone+]] · **Depende de:** [[11_IA#2017 · Transformer]] (los embeddings del Transformer son lo que se indexa)
 
 ---
 
@@ -113,7 +113,7 @@ El producto: una base de datos cuya primitiva de búsqueda no es "dame el regist
 
 MCP es el "USB-C para IA": antes de MCP, cada LLM tenía su propio método propietario de acceder a herramientas y datos. Con MCP, cualquier fuente de datos que implemente el protocolo es accesible desde cualquier agente.
 
-**Conduce a:** [[#2027 · Agentic memory (esp.)]] · **Depende de:** [[03_IA#2022 · ChatGPT]] (ChatGPT genera la demanda masiva que hace necesario el protocolo) · [[03_IA#2026 · Claude Opus 4.7 · 1M]] (Opus 4.7 como caso de uso avanzado de MCP)
+**Conduce a:** [[#2027 · Agentic memory (esp.)]] · **Depende de:** [[11_IA#2022 · ChatGPT]] (ChatGPT genera la demanda masiva que hace necesario el protocolo) · [[11_IA#2026 · Claude Opus 4.7 · 1M]] (Opus 4.7 como caso de uso avanzado de MCP)
 
 ---
 
@@ -123,7 +123,7 @@ Plataformas diseñadas para agentes IA con memoria persistente: **Mem0** (vector
 
 La convergencia esperada: vector + grafo + memoria episódica + SQL en un motor unificado que se auto-indexa según los patrones de acceso del agente. El agente no solo ejecuta tareas: recuerda, actualiza su conocimiento y adapta su comportamiento basándose en experiencias pasadas.
 
-**Depende de:** [[#2024 · pgvector + Iceberg]] · [[#2024 · MCP (Anthropic)]] · [[02_ELE#2019 · Project Silica · cristal 5D]] (almacenamiento a largo plazo para la capa de archivo)
+**Depende de:** [[#2024 · pgvector + Iceberg]] · [[#2024 · MCP (Anthropic)]] · [[04_ELECTRONICA#2019 · Project Silica · cristal 5D]] (almacenamiento a largo plazo para la capa de archivo)
 
 ---
 
@@ -159,25 +159,25 @@ La convergencia esperada: vector + grafo + memoria episódica + SQL en un motor 
 
 Lo que esta columna **recibe** de otras columnas:
 
-- ↗ De [[04_SOFTWARE#1969 · Unix]] → habilita el modelo relacional (el ecosistema Unix/C es el entorno de desarrollo de los primeros RDBMS)
+- ↗ De [[05_SOFTWARE#1969 · Unix]] → habilita el modelo relacional (el ecosistema Unix/C es el entorno de desarrollo de los primeros RDBMS)
 - ↗ De [[09_INTERNET#2006 · AWS · cloud pública]] → habilita NoSQL (Amazon Dynamo nace de las necesidades de AWS; BigTable de Google)
-- ↗ De [[08_ALG#2004 · MapReduce]] → habilita NoSQL (el procesamiento distribuido masivo da sentido al modelo NoSQL)
-- ↗ De [[03_IA#2017 · Transformer]] → habilita FAISS y Vector DBs (los embeddings del Transformer son lo que se indexa en vectorial)
-- ↗ De [[03_IA#2022 · ChatGPT]] → habilita MCP (ChatGPT genera la demanda masiva que hace necesario el protocolo estándar)
-- ↗ De [[03_IA#2026 · Claude Opus 4.7 · 1M]] → habilita Agentic memory (Opus 4.7 es el caso de uso avanzado que presiona la arquitectura de memoria)
-- ↗ De [[02_ELE#2019 · Project Silica · cristal 5D]] → habilita Agentic memory (almacenamiento de largo plazo para la capa de archivo)
+- ↗ De [[02_ALGORITMOS#2004 · MapReduce]] → habilita NoSQL (el procesamiento distribuido masivo da sentido al modelo NoSQL)
+- ↗ De [[11_IA#2017 · Transformer]] → habilita FAISS y Vector DBs (los embeddings del Transformer son lo que se indexa en vectorial)
+- ↗ De [[11_IA#2022 · ChatGPT]] → habilita MCP (ChatGPT genera la demanda masiva que hace necesario el protocolo estándar)
+- ↗ De [[11_IA#2026 · Claude Opus 4.7 · 1M]] → habilita Agentic memory (Opus 4.7 es el caso de uso avanzado que presiona la arquitectura de memoria)
+- ↗ De [[04_ELECTRONICA#2019 · Project Silica · cristal 5D]] → habilita Agentic memory (almacenamiento de largo plazo para la capa de archivo)
 
 Lo que esta columna **aporta** a otras columnas:
 
-- ↘ BLAST → habilita [[03_IA#2018 · AlphaFold 1]] (la bioinformática computacional habilita la IA biológica)
-- ↘ Vector DBs + MCP → habilita la era de agentes con memoria ([[08_ROBOT#2027 · Robot FM cross-embodiment]])
-- ↘ NoSQL → relacionado con [[08_ALG#2004 · MapReduce]] (el patrón MapReduce y los almacenes NoSQL se co-habilitan)
+- ↘ BLAST → habilita [[11_IA#2018 · AlphaFold 1]] (la bioinformática computacional habilita la IA biológica)
+- ↘ Vector DBs + MCP → habilita la era de agentes con memoria ([[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]])
+- ↘ NoSQL → relacionado con [[02_ALGORITMOS#2004 · MapReduce]] (el patrón MapReduce y los almacenes NoSQL se co-habilitan)
 
 ## Lectura siguiente
 
-- Si te interesa cómo los agentes IA consumen estos datos → [[03_IA]]
+- Si te interesa cómo los agentes IA consumen estos datos → [[11_IA]]
 - Si quieres ver la red sobre la que viajan los datos → [[09_INTERNET]]
-- Si te interesa la bioinformática y la ciencia computacional → [[03_IA]] (vía AlphaFold)
+- Si te interesa la bioinformática y la ciencia computacional → [[11_IA]] (vía AlphaFold)
 
 ## Fuente
 

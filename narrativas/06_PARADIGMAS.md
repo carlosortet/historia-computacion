@@ -21,7 +21,7 @@ En 1967, dos noruegos inventan la clase y el objeto para simular barcos en un pu
 
 Simula corre sobre un UNIVAC 1107 en Oslo. No llega a ser popular fuera de Escandinavia, pero **Alan Kay** lo leerá en Xerox PARC y acuñará el término "object-oriented" para describir lo que quiere construir.
 
-**Conduce a:** [[#1980 · Smalltalk-80]] · **Depende de:** [[04_SOFTWARE#1973 · Lenguaje C]] (influencia indirecta vía la comunidad de lenguajes)
+**Conduce a:** [[#1980 · Smalltalk-80]] · **Depende de:** [[05_SOFTWARE#1973 · Lenguaje C]] (influencia indirecta vía la comunidad de lenguajes)
 
 ---
 
@@ -41,7 +41,7 @@ Xerox PARC. **Alan Kay** (visión), **Dan Ingalls** (implementación) y **Adele 
 
 C++ lleva la POO al software de sistemas, a los juegos, a los compiladores. Define el trade-off que marcará dos décadas: poder expresivo a cambio de complejidad de gestión de memoria. Stroustrup dirá más tarde que C++ fue diseñado para ser aprendido gradualmente, no de golpe.
 
-**Conduce a:** [[#1995 · Java]] · **Depende de:** [[04_SOFTWARE#1973 · Lenguaje C]] (habilitante directo)
+**Conduce a:** [[#1995 · Java]] · **Depende de:** [[05_SOFTWARE#1973 · Lenguaje C]] (habilitante directo)
 
 ---
 
@@ -51,7 +51,7 @@ C++ lleva la POO al software de sistemas, a los juegos, a los compiladores. Defi
 
 Python combina scripting, POO y funcional sin forzar ninguno de los tres. La versión 2.0 (2000) introduce list comprehensions; la 3.0 (2008) rompe compatibilidad para limpiar el diseño. Tres décadas después es la lengua franca de la IA, el data science y la automatización. El momento en que PyPI supera 500.000 paquetes (2023) cierra el argumento.
 
-**Conduce a:** [[#2025 · Vibe Coding]] (paralelo via coding agents) · **Depende de:** [[04_SOFTWARE#1958 · LISP]] (herencia funcional) · [[03_IA#2012 · AlexNet]] (python como puente a IA)
+**Conduce a:** [[#2025 · Vibe Coding]] (paralelo via coding agents) · **Depende de:** [[05_SOFTWARE#1958 · LISP]] (herencia funcional) · [[11_IA#2012 · AlexNet]] (python como puente a IA)
 
 ---
 
@@ -113,7 +113,7 @@ Ambos comparten el objetivo de reemplazar C/C++ en infraestructura, pero con gar
 
 La arquitectura de microservicios descompone el monolito en servicios desplegables independientemente, cada uno con su propia base de datos y ciclo de release. Permite que Netflix, Amazon y Spotify escalen con cientos de equipos en paralelo. La complejidad operativa que genera (service mesh, distributed tracing, eventual consistency) alimentará la demanda de Kubernetes.
 
-**Conduce a:** [[09_INTERNET#2014 · Kubernetes]] · **Depende de:** [[04_SOFTWARE#2013 · Docker]]
+**Conduce a:** [[09_INTERNET#2014 · Kubernetes]] · **Depende de:** [[05_SOFTWARE#2013 · Docker]]
 
 ---
 
@@ -133,7 +133,7 @@ ReAct (2022, **Shunyu Yao** et al., Princeton+Google) → Tree-of-Thoughts (2023
 
 No es una persona ni una empresa: es un patrón que emerge en paralelo en múltiples laboratorios. El resultado: agentes capaces de descomponer tareas, usar herramientas, verificar resultados e iterar. Base de Cursor, Claude Code, Devin.
 
-**Conduce a:** [[#2025 · Vibe Coding]] · **Depende de:** [[03_IA#2017 · Transformer]]
+**Conduce a:** [[#2025 · Vibe Coding]] · **Depende de:** [[11_IA#2017 · Transformer]]
 
 ---
 
@@ -143,7 +143,7 @@ No es una persona ni una empresa: es un patrón que emerge en paralelo en múlti
 
 El nombre es provocador y preciso a la vez: el programador no necesita saber el nombre de la función, solo la intención. Es el cierre del arco que empieza con el compilador A-0 de Hopper (1952): cada salto de abstracción aleja al humano un paso más de los bits.
 
-**Depende de:** [[04_SOFTWARE#2024 · Coding agents]] · [[03_IA#2026 · Claude Opus 4.7 · 1M]] (como soporte de razonamiento)
+**Depende de:** [[05_SOFTWARE#2024 · Coding agents]] · [[11_IA#2026 · Claude Opus 4.7 · 1M]] (como soporte de razonamiento)
 
 ---
 
@@ -177,25 +177,25 @@ El nombre es provocador y preciso a la vez: el programador no necesita saber el 
 
 Lo que esta columna **recibe** de otras columnas:
 
-- ↗ De [[04_SOFTWARE#1958 · LISP]] → habilita Python (herencia funcional) y el renacimiento funcional via Church-lambda
-- ↗ De [[04_SOFTWARE#1973 · Lenguaje C]] → habilita C++ (C es el sustrato directo)
+- ↗ De [[05_SOFTWARE#1958 · LISP]] → habilita Python (herencia funcional) y el renacimiento funcional via Church-lambda
+- ↗ De [[05_SOFTWARE#1973 · Lenguaje C]] → habilita C++ (C es el sustrato directo)
 - ↗ De [[07_MICRO_PC#1973 · Xerox Alto]] → habilita Smalltalk-80 (mismo equipo PARC, entorno paralelo)
-- ↗ De [[04_SOFTWARE#2013 · Docker]] → habilita Microservicios (contenedores hacen el modelo viable)
-- ↗ De [[03_IA#2017 · Transformer]] → habilita Coding agents y Vibe Coding
-- ↗ De [[04_SOFTWARE#2024 · Coding agents]] → habilita Vibe Coding
+- ↗ De [[05_SOFTWARE#2013 · Docker]] → habilita Microservicios (contenedores hacen el modelo viable)
+- ↗ De [[11_IA#2017 · Transformer]] → habilita Coding agents y Vibe Coding
+- ↗ De [[05_SOFTWARE#2024 · Coding agents]] → habilita Vibe Coding
 
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ Smalltalk-80 → habilita [[07_MICRO_PC#1984 · Macintosh]] (la GUI de Mac hereda conceptos PARC/Smalltalk)
 - ↘ Microservicios → habilita [[09_INTERNET#2014 · Kubernetes]] (la demanda de orquestación nace de los microservicios)
-- ↘ Python → habilita [[03_IA#2012 · AlexNet]] (puente crítico al ecosistema IA)
-- ↘ Vibe Coding → habilita [[03_IA#2026 · Claude Opus 4.7 · 1M]] (relación recíproca de soporte)
+- ↘ Python → habilita [[11_IA#2012 · AlexNet]] (puente crítico al ecosistema IA)
+- ↘ Vibe Coding → habilita [[11_IA#2026 · Claude Opus 4.7 · 1M]] (relación recíproca de soporte)
 
 ## Lectura siguiente
 
 - Si te interesa cómo se ejecutan estos paradigmas en hardware → [[07_MICRO_PC]]
-- Si quieres seguir la rama del software de sistemas (compiladores, kernels) → [[04_SOFTWARE]]
-- Si quieres ver cómo los agentes IA convierten estos lenguajes en herramientas → [[03_IA]]
+- Si quieres seguir la rama del software de sistemas (compiladores, kernels) → [[05_SOFTWARE]]
+- Si quieres ver cómo los agentes IA convierten estos lenguajes en herramientas → [[11_IA]]
 
 ## Fuente
 

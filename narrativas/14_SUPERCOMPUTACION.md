@@ -117,12 +117,12 @@ JUPITER es parte de la estrategia europea de soberanía tecnológica: no depende
 Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[12_PARALELISMO#2006 · CUDA]] → tecnología que convierte la GPU en acelerador dominante de HPC (Frontier, El Capitan, Aurora)
 - ↗ De [[12_PARALELISMO#2009 · OpenCL]] → base tecnológica de las GPUs Intel en Aurora
-- ↗ De [[12_PARALELISMO#TPU v7 Ironwood]] → en paralelo: arquitecturas exascale y ASICs de IA convergen en demanda energética
+- ↗ De [[12_PARALELISMO#2025 · TPU v7 Ironwood]] → en paralelo: arquitecturas exascale y ASICs de IA convergen en demanda energética
 
 Lo que esta columna **aporta** a otras columnas:
 - ↘ De Frontier/Aurora/El Capitan → capacidad de entrenamiento a escala para [[11_IA]] (modelos frontier)
-- ↘ De Folding@home → precede conceptualmente a [[15_SIMULACION#AlphaFold]] en 21 años
-- ↘ De JUPITER (2025) → paralelo con [[12_PARALELISMO#TPU v8]] como frontera de hardware 2025-2027
+- ↘ De Folding@home → precede conceptualmente a [[11_IA#2021 · AlphaFold 2]] en 21 años
+- ↘ De JUPITER (2025) → paralelo con [[12_PARALELISMO]] como frontera de hardware especializado 2025-2027
 - ↘ De toda la columna → habilita las simulaciones científicas de [[15_SIMULACION]] (CFD, gemelos digitales, física nuclear)
 
 ## Lectura siguiente

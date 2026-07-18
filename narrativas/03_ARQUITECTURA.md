@@ -160,16 +160,16 @@ Lo que esta columna **recibe** de otras columnas:
 
 - ↗ De [[01_LOGICA#1673 · Leibniz · binario]] → Leibniz mejora la Pascalina; el binario es la notación que Turing y Von Neumann usarán
 - ↗ De [[01_LOGICA#1937 · Lógica → circuitos]] → Shannon 1937 habilita directamente el puente entre lógica y hardware electrónico (Z3, Colossus, ENIAC)
-- ↗ De [[04_ELECTRONICA#1943 · McCulloch-Pitts]] → neuronas artificiales en el mismo contexto intelectual que Von Neumann (autómatas)
-- ↗ De [[01_LOGICA#1931 · Incompletitud]] → Gödel plantea el problema que Turing responde con la máquina universal
+- ↗ De [[11_IA#1943 · Neurona artificial]] → neuronas artificiales en el mismo contexto intelectual que Von Neumann (autómatas)
+- ↗ De [[01_LOGICA#1931 · Incompletitud · Entscheidungsproblem]] → Gödel plantea el problema que Turing responde con la máquina universal
 
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ De Turing (1936) → habilita [[05_SOFTWARE]] completo — todo software presupone la máquina universal
-- ↘ De Von Neumann (1945) → habilita [[04_ELECTRONICA#1948 · Manchester Baby]], EDSAC, y toda la cadena electrónica posterior
+- ↘ De Von Neumann (1945) → habilita [[#1948 · Manchester Baby (SSEM)]], EDSAC, y toda la cadena electrónica posterior
 - ↘ De Manchester Atlas (1962) → habilita [[05_SOFTWARE#1969 · Unix]] — memoria virtual es prerequisito del SO moderno
 - ↘ De IBM S/360 (1964) → sustrato de [[05_SOFTWARE#1959 · COBOL]] — COBOL bancario corre en S/360 durante décadas
-- ↘ De Von Neumann (1948, autómatas) → habilita simulación de vida artificial, algoritmos evolutivos — [[SIM]] en el grafo
+- ↘ De Von Neumann (1948, autómatas) → habilita simulación de vida artificial, algoritmos evolutivos — [[15_SIMULACION]] en el grafo
 
 ---
 

@@ -21,7 +21,7 @@ El 29 de octubre de 1969, dos ordenadores en UCLA y SRI Stanford intentan enviar
 
 La red crece: 4 nodos en 1969 (UCLA, SRI Stanford, UC Santa Barbara, Universidad de Utah). Los algoritmos de **Paul Baran** (RAND Corporation, 1964) sobre packet switching —redes que encaminan paquetes por múltiples rutas y resisten la destrucción de nodos— son el sustrato conceptual. Sin ARPA y sin la presión de la Guerra Fría (redes resistentes a ataque nuclear), el proyecto no habría recibido financiación.
 
-**Conduce a:** [[#1983 · TCP/IP "flag day"]] · **Depende de:** [[02_ELE#1959 · Circuito integrado]] · [[04_SOFTWARE#1969 · Unix]] (paralelo: Unix y ARPANET nacen el mismo año, mismo ecosistema DARPA)
+**Conduce a:** [[#1983 · TCP/IP "flag day"]] · **Depende de:** [[04_ELECTRONICA#1959 · Circuito integrado]] · [[05_SOFTWARE#1969 · Unix]] (paralelo: Unix y ARPANET nacen el mismo año, mismo ecosistema DARPA)
 
 ---
 
@@ -31,7 +31,7 @@ La red crece: 4 nodos en 1969 (UCLA, SRI Stanford, UC Santa Barbara, Universidad
 
 TCP/IP es el estándar abierto que permite la interoperación sin coordinación central. Cerf y Kahn reciben el Premio Turing en 2004. La arquitectura de capas (física, red, transporte, aplicación) que define el modelo OSI deriva de esta decisión de diseño.
 
-**Conduce a:** [[#1989 · WWW · Berners-Lee]] · **Depende de:** [[01_LOG#1948 · Teoría de la Información]] (la teoría de Shannon sobre canales de comunicación es el sustrato matemático)
+**Conduce a:** [[#1989 · WWW · Berners-Lee]] · **Depende de:** [[01_LOGICA#1948 · Teoría de la Información]] (la teoría de Shannon sobre canales de comunicación es el sustrato matemático)
 
 ---
 
@@ -61,7 +61,7 @@ En 18 meses, el tráfico web en internet crece un 341.634%. Andreessen funda Net
 
 La búsqueda web existía antes (AltaVista, Yahoo, Lycos) pero Google la resuelve con calidad sustancialmente mayor. En 2004, Google tiene el 75% del mercado de búsqueda. AdWords (2000) y AdSense (2003) convierten la búsqueda en el negocio de publicidad más eficiente de la historia.
 
-**Conduce a:** [[#2006 · AWS · cloud pública]] · **Depende de:** [[08_ALG#1998 · PageRank]] (el algoritmo es el corazón)
+**Conduce a:** [[#2006 · AWS · cloud pública]] · **Depende de:** [[02_ALGORITMOS#1998 · PageRank]] (el algoritmo es el corazón)
 
 ---
 
@@ -71,7 +71,7 @@ La búsqueda web existía antes (AltaVista, Yahoo, Lycos) pero Google la resuelv
 
 La idea nace de la necesidad interna de Amazon: para los picos de Navidad, Amazon tenía que aprovisionar hardware suficiente para el máximo de demanda, que luego quedaba ocioso el resto del año. AWS ofrece ese exceso a terceros. El resultado accidental es la mayor transformación en la economía del software desde el PC: el hardware deja de ser barrera de entrada. Startups sin capital pueden escalar globalmente el mismo día de su lanzamiento.
 
-**Conduce a:** [[#2014 · Kubernetes]] · **Depende de:** [[08_ALG#2004 · MapReduce (Google)]] (el patrón de procesamiento distribuido masivo habilita el modelo cloud)
+**Conduce a:** [[#2014 · Kubernetes]] · **Depende de:** [[02_ALGORITMOS#2004 · MapReduce]] (el patrón de procesamiento distribuido masivo habilita el modelo cloud)
 
 ---
 
@@ -81,7 +81,7 @@ La idea nace de la necesidad interna de Amazon: para los picos de Navidad, Amazo
 
 Kubernetes orquesta contenedores Docker (2013): decide en qué máquina ejecutar cada contenedor, gestiona el escalado automático, reemplaza los contenedores que fallan y expone los servicios con load balancing. En 2016 se dona a la Cloud Native Computing Foundation (CNCF). En 2024 es el estándar industrial indiscutible para despliegue cloud-native.
 
-**Conduce a:** [[#2017 · Edge computing]] · **Depende de:** [[04_SOFTWARE#2013 · Docker]] (Docker es el formato que Kubernetes orquesta) · [[06_PARADIGMAS#2014 · Microservicios]] (la demanda de orquestación viene de los microservicios)
+**Conduce a:** [[#2017 · Edge computing]] · **Depende de:** [[05_SOFTWARE#2013 · Docker]] (Docker es el formato que Kubernetes orquesta) · [[06_PARADIGMAS#2014 · Microservicios]] (la demanda de orquestación viene de los microservicios)
 
 ---
 
@@ -91,7 +91,7 @@ Kubernetes orquesta contenedores Docker (2013): decide en qué máquina ejecutar
 
 El modelo: en lugar de enviar la petición de un usuario en Tokyo a un servidor en us-east-1 (Virginia), la lógica corre en el PoP de Tokyo. La latencia pasa de 150 ms a 5 ms para funciones simples. 5G (despliegue masivo 2019-2021) acelera la adopción. **Matthew Prince** y **Michelle Zatlyn** (Cloudflare) y **Guillermo Rauch** (Vercel) son las caras públicas de este movimiento.
 
-**Depende de:** [[08_ALG#2008 · Nakamoto consensus]] (blockchain como fenómeno paralelo en esta capa, Web3)
+**Depende de:** [[02_ALGORITMOS#2008 · Nakamoto consensus]] (blockchain como fenómeno paralelo en esta capa, Web3)
 
 ---
 
@@ -123,26 +123,26 @@ El modelo: en lugar de enviar la petición de un usuario en Tokyo a un servidor 
 
 Lo que esta columna **recibe** de otras columnas:
 
-- ↗ De [[02_ELE#1959 · Circuito integrado]] → habilita ARPANET (el IC hace posibles los IMP routers)
-- ↗ De [[04_SOFTWARE#1969 · Unix]] → paralelo con ARPANET (mismo ecosistema; Unix se convierte en el SO de los servidores de internet)
+- ↗ De [[04_ELECTRONICA#1959 · Circuito integrado]] → habilita ARPANET (el IC hace posibles los IMP routers)
+- ↗ De [[05_SOFTWARE#1969 · Unix]] → paralelo con ARPANET (mismo ecosistema; Unix se convierte en el SO de los servidores de internet)
 - ↗ De [[07_MICRO_PC#1984 · Macintosh]] → habilita Mosaic (la GUI visual que Mosaic toma como referencia)
-- ↗ De [[04_SOFTWARE#2013 · Docker]] → habilita Kubernetes (Docker es el formato de paquete que Kubernetes orquesta)
+- ↗ De [[05_SOFTWARE#2013 · Docker]] → habilita Kubernetes (Docker es el formato de paquete que Kubernetes orquesta)
 - ↗ De [[06_PARADIGMAS#2014 · Microservicios]] → habilita Kubernetes (la demanda de orquestación nace del modelo de microservicios)
-- ↗ De [[08_ALG#2004 · MapReduce]] → habilita AWS (el patrón de procesamiento distribuido masivo)
-- ↗ De [[01_LOG#1948 · Teoría de la Información]] → habilita TCP/IP (los canales de Shannon como sustrato matemático de la comunicación)
-- ↗ De [[08_ALG#2008 · Nakamoto consensus]] → Edge computing (blockchain como fenómeno paralelo en la capa de borde)
+- ↗ De [[02_ALGORITMOS#2004 · MapReduce]] → habilita AWS (el patrón de procesamiento distribuido masivo)
+- ↗ De [[01_LOGICA#1948 · Teoría de la Información]] → habilita TCP/IP (los canales de Shannon como sustrato matemático de la comunicación)
+- ↗ De [[02_ALGORITMOS#2008 · Nakamoto consensus]] → Edge computing (blockchain como fenómeno paralelo en la capa de borde)
 
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ AWS → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]] (Amazon Dynamo es el origen del movimiento NoSQL)
 - ↘ Kubernetes → habilita [[06_PARADIGMAS#2010 · Go + Rust]] (K8s en Go consagra el lenguaje)
-- ↘ Google → habilita [[10_DATA#2007 · NoSQL]] y [[08_ALG#2004 · MapReduce]] (Google publica BigTable y MapReduce)
+- ↘ Google → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]] y [[02_ALGORITMOS#2004 · MapReduce]] (Google publica BigTable y MapReduce)
 
 ## Lectura siguiente
 
 - Si te interesa cómo internet gestiona y almacena sus datos → [[10_DATA]]
-- Si quieres ver los algoritmos que hacen funcionar la web (PageRank, MapReduce) → [[08_ALG]]
-- Si te interesa la capa de software que hace posible el cloud (Docker, Linux) → [[04_SOFTWARE]]
+- Si quieres ver los algoritmos que hacen funcionar la web (PageRank, MapReduce) → [[02_ALGORITMOS]]
+- Si te interesa la capa de software que hace posible el cloud (Docker, Linux) → [[05_SOFTWARE]]
 
 ## Fuente
 
