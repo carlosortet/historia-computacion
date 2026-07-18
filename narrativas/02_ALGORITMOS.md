@@ -1,7 +1,7 @@
 ---
 columna: ALGORITMOS
 cat: ALG
-nodos_cubiertos: 13
+nodos_cubiertos: 15
 periodo: 1928 → 2024
 ---
 
@@ -29,7 +29,7 @@ La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con
 
 Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GPS, no hay planificación de red de telecomunicaciones. Los grafos de redes neuronales también heredan su lógica de recorrido. Dijkstra trabajaba en el Mathematisch Centrum de Ámsterdam con un computador **ARMAC** — es el primer algoritmo diseñado con una aplicación real de computación en mente.
 
-**Conduce a:** ARPANET routing (1969) como aplicación directa · **Depende de:** Complejidad formal de TAOCP (1968) — el análisis riguroso llega después.
+**Conduce a:** A* (1968), ARPANET routing (1969) como aplicación · **Depende de:** teoría de grafos y optimización combinatoria.
 
 ---
 
@@ -41,11 +41,31 @@ Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GP
 
 ---
 
+### 1968 · A* · búsqueda heurística — Peter Hart, Nils Nilsson, Bertram Raphael
+
+**Peter Hart**, **Nils Nilsson** y **Bertram Raphael**, en SRI, publican A* en 1968. El algoritmo ordena la exploración de un grafo con `f(n) = g(n) + h(n)`: el coste ya recorrido más una estimación del coste restante. Si la heurística no sobreestima, A* conserva la solución óptima y evita explorar grandes regiones que Dijkstra recorrería.
+
+A* nace en el entorno del proyecto Shakey. Es el puente preciso entre un resultado algorítmico abstracto y un robot que necesita escoger una ruta en un mundo físico. La cronología recibida lo fecha en 1969; el artículo original de IEEE es de 1968.
+
+**Conduce a:** STRIPS (1971), [[08_ROBOTICA#1972 · Shakey · SRI]] · **Depende de:** Dijkstra (1956)
+
+---
+
 ### 1968 · Knuth · TAOCP Vol 1 — Donald Knuth
 
 **Donald Knuth** publica el Vol. 1 de *The Art of Computer Programming* (TAOCP) en 1968, en Stanford. Antes de Knuth, los algoritmos se describían informalmente, sin análisis de coste. Knuth formaliza la notación O() (aunque Landau la había introducido en 1909, Knuth la populariza en CS), el análisis amortizado, y el análisis probabilístico. Inventa MIX, un computador hipotético estándar para análisis comparativo. El Vol. 4B (el más reciente) se publicó en 2022 — el proyecto lleva más de 50 años activo. Knuth interrumpió la redacción en 1977 para crear TeX porque la composición tipográfica de los manuscritos era inaceptable. TeX es ahora el estándar de publicación científica.
 
 **Conduce a:** Cook-Levin (1971), Lean 4 (2021) — antecedente de la formalización matemática como práctica · **Depende de:** Quicksort (1962) y los algoritmos que analiza; Lógica formal como fundamento.
+
+---
+
+### 1971 · STRIPS · planificación — Richard Fikes / Nils Nilsson
+
+**Richard Fikes** y **Nils Nilsson** publican STRIPS en *Artificial Intelligence* en 1971. El sistema representa un estado del mundo, un objetivo y operadores con precondiciones y efectos; después busca una secuencia de acciones que transforme el estado inicial en uno donde el objetivo sea verdadero.
+
+Su importancia no reside solo en Shakey. STRIPS fija el vocabulario de la planificación clásica y llega, con numerosas extensiones, hasta los planificadores de logística, los lenguajes PDDL y los agentes que alternan razonamiento y herramientas. Conviene distinguirlo de A*: A* prioriza por dónde buscar; STRIPS define qué significa actuar y alcanzar una meta.
+
+**Conduce a:** [[08_ROBOTICA#1972 · Shakey · SRI]], Algoritmos agénticos (2024) · **Depende de:** A* (1968), lógica de predicados
 
 ---
 
@@ -83,7 +103,7 @@ Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GP
 
 ### 1998 · PageRank — Larry Page / Sergey Brin
 
-**Larry Page** y **Sergey Brin** (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en enero-abril de 1998. Trabajo iniciado en 1996 como "BackRub". PageRank calcula la importancia de una página web como el eigenvector dominante del grafo de hiperenlaces: una página es importante si páginas importantes enlazan a ella. El algoritmo convierte un problema de búsqueda en un problema de álgebra lineal sobre un grafo de miles de millones de nodos. Page y Brin fundan Google ese mismo año. Sin PageRank, el directorio Yahoo o el AltaVista basado en keywords seguirían siendo la norma.
+**Larry Page** y **Sergey Brin** (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en 1998, a partir del proyecto BackRub iniciado en 1996. PageRank estima la importancia de una página a partir de la estructura del grafo de hiperenlaces: importa no solo cuántas páginas enlazan, sino la importancia asignada a esas páginas. Page y Brin fundan Google en 1998; Stanford patenta la tecnología y la licencia a la empresa. PageRank no fue el único componente del buscador, pero sí una innovación fundacional de su clasificación inicial.
 
 **Conduce a:** Google (NET) — aplicación directa; búsqueda semántica · **Depende de:** Dijkstra (1956) — algoritmia sobre grafos como antecedente; TAOCP — cultura del análisis algorítmico riguroso.
 
@@ -128,7 +148,11 @@ La cadena que va de **ReAct** (Yao et al., Princeton/Google, 2022) a **Tree-of-T
 | 1928 | John von Neumann | Teorema minimax; fundación de la teoría de juegos | Hungría / EE.UU. / Princeton |
 | 1956 | Edsger Dijkstra | Algoritmo de camino más corto en grafos | Países Bajos / Mathematisch Centrum Ámsterdam |
 | 1962 | C. A. R. Hoare (Tony Hoare) | Quicksort; patrón divide-and-conquer | Reino Unido / Elliott Brothers |
+| 1968 | Peter Hart | A*; búsqueda heurística óptima | SRI, EE.UU. |
+| 1968 | Nils Nilsson | A* y planificación robótica | SRI, EE.UU. |
+| 1968 | Bertram Raphael | A* y sistema Shakey | SRI, EE.UU. |
 | 1968 | Donald Knuth | TAOCP; notación O(); análisis formal de algoritmos; TeX | EE.UU. / Stanford |
+| 1971 | Richard Fikes | STRIPS; planificación clásica | SRI, EE.UU. |
 | 1971 | Stephen Cook | Teorema Cook-Levin; NP-completitud | Canadá / Universidad de Toronto |
 | 1971 | Leonid Levin | Teorema Cook-Levin (independiente) | URSS / Moscú |
 | 1976 | Whitfield Diffie | Protocolo de intercambio de claves Diffie-Hellman | EE.UU. / Stanford |
@@ -162,11 +186,13 @@ Lo que esta columna **recibe** de otras columnas:
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ De Dijkstra (1956) → habilita [[09_INTERNET#1969 · ARPANET]] — routing de internet
+- ↘ De Dijkstra (1956) → A* (1968) → habilita [[08_ROBOTICA#1972 · Shakey · SRI]] — navegación heurística
+- ↘ De STRIPS (1971) → habilita [[08_ROBOTICA#1972 · Shakey · SRI]] y anticipa la planificación agéntica
 - ↘ De Cook-Levin (1971) → habilita [[13_CUANTICA#1994 · Algoritmo de Shor]] — complejidad computacional de la factorización
 - ↘ De RSA (1977) → bajo amenaza de [[13_CUANTICA#1994 · Algoritmo de Shor]]
 - ↘ De MapReduce (2004) → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]]; [[09_INTERNET#2006 · AWS · cloud pública]]
 - ↘ De Attention (2017) → parallel con [[11_IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
-- ↘ De Algoritmos agénticos (2024) → parallel con [[11_IA#2026 · Claude Opus 4.7 · 1M]]
+- ↘ De Algoritmos agénticos (2024) → parallel con [[11_IA#2026 · Claude Opus 4.7 · agentes]]
 - ↘ De TAOCP (1968) → habilita [[01_LOGICA#2021 · Lean 4 + mathlib]] (formalización como práctica)
 
 ---

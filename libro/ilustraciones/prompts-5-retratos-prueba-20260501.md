@@ -80,7 +80,7 @@ Sepia watercolor portrait of Grace Hopper, 41 years old, 1947, in the Harvard Ma
 ## Prompt 5 · Geoffrey Hinton (2024)
 
 ### Contexto del personaje
-Geoffrey Hinton, 76 años, en su despacho universitario en Toronto, el día que se anunció su Premio Nobel de Física por backpropagation. Pelo cano abundante, gafas de pasta, camisa de cuadros abierta sobre camiseta interior (estilo profesor canadiense informal), expresión entre cansada y satisfecha, sosteniendo una taza de café. Detrás, una pizarra con ecuaciones medio borradas. **Reto de este test:** demostrar que el estilo acuarela XIX funciona con un personaje contemporáneo sin parecer fuera de lugar.
+Geoffrey Hinton, 76 años, en su despacho universitario en Toronto, el día que se anunció su Premio Nobel de Física 2024 por contribuciones fundacionales al aprendizaje automático con redes neuronales. Pelo cano abundante, gafas de pasta, camisa de cuadros abierta sobre camiseta interior, expresión entre cansada y satisfecha, sosteniendo una taza de café. Detrás, una pizarra con ecuaciones medio borradas. **Reto de este test:** demostrar que el estilo acuarela XIX funciona con un personaje contemporáneo sin parecer fuera de lugar.
 
 ### Prompt EN
 ```

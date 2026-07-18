@@ -1,22 +1,24 @@
 # Plan de trabajo · El Hilo Invisible de la IA
 
-**Versión:** v1.0 · 30 abril 2026
+**Versión:** v1.1 · 18 julio 2026
 **Autor:** Carlos Ortet
-**Objetivo:** Coordinar 4 frentes en paralelo (Substack, manuscrito, ilustraciones, editorial) hasta el lanzamiento del libro en **octubre 2026**.
+**Estado:** plan histórico rebaselado; las fechas originales se conservan como registro y no deben ejecutarse como calendario vigente.
+
+> **Calendario vigente:** propuesta y conversaciones en Q3 2026; muestra e índice en Q4 2026; manuscrito en Q2 2027; edición, fact-check y arte en Q2–Q3 2027; ventana de publicación Q4 2027 / Q1 2028. La propuesta editorial revisada es la fuente canónica del calendario.
 
 ---
 
 ## TL;DR · estrategia
 
-> Publicar **24 artículos en Substack** entre **6 mayo → 28 octubre** (uno semanal), construyendo audiencia y validando contenido. En paralelo, escribir **18 capítulos** (60% ya redactado en las narrativas existentes), encargar **lámina + 30 retratos + 16 ilustraciones de máquinas**, y cerrar contrato editorial antes del **15 julio** para llegar a librerías el **21 octubre 2026**.
+> El plan original proponía 24 artículos entre mayo y octubre de 2026 y un lanzamiento el 21 de octubre. Esa secuencia ya no es viable a fecha 18/07/2026. Los temas siguen siendo un banco editorial útil; su frecuencia y selección se decidirán después de auditar qué piezas se publicaron realmente.
 
 **Premisa clave:** los artículos de Substack **no son** los capítulos. Son anécdotas-gancho, ensayos-puerta, "tasters". El libro es la síntesis arquitectónica de las 16 narrativas + epílogo + prólogo + apéndices.
 
-**Riesgo principal:** el calendario editorial es agresivo (manuscrito final el 15 julio). Si no hay editorial confirmada antes del 15 junio → plan B híbrido (auto-edición de lujo + distribución selectiva).
+**Riesgo principal:** confundir material de base con manuscrito terminado. El nuevo calendario reserva tiempo para reescritura, verificación independiente, derechos de imagen y diseño.
 
 ---
 
-## Sección 1 · Calendario editorial Substack (24 artículos · mayo–octubre 2026)
+## Sección 1 · Calendario editorial Substack original (24 artículos · mayo–octubre 2026 · no vigente)
 
 ### Estructura por bloques
 
@@ -137,11 +139,11 @@
 | 15 | *Robots, agentes, mundo físico* | 2024-2026 / encarnación | Narrativa Col 15 | 60% listo |
 | 16 | *El Hilo continúa* | Síntesis + futuro | Narrativa Col 16 + epílogo | 50% listo |
 | **Epílogo** | *Catalunya, los recomendadores, el azar* | Personal + cierre | Nuevo | Por escribir |
-| **Apéndices** | Cronología · 270 personas · 322 conexiones · bibliografía | Referencia | Extracto BBDD grafo | 95% listo |
+| **Apéndices** | Cronología · 226 hitos · 350 relaciones · 222 referencias | Referencia | Extracto del grafo | Base estructurada disponible |
 
-### Calendario de escritura (mayo–15 julio)
+### Calendario de escritura original (mayo–15 julio · no vigente)
 
-> **Premisa:** 60% del material ya está escrito en las 16 narrativas. Trabajo real = revisión arquitectónica + reescritura de transiciones + 4 piezas nuevas (prólogo, epílogo, cap 8 expandido, cap 16 expandido).
+> **Premisa revisada:** las 16 narrativas son investigación y material de base, no equivalen a un porcentaje cerrado del manuscrito. El trabajo pendiente incluye arquitectura, reescritura, transiciones, fact-check y aparato de fuentes.
 
 | Semana | Fechas | Capítulos a cerrar | Horas/sem | Output |
 |--------|--------|---------------------|-----------|--------|
@@ -226,7 +228,7 @@
 #### Fase D · Lámina central + endpapers (junio-julio)
 
 **Lámina A2 desplegable:**
-- Mapa del Hilo Invisible: 270 personas, 322 conexiones
+- Mapa del Hilo Invisible: 226 hitos y 350 relaciones tipificadas
 - Cronología visual 1642-2026
 - Encargo a ilustrador profesional (briefing: "Joan Miró meets Edward Tufte meets Stefan Sagmeister")
 - Presupuesto estimado: 2.500-4.000€
@@ -304,7 +306,7 @@
 
 #### Pitch elevator (30 segundos)
 
-> "*El Hilo Invisible de la IA* es una historia de la inteligencia artificial contada como una novela coral de 380 años. 270 personas, 16 disciplinas, una sola idea: **la IA no la inventó nadie en 2022**. La construyeron, sin saberlo, Pascal en 1642, Boole en 1854, McCulloch y Pitts en una cocina de Chicago en 1943. Vendrá acompañada de una **lámina desplegable A2 con el mapa completo del Hilo** y una **web interactiva** con 214 hitos navegables que ya tiene tracción demostrada."
+> "*El Hilo Invisible de la IA* cuenta casi cuatro siglos de computación como una historia coral. Un mapa abierto de 226 hitos, 350 relaciones y 222 referencias conecta a Pascal, Boole, Shannon, McCulloch, Pitts y cientos de equipos posteriores. La propuesta combina relato, una lámina desplegable y un companion interactivo que permite revisar cada conexión."
 
 ### Escenario B · Híbrido / Auto-publicación de lujo (plan de contingencia)
 
@@ -369,7 +371,7 @@ Si una editorial de Tier A acepta + interés de coleccionistas → **edición li
 | Ilustrador lámina no cumple | Baja | Medio | 2 candidatos en paralelo |
 | Substack baja conversión | Baja | Medio | Pivotar contenido si KPIs <50% objetivo a fin junio |
 | Octubre saturado de novedades | Alta | Medio | Considerar deslizar a 4 nov o 11 nov si necesario |
-| Competencia (otro libro IA en español) | Media | Alto | Diferenciar con web + lámina + 380 años (nadie cubre tanto) |
+| Competencia (otro libro IA en español) | Media | Alto | Diferenciar con web, lámina, datos abiertos y conexiones auditables |
 
 ---
 

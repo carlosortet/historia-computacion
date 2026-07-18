@@ -10,11 +10,11 @@ Pitts era extraño. Hablaba poco. Leía con una intensidad que parecía dolerle.
 
 Entonces apareció McCulloch.
 
-Esa primavera de 1943, en la cocina de aquella casa de Chicago, Pitts y McCulloch terminaban de escribir juntos un artículo que cambiaría el mundo. No lo sabían. Nadie lo sabía. El artículo se titulaba *A Logical Calculus of the Ideas Immanent in Nervous Activity* y proponía algo que en aquel momento parecía un ejercicio puramente teórico: que las neuronas del cerebro podían describirse matemáticamente como pequeñas máquinas lógicas, capaces de tomar decisiones binarias —disparar o no disparar—, y que conectando muchas de ellas podía construirse, en principio, cualquier proceso de pensamiento.
+Esa primavera de 1943, Pitts y McCulloch terminaban de escribir un artículo que adquiriría una influencia duradera. El artículo se titulaba *A Logical Calculus of the Ideas Immanent in Nervous Activity* y proponía que las neuronas podían idealizarse como unidades lógicas binarias —disparar o no disparar— y que redes de esas unidades podían representar operaciones del cálculo proposicional.
 
 Lo enviaron al *Bulletin of Mathematical Biophysics*, una revista oscura, de tirada modesta, que casi nadie leía fuera del círculo de la biofísica matemática. Lo aceptaron. El artículo se publicó ese mismo año.
 
-Ochenta y tres años después, todos los modelos de inteligencia artificial que utilizas a diario —los que te recomiendan películas, traducen tus mensajes, conducen los coches autónomos, escriben código por ti, generan las imágenes que ves en pantalla— siguen siendo, en su esencia matemática, ramificaciones del modelo que dos hombres muy diferentes diseñaron en una cocina de Chicago en 1943.
+Ochenta y tres años después, el artículo ocupa un lugar reconocible en la genealogía de las redes neuronales. No contiene el aprendizaje profundo actual ni conduce a él por una sola línea, pero ayuda a establecer una idea decisiva: una red de unidades simples puede estudiarse como un sistema de cómputo.
 
 McCulloch, el psiquiatra-poeta de cuarenta y cinco años. Pitts, el chico sin techo de veinte. Sin saberlo. Sin proponérselo. Sin imaginar siquiera que existiría algo parecido a un ordenador personal, no digamos a internet o a un teléfono móvil.
 
@@ -30,33 +30,33 @@ Esto no es una excepción. Es el patrón.
 
 ---
 
-En 1847, un profesor sin doctorado de la Irlanda rural, hijo de un zapatero, llamado George Boole, decidió convertir el pensamiento humano en álgebra. Quería descubrir, dice él mismo, las leyes divinas que gobiernan la mente. Murió a los cuarenta y nueve años, después de cruzar a pie un campo bajo la lluvia para llegar a clase, sin haber visto jamás una sola aplicación práctica de su trabajo. Noventa años después de aquella muerte —noventa años exactos—, un estudiante de máster del MIT llamado Claude Shannon, veintiún años, leyó al joven Boole por casualidad un verano y entendió, de golpe, que aquel álgebra extraña describía con precisión cómo se comportaban los circuitos eléctricos de los nuevos relés telefónicos. Shannon escribió la tesis con esa idea. Sin esa tesis no hay transistores. Sin transistores no hay ordenadores. Sin ordenadores no hay nada de lo que hoy llamamos era digital.
+En 1847, George Boole empezó a publicar su intento de expresar el razonamiento mediante álgebra; en 1854 lo desarrolló en *The Laws of Thought*. Murió a los cuarenta y nueve años sin ver la lógica booleana convertida en infraestructura técnica. En 1937, Claude Shannon, estudiante de máster de veintiún años en el MIT, mostró que esa álgebra servía para analizar y simplificar circuitos de relés. La tesis no inventó por sí sola la electrónica digital, pero convirtió una abstracción del siglo XIX en una herramienta central para diseñarla.
 
-En 1837, Charles Babbage diseñó una máquina mecánica capaz de programarse. Nunca llegó a construirla del todo. Su colaboradora, Ada Lovelace —hija de Lord Byron—, murió de cáncer a los treinta y seis años después de escribir, en notas a pie de página de una traducción ajena, lo que hoy reconocemos como el primer programa informático de la historia. Cien años antes de que existiera el primer ordenador. Sus notas durmieron en archivos hasta que alguien, en los años cincuenta, las desempolvó.
+En 1837, Charles Babbage describió una máquina analítica programable que nunca llegó a completar. Ada Lovelace amplió en 1843 una traducción sobre la máquina con notas propias, entre ellas un procedimiento para calcular números de Bernoulli. Suele describirse como el primer algoritmo publicado para una máquina de propósito general, aunque la prioridad y el alcance de su autoría siguen discutiéndose.
 
-En 1947, una matemática llamada Grace Hopper, capitana de la Marina estadounidense, encontró literalmente una polilla muerta atascada en un relé del ordenador Mark II en Harvard. La pegó con cinta adhesiva en el cuaderno de bitácora y escribió debajo: *first actual case of bug being found*. Desde aquel día, los errores de software se llaman *bugs*.
+En 1947, el equipo que operaba el Mark II en Harvard encontró una polilla atascada en un relé y la pegó en el cuaderno de bitácora con la nota *first actual case of bug being found*. Grace Hopper ayudó a convertir el episodio en una imagen perdurable del *debugging*. La palabra *bug*, sin embargo, ya se utilizaba en ingeniería antes de aquel día.
 
-En 1950, un matemático británico llamado Alan Turing —que ya había salvado al mundo sin que el mundo lo supiera, descifrando la máquina alemana Enigma durante la guerra— publicó un artículo titulado *Computing Machinery and Intelligence* donde se preguntaba si las máquinas podían pensar. Cuatro años después, perseguido por la justicia británica por ser homosexual, se suicidó comiendo una manzana envenenada. Tenía cuarenta y un años. La pregunta que dejó abierta sigue abierta.
+En 1950, Alan Turing —figura crucial del criptoanálisis británico durante la guerra— publicó *Computing Machinery and Intelligence* y reformuló la pregunta de si una máquina podía pensar como un juego de imitación observable. Murió cuatro años después, a los cuarenta y un años, tras haber sido procesado por su homosexualidad. La investigación concluyó suicidio por cianuro; la asociación exacta con la manzana hallada junto a él no quedó probada. La pregunta que dejó abierta sigue abierta.
 
-En 1968, Doug Engelbart subió al escenario del Convention Center de San Francisco y, durante noventa minutos, sin ensayo previo, ante un auditorio de ingenieros que esperaban una conferencia normal, demostró el ratón, el hipertexto, la videoconferencia, la edición colaborativa de texto en tiempo real y prácticamente todo lo que treinta años después serían los ordenadores que tenemos hoy. Le llamaron *La Madre de Todas las Demos*. Engelbart pasó los siguientes cuarenta años de su vida intentando, sin demasiado éxito, que el mundo entendiera qué había mostrado aquella tarde.
+En 1968, Doug Engelbart subió al escenario del Convention Center de San Francisco y, durante noventa minutos, demostró el ratón, el hipertexto, la videoconferencia y la edición colaborativa. La presentación fue el resultado de meses de preparación, ensayos y coordinación técnica con su equipo en Menlo Park. Más tarde se la llamó *La Madre de Todas las Demos*: no inventó de golpe la informática personal, pero hizo visible una forma integrada de trabajar con ordenadores que tardaría años en difundirse.
 
-En 1986, un psicólogo cognitivo llamado Geoffrey Hinton publicó —con dos colegas— el algoritmo matemático que permite a las redes neuronales artificiales aprender de sus errores. Se llama *backpropagation*. La industria informática lo ignoró durante treinta años porque parecía no funcionar bien con los ordenadores de la época. En 2024, Hinton recibió el Premio Nobel de Física por aquel algoritmo que casi todo el mundo, durante treinta años, había considerado un callejón sin salida.
+En 1986, David Rumelhart, Geoffrey Hinton y Ronald Williams publicaron en *Nature* una demostración influyente del aprendizaje de representaciones mediante propagación del error hacia atrás. El método tenía antecedentes y tampoco quedó congelado hasta 2012, pero su escala práctica estuvo limitada durante años por datos, cómputo y técnicas de entrenamiento. En 2024, Hinton recibió el Nobel de Física junto a John Hopfield por descubrimientos e invenciones fundamentales que permiten el aprendizaje automático con redes neuronales; la cita oficial no atribuye el premio específicamente a backpropagation.
 
-En 2014, un estudiante de doctorado llamado Ian Goodfellow estaba bebiendo cervezas con sus amigos en un bar de Montreal cuando alguien planteó un problema técnico. Goodfellow se discutió con todos. Volvió a casa esa noche, no se acostó, programó la idea que defendía en la pelea de bar, y la hizo funcionar. Esa idea —las *Generative Adversarial Networks*, GANs— está hoy detrás de cada imagen sintética, cada deepfake y buena parte de los modelos generativos modernos.
+En 2014, según el relato repetido por sus protagonistas, una conversación entre Ian Goodfellow y varios colegas en un bar de Montreal desembocó esa misma noche en un primer experimento. Las *Generative Adversarial Networks* (GAN) transformaron el modelado generativo y fueron importantes en la primera ola de síntesis de imagen y *deepfakes*. No explican por sí solas el panorama actual, en el que también dominan modelos de difusión y otras familias.
 
-En 2017, ocho investigadores de Google publicaron un artículo titulado *Attention Is All You Need*, en homenaje al título de los Beatles. Describían una arquitectura nueva para procesar lenguaje, llamada *Transformer*. Ese artículo es la base sobre la que están construidos GPT, Claude, Gemini, Llama, DeepSeek y todos los grandes modelos de lenguaje del mundo. Lo publicaron porque querían mejorar la traducción automática del Inglés al Alemán.
+En 2017, ocho investigadores de Google publicaron *Attention Is All You Need*. Describían el Transformer, una arquitectura de procesamiento de secuencias evaluada en traducción automática. Sus descendientes sostienen muchas familias de grandes modelos de lenguaje, aunque no todas las arquitecturas actuales son idénticas ni su historia termina en aquel artículo.
 
 Ninguno de ellos sabía dónde estaba contribuyendo.
 
 ---
 
-Cuando uno empieza a tirar del hilo, descubre que el patrón se repite tantas veces que deja de parecer casualidad. La inteligencia artificial que hoy nos asombra no la inventó nadie. La encontramos por accidente, mientras buscábamos otra cosa.
+Cuando uno empieza a tirar del hilo, descubre que el patrón se repite. Ninguna persona inventó por sí sola la inteligencia artificial contemporánea: se construyó mediante proyectos deliberados, transferencias entre disciplinas y consecuencias que sus autores no siempre anticiparon.
 
-Y no fue obra de unos pocos genios visionarios, como suele contarse. Fue obra de unas doscientas setenta personas separadas por cuatro siglos, por océanos, por idiomas y por disciplinas que no se hablaban entre sí: matemáticos puros que despreciaban a los ingenieros, ingenieros que ignoraban a los neurólogos, neurólogos que sospechaban de los lógicos, lógicos que no entendían a los biólogos, biólogos que apenas sabían de electricidad. Cada uno trabajando en su rincón. Cada uno persiguiendo su pregunta concreta. Cada uno entregando, sin saberlo, una pieza al siguiente.
+Y no fue obra de unos pocos genios visionarios, como suele contarse. Fue el trabajo acumulado de centenares de personas, equipos e instituciones separados por siglos, océanos, idiomas y disciplinas. No siempre se ignoraban ni trabajaban aislados: también formaron escuelas, laboratorios, estándares y comunidades. Cada generación recibió problemas, herramientas y límites de la anterior y dejó otros para la siguiente.
 
 Cuando uno mira hacia atrás y ve el conjunto, lo que aparece no es una historia de héroes. Es una conversación. Una conversación de la especie sostenida durante casi cuatro siglos, entre personas que en su mayoría jamás se conocieron.
 
-Pascal pasándole su calculadora mecánica de 1642 a Leibniz, que diseñó en 1672 una versión mejorada y, sin saberlo, dejó plantada la semilla del sistema binario. Boole pasándole en 1854 su álgebra de la lógica al joven Claude Shannon, sin imaginar siquiera que existiría un Claude Shannon. Pitts y McCulloch pasándoles en 1943 su modelo de neurona artificial a Frank Rosenblatt, que en 1958 la convertiría en el primer perceptrón, y a Geoffrey Hinton, que en 1986 le añadiría el backprop, y a una estudiante china llamada Fei-Fei Li que en 2009 reuniría —contra el escepticismo de toda su disciplina— una base de datos llamada ImageNet con quince millones de imágenes etiquetadas a mano, sin la cual el deep learning moderno no habría arrancado.
+Leibniz estudia máquinas de cálculo después de Pascal y desarrolla, además, una notación binaria. La lógica de Boole encuentra una aplicación nueva en la tesis de Shannon. El modelo de McCulloch y Pitts entra en la genealogía que incluye al perceptrón de Rosenblatt, las redes multicapa entrenadas por propagación del error y, mucho después, ImageNet. No son entregas directas ni una única cadena causal: son ideas que cambian de significado al atravesar nuevos problemas, equipos, datos y máquinas.
 
 Cada eslabón del hilo recibió algo de los anteriores que no había pedido, lo trabajó por motivos propios, y lo dejó —enriquecido o transformado— para que alguien aún no nacido lo recogiera. Y ese alguien, casi siempre, lo recogió porque estaba buscando otra cosa distinta.
 
@@ -64,15 +64,15 @@ Cada eslabón del hilo recibió algo de los anteriores que no había pedido, lo 
 
 Este libro intenta tirar de ese hilo.
 
-Lo que vas a leer no es una historia técnica de la inteligencia artificial. No hay ecuaciones, ni manuales de programación, ni discusiones sobre arquitecturas neuronales. Hay personas. Doscientas setenta personas, repartidas a lo largo de trescientos ochenta años, que en su mayoría no se consideraban a sí mismas pioneras de nada. Algunas eran genios reconocidos en vida. Otras murieron sin ver una sola aplicación de su trabajo. Algunas eran ricas, otras dormían en el suelo. Algunas tenían fe en que el conocimiento humano avanzaba, otras estaban convencidas de que su disciplina estaba muerta. Casi ninguna sabía que estaba haciendo, exactamente, lo que estaba haciendo.
+Lo que vas a leer no es un manual técnico de inteligencia artificial. Hay conceptos, pero sobre todo hay personas, equipos e instituciones a lo largo de casi cuatro siglos. Algunas fueron reconocidas en vida; otras no vieron las aplicaciones posteriores de su trabajo. Ninguna podía conocer la cadena completa de consecuencias.
 
-Y sin embargo, juntas —separadas por siglos, océanos y disciplinas, persiguiendo preguntas casi siempre equivocadas— terminaron tejiendo, sin saberlo, la inteligencia artificial que hoy transforma el mundo.
+Y, sin embargo, juntas —separadas por siglos, océanos y disciplinas, persiguiendo preguntas propias— terminaron tejiendo parte de la infraestructura intelectual y material de la inteligencia artificial actual.
 
-Esa es la historia que tienes en las manos. La cuento porque, después de cuatro años reconstruyéndola pieza por pieza —doscientos catorce hitos verificados, trescientas veintidós conexiones causales documentadas, doscientas setenta vidas atravesadas por el mismo hilo invisible—, tengo la sensación nítida de que es una historia importante. Y de que la mayoría de la gente que la vive no la conoce.
+Esa es la historia que tienes en las manos. La cuento después de reconstruirla pieza por pieza en un grafo abierto: 226 hitos documentados, 350 relaciones tipificadas y 222 referencias en la revisión de julio de 2026. No todas las conexiones tienen la misma fuerza; hacer visible esa diferencia forma parte del método.
 
-Importa porque, si entendemos cómo se construyó realmente la inteligencia que está reescribiendo nuestra civilización, tal vez dejemos de mirar a la inteligencia artificial como un objeto venido de fuera, un fenómeno técnico ajeno o una amenaza extraterrestre, y empecemos a verla por lo que es: nosotros mismos. Cuatro siglos de inteligencia humana, acumulada y entrelazada, que ahora regresa convertida en una herramienta capaz de devolverlos.
+Importa porque, si entendemos cómo se construyó esta tecnología, podemos dejar de verla como un objeto venido de fuera. Es trabajo humano acumulado y entrelazado, convertido en sistemas que también reflejan nuestras decisiones, datos y conflictos.
 
-Importa porque los grandes avances de la humanidad —no solo en IA: en física, en medicina, en biología, en astronomía— no han sido nunca lineales. No han sido nunca obra de un genio solitario. Han sido siempre acumulaciones accidentales de intentos dispersos. Y entender eso cambia algo importante: cambia cómo educamos a la próxima generación de Pittses y McCullochs. Cambia cómo invertimos el dinero público en ciencia. Cambia cómo decidimos cuáles son las preguntas que merecen ser perseguidas, aunque parezcan equivocadas. Cambia, en última instancia, cómo nos vemos como especie.
+Importa porque los grandes avances rara vez son lineales o atribuibles a una sola persona. Acumulan investigación dirigida, cooperación, competencia y hallazgos inesperados. Entenderlo cambia cómo enseñamos la ciencia, cómo financiamos preguntas inciertas y cómo distribuimos el reconocimiento.
 
 Y, sobre todo, importa porque ahora mismo —por primera vez en estos cuatro siglos— sabemos que estamos teniendo esa conversación. Hasta este momento, el hilo se tejía a oscuras: cada generación añadía su hebra sin entender el patrón completo. Hoy podemos verlo. Tenemos las herramientas, los datos, la perspectiva temporal. Sabemos que somos parte de algo que llevamos mucho tiempo haciendo juntos.
 
@@ -80,19 +80,15 @@ Reconocerlo —decidir mirarlo de frente— puede cambiar lo que viene.
 
 ---
 
-Walter Pitts murió en 1969, de hemorragia esofágica, alcohólico, en una pensión de Boston. Tenía cuarenta y seis años. Había quemado, años antes, la mayoría de sus papeles personales. Murió convencido —porque alguien le había dicho equivocadamente que su modelo de neurona ya no le interesaba a nadie— de que su trabajo no había servido para nada.
-
-Warren McCulloch murió en 1969 también, cuatro meses antes, de un infarto a los setenta y un años. Hasta el final de su vida defendió a Pitts ante quien quisiera escucharle: *este chico inventó la mente moderna, y nadie lo sabe todavía*.
-
-Tampoco él lo sabía del todo.
+Walter Pitts y Warren McCulloch murieron en 1969. La trayectoria de Pitts quedó marcada por el aislamiento, el alcoholismo y la pérdida de buena parte de sus papeles; las reconstrucciones biográficas no permiten reducir ese final a una sola causa ni convertirlo en una moraleja limpia. Su trabajo conjunto, mientras tanto, siguió circulando y siendo reinterpretado.
 
 Pero allí, en aquella cocina del lado norte de Chicago, en el invierno frío de 1943, mientras el resto del mundo se mataba en una guerra y mientras los relojes marcaban una de las muchas horas insignificantes del siglo XX, los dos terminaron de escribir el artículo. Lo metieron en un sobre. Lo enviaron al correo. Y volvieron, supongo, a hacer la cena.
 
-Esto es lo que viene a contarte este libro: cómo aquella cena, y otras docenas como aquella, repartidas en doscientas setenta vidas a lo largo de trescientos ochenta años, terminaron escribiendo, juntas y sin proponérselo, lo que hoy estamos empezando a llamar el siguiente capítulo de la inteligencia humana.
+Esto es lo que viene a contarte este libro: cómo aquella colaboración, y muchas otras, repartidas entre centenares de personas, equipos e instituciones a lo largo de casi cuatro siglos, contribuyeron a escribir el capítulo actual de la inteligencia artificial.
 
 Tira del hilo conmigo.
 
 ---
 
 *Carlos Ortet*
-*Sitges, mayo de 2026*
+*Sitges, revisión de julio de 2026*

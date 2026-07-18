@@ -721,12 +721,28 @@
       "rel": "Semilla de las redes neuronales."
     },
     {
+      "id": "turochamp",
+      "cat": "IA",
+      "year": 1948,
+      "label": "Turochamp",
+      "desc": "Alan Turing y David Champernowne diseñan hacia 1948 un programa de ajedrez cuando aún no había una máquina adecuada para ejecutarlo; Turing simula después una partida a mano.",
+      "rel": "Primer diseño completo de un programa de ajedrez y puente entre computabilidad, búsqueda y la larga cadena de IA en juegos."
+    },
+    {
       "id": "turingTest",
       "cat": "IA",
       "year": 1950,
       "label": "Test de Turing",
       "desc": "Turing propone su test en *Computing Machinery and Intelligence*.",
       "rel": "Marco filosófico de referencia para la IA."
+    },
+    {
+      "id": "logicTheorist",
+      "cat": "IA",
+      "year": 1956,
+      "label": "Logic Theorist (1955–56)",
+      "desc": "Allen Newell, Herbert A. Simon y Cliff Shaw conciben en 1955 y presentan en 1956 Logic Theorist, capaz de demostrar teoremas de Principia Mathematica mediante búsqueda heurística.",
+      "rel": "Uno de los primeros programas de IA operativos; inaugura la demostración automática y el paradigma de resolución simbólica de problemas."
     },
     {
       "id": "dartmouth",
@@ -745,12 +761,28 @@
       "rel": "Primera ola conexionista."
     },
     {
+      "id": "dendral",
+      "cat": "IA",
+      "year": 1965,
+      "label": "DENDRAL",
+      "desc": "Edward Feigenbaum, Joshua Lederberg, Bruce Buchanan y colaboradores inician en Stanford Heuristic DENDRAL para inferir estructuras moleculares a partir de espectrometría de masas.",
+      "rel": "Primer gran sistema experto aplicado a un problema científico real; establece que el conocimiento especializado puede dominar la búsqueda."
+    },
+    {
       "id": "winter",
       "cat": "IA",
       "year": 1969,
-      "label": "Invierno IA",
-      "desc": "Minsky y Papert publican *Perceptrons*, exponiendo limitaciones.",
-      "rel": "Frena el conexionismo durante ~15 años (primer \"invierno\")."
+      "label": "Perceptrons · revés conexionista",
+      "desc": "Minsky y Papert publican *Perceptrons*, un análisis riguroso de los perceptrones de una capa y de sus limitaciones, entre ellas representar XOR.",
+      "rel": "Contribuye al retroceso de la financiación y el interés por el conexionismo; no equivale por sí solo al primer invierno de toda la IA."
+    },
+    {
+      "id": "lighthill",
+      "cat": "IA",
+      "year": 1973,
+      "label": "Informe Lighthill · primer invierno",
+      "desc": "James Lighthill entrega al Science Research Council británico una evaluación muy crítica de gran parte de la investigación básica en IA.",
+      "rel": "Acelera la contracción del apoyo británico y simboliza el primer invierno de la IA; no fue la única causa del retroceso internacional."
     },
     {
       "id": "expertSys",
@@ -758,7 +790,7 @@
       "year": 1980,
       "label": "Sistemas expertos",
       "desc": "Pico comercial de la IA simbólica: XCON (DEC), MYCIN (Stanford), Prolog (Colmerauer 1972) y proyectos como el japonés Fifth Generation Computer System.",
-      "rel": "Era dorada del GOFAI; colapsa hacia 1987–1993 (segundo invierno IA), justo cuando empieza a resurgir el conexionismo con backprop."
+      "rel": "Segunda ola comercial del GOFAI; sus costes, fragilidad y dificultad de mantenimiento preparan el segundo invierno de la IA."
     },
     {
       "id": "backprop",
@@ -769,12 +801,28 @@
       "rel": "Resucita las redes neuronales."
     },
     {
+      "id": "winter2",
+      "cat": "IA",
+      "year": 1987,
+      "label": "Segundo invierno de la IA",
+      "desc": "Desde 1987 se contraen el mercado de sistemas expertos y el de máquinas Lisp; también cae la financiación, en un ciclo que se prolonga hasta mediados de los noventa.",
+      "rel": "Separa el auge comercial simbólico de la recuperación estadística y conexionista que desembocará en el deep learning."
+    },
+    {
       "id": "deepblue",
       "cat": "IA",
       "year": 1997,
       "label": "Deep Blue",
       "desc": "IBM Deep Blue vence a Garry Kasparov en match a 6 partidas.",
       "rel": "Hito simbólico de IA simbólica + búsqueda + hardware especializado."
+    },
+    {
+      "id": "watson",
+      "cat": "IA",
+      "year": 2011,
+      "label": "IBM Watson · Jeopardy!",
+      "desc": "IBM Watson derrota a los campeones Ken Jennings y Brad Rutter en un desafío televisado de Jeopardy!, combinando recuperación de información, procesamiento del lenguaje y estimación de confianza.",
+      "rel": "Traslada los grandes retos de IA desde juegos con tablero a preguntas abiertas en lenguaje natural."
     },
     {
       "id": "alexnet",
@@ -803,9 +851,9 @@
     {
       "id": "eliza",
       "cat": "IA",
-      "year": 1965,
-      "label": "ELIZA",
-      "desc": "Joseph Weizenbaum (MIT) crea ELIZA, el primer chatbot. Simula a un psicoterapeuta rogeriano con simple pattern-matching, pero la gente proyecta inteligencia donde no hay.",
+      "year": 1966,
+      "label": "ELIZA (1964–66)",
+      "desc": "Joseph Weizenbaum desarrolla ELIZA en el MIT entre 1964 y 1966 y publica el sistema en 1966. Su guion DOCTOR simula a un psicoterapeuta rogeriano mediante reglas de correspondencia de patrones.",
       "rel": "Abre 60 años de IA conversacional; demuestra el \"efecto ELIZA\" — antropomorfizamos cualquier interfaz que conversa."
     },
     {
@@ -932,9 +980,9 @@
       "id": "nobel2024",
       "cat": "IA",
       "year": 2024,
-      "label": "Nobel Hopfield+Hinton",
-      "desc": "Premio Nobel de Física 2024 a John Hopfield y Geoffrey Hinton \"por descubrimientos fundamentales que permiten el aprendizaje automático con redes neuronales artificiales\" (oct 2024).",
-      "rel": "Reconocimiento institucional supremo del paradigma conexionista. Cierre simbólico del arco perceptrón → backprop → deep learning."
+      "label": "Nobel IA · Física + Química",
+      "desc": "El Nobel de Física 2024 reconoce a John Hopfield y Geoffrey Hinton por fundamentos del aprendizaje con redes neuronales. El de Química premia a David Baker por diseño computacional de proteínas y a Demis Hassabis y John Jumper por predicción de estructuras proteicas.",
+      "rel": "Convergen dos arcos: perceptrón → backprop → deep learning y biología computacional → AlphaFold → ciencia asistida por IA."
     },
     {
       "id": "mistral",
@@ -1248,13 +1296,13 @@
       "desc": "JUPITER Booster (EuroHPC/Jülich): primer exascale europeo (2025); 4º del TOP500.",
       "rel": "Soberanía tecnológica europea."
     },
-    {
-      "id": "majorana",
-      "cat": "CUA",
-      "year": 2025,
-      "label": "MS Majorana 1",
-      "desc": "Microsoft anuncia Majorana 1 (feb 2025): primer chip cuántico de qubits topológicos (modo Majorana cero) sobre InAs/Al.",
-      "rel": "Vía radicalmente distinta al superconductor de Google/IBM — promete corrección de errores intrínseca."
+  {
+    "id": "majorana",
+    "cat": "CUA",
+    "year": 2025,
+    "label": "MS Majorana 1",
+    "desc": "Microsoft anuncia Majorana 1 (feb 2025), una arquitectura InAs/Al que la empresa presenta como procesador basado en un núcleo topológico y diseñado para escalar. La evidencia de una fase topológica y de qubits topológicos operativos sigue bajo debate científico.",
+    "rel": "Explora una vía distinta de los qubits superconductores de Google e IBM; su posible protección topológica aún requiere validación independiente."
     },
     {
       "id": "rubin",
@@ -1268,9 +1316,9 @@
       "id": "opus47",
       "cat": "IA",
       "year": 2026,
-      "label": "Claude Opus 4.7 · 1M",
-      "desc": "Anthropic lanza Claude Opus 4.7 con ventana de 1M tokens y razonamiento extendido por defecto. Era de modelos de razonamiento masivos + agentes.",
-      "rel": "Transición de \"chat\" a \"agente\": ciclos de pensamiento + herramientas + memoria persistente."
+      "label": "Claude Opus 4.7 · agentes",
+      "desc": "Anthropic publica Claude Opus 4.7 el 16 de abril de 2026, con mejoras en ingeniería de software, visión de alta resolución y ejecución coherente de tareas largas con herramientas.",
+      "rel": "Consolida el paso de la respuesta aislada al trabajo agéntico prolongado, con planificación, verificación y memoria basada en archivos."
     },
     {
       "id": "ibmLoon",
@@ -1449,6 +1497,14 @@
       "rel": "Internet se desplaza del centro al borde; latencia mínima como nueva variable competitiva. Web3 (Ethereum smart contracts, DeFi) es un fenómeno paralelo en CRIPTOGRAFÍA, no aquí."
     },
     {
+      "id": "turtles",
+      "cat": "ROBOT",
+      "year": 1949,
+      "label": "ELMER y ELSIE (1948–49)",
+      "desc": "William Grey Walter construye en Bristol sus tortugas cibernéticas ELMER y ELSIE: robots móviles autónomos con sensores de luz y contacto y circuitos analógicos mínimos.",
+      "rel": "Demuestran que reglas y realimentación simples pueden producir conducta emergente; anteceden a la robótica móvil autónoma."
+    },
+    {
       "id": "unimate",
       "cat": "ROBOT",
       "year": 1961,
@@ -1473,12 +1529,36 @@
       "rel": "Define la geometría que veremos en todos los brazos industriales modernos."
     },
     {
+      "id": "slam",
+      "cat": "ROBOT",
+      "year": 1986,
+      "label": "SLAM · mapa estocástico",
+      "desc": "Randall Smith, Matthew Self y Peter Cheeseman presentan el mapa estocástico, formulación fundacional para estimar a la vez la posición del robot y las relaciones espaciales inciertas de su entorno.",
+      "rel": "Base probabilística del problema que después se denominará SLAM: localizarse mientras se construye el mapa."
+    },
+    {
+      "id": "prometheus",
+      "cat": "ROBOT",
+      "year": 1994,
+      "label": "PROMETHEUS · VaMP/VITA-2",
+      "desc": "En la demostración final de PROMETHEUS, VaMP y VITA-2 recorren más de 1.000 km en autopistas próximas a París, con tráfico normal, cambios de carril y velocidades de hasta 130 km/h bajo supervisión humana de seguridad.",
+      "rel": "Prueba temprana de conducción basada en visión a escala real y eslabón europeo hacia los vehículos autónomos modernos."
+    },
+    {
       "id": "roomba",
       "cat": "ROBOT",
       "year": 2002,
       "label": "Roomba",
       "desc": "iRobot lanza Roomba: primer robot doméstico de éxito masivo. Más de 50 millones de unidades vendidas.",
       "rel": "Primera vez que la robótica entra al hogar como producto, no como demostración."
+    },
+    {
+      "id": "stanley",
+      "cat": "ROBOT",
+      "year": 2005,
+      "label": "Stanley · DARPA Grand Challenge",
+      "desc": "El vehículo autónomo Stanley, de Stanford, gana el DARPA Grand Challenge de 2005 al completar 132 millas de desierto en 6 h 53 min 58 s.",
+      "rel": "La combinación de aprendizaje, razonamiento probabilístico y sensores convierte la conducción autónoma en una plataforma de investigación viable."
     },
     {
       "id": "darpaUC",
@@ -1589,24 +1669,24 @@
       "cat": "SIM",
       "year": 2024,
       "label": "World Models · Sora",
-      "desc": "OpenAI Sora (15 feb 2024) y DeepMind Genie (paper arXiv 23 feb 2024): modelos generativos que aprenden la dinámica física al observar video. Sora genera vídeo 1-min físicamente consistente.",
-      "rel": "La simulación deja de programarse y se aprende. El modelo entiende intuitivamente la física al ver suficiente mundo."
+      "desc": "OpenAI presenta Sora (15 feb 2024) y Google DeepMind publica Genie (23 feb 2024): modelos generativos de vídeo o entornos interactivos que capturan regularidades visuales y parte de la dinámica observada, aunque fallan en física y causalidad.",
+      "rel": "Los modelos aprendidos se suman a la simulación programada; abren una vía para generar escenarios sin modelar cada regla a mano."
     },
     {
       "id": "cosmos",
       "cat": "SIM",
       "year": 2025,
-      "label": "NVIDIA Cosmos · Genesis 2",
-      "desc": "NVIDIA Cosmos lanzado en CES 2025 (6 ene 2025): plataforma de \"world foundation models\" para entrenar robots y vehículos en entornos sintéticos. Genesis 2 (sucesor del simulador open source Genesis).",
-      "rel": "Datos de entrenamiento se sintetizan: si la realidad no aporta suficientes ejemplos, la simulación los genera. Revoluciona robótica y conducción autónoma."
+      "label": "NVIDIA Cosmos",
+      "desc": "NVIDIA anuncia Cosmos en CES 2025 (6 ene): plataforma de modelos fundacionales de mundo, tokenizadores y canal de preparación de vídeo para desarrollar IA física en robótica y vehículos autónomos.",
+      "rel": "Permite generar y transformar vídeo sintético para ampliar datos y probar escenarios; complementa simuladores como Isaac Sim, no los sustituye."
     },
-    {
-      "id": "foundationSim",
-      "cat": "SIM",
-      "year": 2027,
-      "label": "Foundation simulation (esp.)",
-      "desc": "Convergencia esperada: un único modelo de fundación capaz de simular cualquier entorno físico (mecánico, fluido, biológico, social) con prompts en lenguaje natural. Sora + AlphaFold + Cosmos en una capa unificada.",
-      "rel": "Cierra el ciclo: si puedes simular cualquier mundo, puedes habitarlo antes de construirlo. Realidad como query."
+  {
+    "id": "foundationSim",
+    "cat": "SIM",
+    "year": 2027,
+    "label": "Foundation simulation (esp.)",
+    "desc": "Hipótesis editorial, no producto anunciado: modelos multimodales podrían combinar generación de escenarios, predicción y simuladores especializados mediante interfaces en lenguaje natural. No existe evidencia de un modelo único capaz de simular con fidelidad cualquier dominio físico.",
+    "rel": "Horizonte de convergencia entre modelos de mundo y simulación científica; se mantiene como escenario explícitamente especulativo para 2027."
     },
     {
       "id": "minimax",
@@ -1625,6 +1705,14 @@
       "rel": "Funda la disciplina de algoritmos sobre grafos; sustrato de routing internet, GPS, redes neuronales como grafos."
     },
     {
+      "id": "astar",
+      "cat": "ALG",
+      "year": 1968,
+      "label": "A* · búsqueda heurística",
+      "desc": "Peter Hart, Nils Nilsson y Bertram Raphael publican A* en 1968 en el contexto del proyecto Shakey de SRI: combina coste acumulado y una heurística del coste restante.",
+      "rel": "Generaliza la búsqueda de caminos óptimos y conecta algoritmos de grafos con navegación robótica y planificación de IA."
+    },
+    {
       "id": "quicksort",
       "cat": "ALG",
       "year": 1962,
@@ -1639,6 +1727,14 @@
       "label": "Knuth · TAOCP Vol 1",
       "desc": "Donald Knuth publica *The Art of Computer Programming* Vol 1. Formaliza el análisis riguroso de algoritmos como disciplina académica. Notación O() y análisis amortizado.",
       "rel": "Inventa la disciplina del análisis algorítmico. Aún hoy referencia obligada (Vol 4B publicado en 2022)."
+    },
+    {
+      "id": "strips",
+      "cat": "ALG",
+      "year": 1971,
+      "label": "STRIPS · planificación",
+      "desc": "Richard Fikes y Nils Nilsson publican STRIPS, un planificador que busca secuencias de operadores capaces de transformar un estado inicial en otro que satisface un objetivo.",
+      "rel": "Funda la planificación clásica y hace operativa en Shakey la cadena percepción → representación → plan → acción."
     },
     {
       "id": "cookLevin",
@@ -2028,11 +2124,6 @@
       "a": "expertSys",
       "b": "backprop",
       "t": "parallel"
-    },
-    {
-      "a": "winter",
-      "b": "backprop",
-      "t": "continues"
     },
     {
       "a": "dartmouth",
@@ -3318,6 +3409,156 @@
       "a": "o1",
       "b": "opus47",
       "t": "continues"
+    },
+    {
+      "a": "minimax",
+      "b": "turochamp",
+      "t": "enables"
+    },
+    {
+      "a": "turing36",
+      "b": "turochamp",
+      "t": "bridges"
+    },
+    {
+      "a": "turochamp",
+      "b": "deepblue",
+      "t": "continues"
+    },
+    {
+      "a": "mcp",
+      "b": "turtles",
+      "t": "parallel"
+    },
+    {
+      "a": "turtles",
+      "b": "shakey",
+      "t": "continues"
+    },
+    {
+      "a": "turingTest",
+      "b": "logicTheorist",
+      "t": "enables"
+    },
+    {
+      "a": "logicTheorist",
+      "b": "dartmouth",
+      "t": "parallel"
+    },
+    {
+      "a": "logicTheorist",
+      "b": "dendral",
+      "t": "continues"
+    },
+    {
+      "a": "dartmouth",
+      "b": "dendral",
+      "t": "continues"
+    },
+    {
+      "a": "lisp",
+      "b": "dendral",
+      "t": "enables"
+    },
+    {
+      "a": "dendral",
+      "b": "expertSys",
+      "t": "continues"
+    },
+    {
+      "a": "dijkstra_alg",
+      "b": "astar",
+      "t": "continues"
+    },
+    {
+      "a": "astar",
+      "b": "shakey",
+      "t": "enables"
+    },
+    {
+      "a": "astar",
+      "b": "strips",
+      "t": "continues"
+    },
+    {
+      "a": "strips",
+      "b": "shakey",
+      "t": "enables"
+    },
+    {
+      "a": "strips",
+      "b": "algAgents",
+      "t": "bridges"
+    },
+    {
+      "a": "winter",
+      "b": "lighthill",
+      "t": "continues"
+    },
+    {
+      "a": "lighthill",
+      "b": "expertSys",
+      "t": "continues"
+    },
+    {
+      "a": "expertSys",
+      "b": "winter2",
+      "t": "continues"
+    },
+    {
+      "a": "backprop",
+      "b": "winter2",
+      "t": "parallel"
+    },
+    {
+      "a": "winter2",
+      "b": "dbn",
+      "t": "continues"
+    },
+    {
+      "a": "shakey",
+      "b": "slam",
+      "t": "continues"
+    },
+    {
+      "a": "slam",
+      "b": "prometheus",
+      "t": "enables"
+    },
+    {
+      "a": "slam",
+      "b": "stanley",
+      "t": "enables"
+    },
+    {
+      "a": "prometheus",
+      "b": "stanley",
+      "t": "continues"
+    },
+    {
+      "a": "stanley",
+      "b": "darpaUC",
+      "t": "continues"
+    },
+    {
+      "a": "expertSys",
+      "b": "watson",
+      "t": "continues"
+    },
+    {
+      "a": "deepblue",
+      "b": "watson",
+      "t": "continues"
+    },
+    {
+      "a": "watson",
+      "b": "chatgpt",
+      "t": "bridges"
+    },
+    {
+      "a": "alphafold",
+      "b": "nobel2024",
+      "t": "bridges"
     }
   ]
 }

@@ -1,7 +1,7 @@
 ---
 columna: SUPERCOMP
 cat: SUP
-nodos_cubiertos: 8
+nodos_cubiertos: 9
 periodo: 1976 → 2025
 ---
 

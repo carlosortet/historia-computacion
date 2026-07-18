@@ -151,6 +151,16 @@ NVLink 6 aumenta el ancho de banda inter-GPU, crítico para modelos que no caben
 
 ---
 
+### 2027 · TPU v8 / Trainium 3 (esp.) — escenario de continuidad
+
+El grafo agrupa aquí una expectativa de evolución del silicio propio de Google y AWS, no productos con especificaciones verificadas. El cuello de botella se desplaza gradualmente del número de operaciones a la memoria y a la comunicación entre chips: ancho de banda, óptica coempaquetada y formatos numéricos de menor precisión son líneas de investigación plausibles.
+
+La versión y el año se mantienen como marcador especulativo para distinguir la trayectoria de los *hyperscalers* de la hoja de ruta pública de NVIDIA. Deberán revisarse cuando Google o AWS publiquen nombres, fechas y fichas técnicas oficiales.
+
+**Conduce a:** mayor integración de cómputo y red · **Depende de:** TPU v7 Ironwood (2025), Hyperscaler Silicon (2024)
+
+---
+
 ### 2027 · Vera Rubin Ultra (esp.) — NVIDIA
 
 **NVIDIA** Vera Rubin Ultra: integra en un solo package la CPU Vera (arquitectura arm-compatible diseñada por NVIDIA) con la GPU Rubin Ultra. NVLink directo entre CPU y GPU elimina el cuello de botella del bus PCIe. La CPU Vera diseñada explícitamente como acompañante de la GPU — no como CPU de propósito general sino como orquestador de workloads de IA.

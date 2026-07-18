@@ -1,7 +1,7 @@
 ---
 columna: MICRO+PC
 cat: PC
-nodos_cubiertos: 24
+nodos_cubiertos: 25
 periodo: 1963 → 2027
 ---
 

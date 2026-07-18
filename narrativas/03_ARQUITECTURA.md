@@ -65,7 +65,7 @@ La columna ARQUITECTURA es la historia de cómo la máquina de calcular se convi
 
 ### 1944 · Harvard Mark I — Howard Aiken
 
-**Howard Aiken** (Harvard + IBM) entrega el ASCC (*Automatic Sequence Controlled Calculator*), renombrado Harvard Mark I, en agosto de 1944. Características: electromecánico (relés, no válvulas), aproximadamente 4.300 kg, 765.000 piezas. Ejecuta secuencias de instrucciones codificadas en cinta de papel perforada. No es un ordenador de programa almacenado — el programa y los datos están separados — pero es el primer ordenador automático de propósito general en EE.UU. **Grace Hopper** aprende a programar en el Mark I. El famoso "bug" (la polilla) lo encontró Hopper en el Mark II (sucesor, 1947), no en el Mark I — pero la anécdota dio nombre al concepto de "bug de software".
+**Howard Aiken** (Harvard + IBM) entrega el ASCC (*Automatic Sequence Controlled Calculator*), renombrado Harvard Mark I, en agosto de 1944. Características: electromecánico (relés, no válvulas), aproximadamente 4.300 kg, 765.000 piezas. Ejecuta secuencias de instrucciones codificadas en cinta de papel perforada. No es un ordenador de programa almacenado —el programa y los datos están separados—, pero fue una de las primeras grandes máquinas automáticas de propósito general en EE.UU. **Grace Hopper** aprende a programar en el Mark I. En 1947, el equipo del Mark II encuentra una polilla en un relé y la pega en el registro con la nota "first actual case of bug being found". El episodio queda asociado a Hopper, pero *bug* y *debugging* ya se usaban en ingeniería.
 
 **Conduce a:** Compilador A-0 de Grace Hopper (1952) — ella aprende aquí · **Depende de:** cálculo diferencial de Babbage — Aiken conoce el diseño de la Máquina Analítica.
 

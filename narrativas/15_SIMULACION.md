@@ -11,7 +11,7 @@ periodo: 1947 → 2027
 
 ## El arco
 
-La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar integrales que no tienen solución analítica. En 50 años recorre el camino completo: meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en la ingeniería aeronáutica (1989), física en tiempo real para videojuegos que luego entrenan robots (2008), gemelos digitales industriales (2021-2022), y modelos de fundación que sintetizan entornos físicos completos sin necesidad de programarlos explícitamente (2025). El patrón: cada vez que la potencia de cómputo da un salto de orden de magnitud, una nueva clase de fenómenos pasa de "imposible de simular" a "simulable en tiempo útil". El problema que resuelve esta columna es epistemológico además de técnico: permite experimentar en mundos que no existen todavía antes de construirlos.
+La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar problemas que no tienen una solución analítica manejable. En ocho décadas recorre meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en ingeniería aeronáutica, física en tiempo real para videojuegos, gemelos digitales industriales y modelos generativos que proponen escenarios aprendidos de datos. Estos últimos no sustituyen una simulación científica validada: amplían el repertorio, con fidelidad y causalidad todavía limitadas. El patrón: cuando aumenta la potencia de cómputo, nuevos fenómenos pasan de “imposibles de simular” a “simulables en tiempo útil”.
 
 ## La cadena
 
@@ -41,7 +41,7 @@ En 1955, la **Joint Numerical Weather Prediction Unit** (USAF + USNavy + USWB) y
 
 SPICE resuelve las ecuaciones diferenciales de los componentes electrónicos (transistores, condensadores, resistencias) y predice el comportamiento del circuito antes de fabricarlo. Antes de SPICE, los diseñadores de chips construían prototipos físicos para cada iteración — proceso lento y caro.
 
-Sin SPICE no se diseña ningún chip moderno. Todos los EDA tools (Electronic Design Automation) de la industria descienden o compiten con SPICE.
+SPICE y sus variantes se convierten en una referencia de la simulación de circuitos. Las herramientas EDA actuales integran muchos otros métodos, pero la familia SPICE sigue siendo una pieza fundamental de la verificación analógica.
 
 **Conduce a:** CFD industrial (1989) como paralelo de simulación especializada · **Depende de:** [[04_ELECTRONICA#1959 · Circuito integrado]] — SPICE nace para simular ICs
 
@@ -49,7 +49,7 @@ Sin SPICE no se diseña ningún chip moderno. Todos los EDA tools (Electronic De
 
 ### 1989 · CFD industrial — Boeing y aeronáutica
 
-**Computational Fluid Dynamics** se vuelve estándar industrial en la aeronáutica y el automóvil. El hito canónico: el **Boeing 777** (certificado 1995) es el primer avión "100% diseñado en ordenador" sin maqueta física a escala completa. El gemelo digital computacional reemplaza el túnel de viento de madera.
+**Computational Fluid Dynamics** se vuelve una herramienta industrial habitual en aeronáutica y automoción. El **Boeing 777** (certificado en 1995) suele citarse como el primer avión comercial diseñado íntegramente mediante ensamblaje digital, sin construir una maqueta física a escala completa para resolver interferencias de piezas. Eso no eliminó los ensayos físicos ni el túnel de viento: el diseño digital los complementó y redujo prototipos.
 
 Los grupos de investigación clave: **NASA Ames**, grupos en Oxford, ONERA (Francia). Los códigos: FLUENT, OVERFLOW, CFL3D. La GPU todavía no existe como acelerador — estos cálculos corren en estaciones de trabajo SGI y superordenadores Cray.
 
@@ -103,35 +103,35 @@ La fusión: el gemelo digital no es ya una visualización sino un entorno en el 
 
 ### 2024 · World Models · Sora — OpenAI, DeepMind
 
-**OpenAI** presenta Sora (15 feb 2024): modelo de difusión latente entrenado sobre vídeo masivo que genera clips de hasta 1 minuto físicamente consistentes. Sora no programa física explícitamente — aprende la dinámica del mundo al ver cómo se mueven las cosas en miles de millones de frames.
+**OpenAI** presenta Sora (15 feb 2024): modelo generativo de vídeo capaz de producir clips de hasta un minuto en la demostración de investigación. Capta regularidades de movimiento y espacio a partir de datos, pero el propio informe reconoce fallos de física, causalidad y continuidad.
 
-**DeepMind** publica Genie (paper arXiv, 23 feb 2024): modelo generativo entrenado en plataformers 2D que aprende las reglas del mundo físico de videojuegos sin supervisión explícita. Con un solo frame como prompt, genera el videojuego completo.
+**Google DeepMind** publica Genie (paper arXiv, 23 feb 2024): modelo generativo entrenado en vídeos de plataformas 2D que produce entornos interactivos a partir de una imagen o una descripción, sin etiquetas de acciones durante el entrenamiento.
 
-La transición conceptual: la simulación deja de programarse con ecuaciones diferenciales y comienza a aprenderse de observaciones del mundo.
+La transición conceptual no sustituye la simulación numérica: añade modelos aprendidos capaces de proponer escenarios o aproximar dinámicas donde escribir todas las reglas resulta costoso.
 
 **Conduce a:** NVIDIA Cosmos (2025) · **Depende de:** Digital Twins (2022), [[11_IA#2023 · GPT-4]] y Transformer como motor generativo
 
 ---
 
-### 2025 · NVIDIA Cosmos · Genesis 2 — NVIDIA
+### 2025 · NVIDIA Cosmos — NVIDIA
 
-**NVIDIA** anuncia Cosmos en CES (6 ene 2025): plataforma de "world foundation models" específicamente diseñados para entrenar robots y vehículos autónomos en entornos sintéticos. Los modelos de Cosmos generan escenas físicamente coherentes desde descripciones textuales o imágenes de referencia.
+**NVIDIA** anuncia Cosmos en CES (6 ene 2025): una plataforma de modelos fundacionales de mundo, tokenizadores, filtros de seguridad y preparación acelerada de vídeo para desarrollar robots y vehículos autónomos. Sus modelos pueden generar o transformar vídeo condicionado por texto, imágenes y controles.
 
-**Genesis 2** (sucesor open source del simulador Genesis): simulador de propósito general para robótica y física, compatible con los modelos de Cosmos como backend.
+**Genesis** es otro proyecto, un motor físico open source publicado en diciembre de 2024 por un equipo independiente. No existe base documental para llamarlo “Genesis 2” ni para presentarlo como componente o sucesor de NVIDIA Cosmos; por eso se elimina esa fusión de la cronología.
 
-La lógica operativa: si necesitas millones de trayectorias de robot para entrenar una política robótica y el mundo real solo genera miles, la simulación genera los millones restantes. El ratio simulación/realidad pasa de 1:1 a 1000:1.
+La lógica operativa es ampliar datos reales con variaciones sintéticas, especialmente casos raros o peligrosos. Cosmos complementa simuladores deterministas como Isaac Sim y no garantiza por sí solo fidelidad física.
 
 **Conduce a:** Foundation Simulation (2027) · **Depende de:** World Models (2024), [[08_ROBOTICA#2024 · Robot Foundation Models]]
 
 ---
 
-### 2027 · Foundation simulation (esp.) — convergencia
+### 2027 · Foundation simulation (esp.) — hipótesis editorial
 
-Convergencia esperada: un único modelo de fundación capaz de simular cualquier entorno físico — mecánico, fluido, biológico, social — con prompts en lenguaje natural. Sora + AlphaFold + Cosmos en una capa unificada. Si describes "simula el plegamiento de esta proteína en un solvente acuoso a 37°C durante 10 microsegundos", el modelo genera la trayectoria.
+Este nodo no describe un producto anunciado ni una fecha de entrega. Formula una hipótesis comprobable: que modelos multimodales, modelos de mundo y simuladores especializados puedan coordinarse mediante lenguaje natural para generar escenarios, elegir herramientas y contrastar predicciones.
 
-La clave técnica habilitante: los modelos de fundación unificados aprenden física transferible entre dominios — la dinámica de fluidos comparte estructura matemática con la dinámica molecular que comparte estructura con los mercados financieros.
+La cautela es parte del argumento. Sora genera vídeo, AlphaFold predice estructuras y Cosmos amplía datos para IA física; ninguno simula por sí solo cualquier dominio ni garantiza validez causal. La convergencia plausible es una capa de orquestación entre modelos y solvers verificados, no una “física universal” aprendida.
 
-**Conduce a:** realidad como query; el mundo físico como dataset de validación · **Depende de:** NVIDIA Cosmos (2025), [[11_IA#2021 · AlphaFold 2]] como caso de demostración, [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] en paralelo
+**Conduce a:** nuevas interfaces para simulación asistida · **Depende de:** NVIDIA Cosmos (2025), [[11_IA#2021 · AlphaFold 2]] como caso científico distinto y [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] en paralelo
 
 ---
 

@@ -1,26 +1,26 @@
 ---
 titulo: Historia de la Computación — Hitos, Descubrimientos y Relaciones
 fecha_creacion: 2026-04-23
-fecha_actualizacion: 2026-04-26
-version: v0.11.0
+fecha_actualizacion: 2026-07-18
+version: v0.12.0-rc.1
 autor: Carlos Ortet
 tipo: knowledge / línea temporal interactiva
-estado: live deployed · v0.11.0 estable
+estado: candidato local · no desplegado
 url_publica: https://zoopa.es/files/historia-computacion-hitos-20260423.html
 url_mirror: https://carlosortet.github.io/historia-computacion/
 github: https://github.com/carlosortet/historia-computacion
-companion_html: historia-computacion-hitos-20260423.html
+companion_html: historia-computacion-hitos.html
 ---
 
-# Historia de la Computación · v0.11.0
+# Historia de la Computación · v0.12.0-rc.1
 
-> Línea temporal interactiva con **214 hitos verificados** y **322 relaciones causales** que cubren la historia de la computación desde la Pascalina de Pascal (1642) hasta los modelos esperados para 2027.
+> Línea temporal interactiva con **226 hitos documentados**, **350 relaciones tipificadas** y **222 referencias** que recorre la historia de la computación desde la Pascalina de Pascal (1642) hasta escenarios esperados para 2027.
 
 > **🌐 Página en vivo (autoritativa):** https://zoopa.es/files/historia-computacion-hitos-20260423.html
 > **🪞 Mirror (GitHub Pages):** https://carlosortet.github.io/historia-computacion/
 > **📦 Repo público:** https://github.com/carlosortet/historia-computacion
 
-> ⚠️ **Este markdown es un índice estructural.** El contenido completo, interactivo (grafo SVG, tooltips, expandibles, callout cuántico, glosario) está en el HTML companion. Para auditar/editar hitos: editar `historia-computacion-hitos-20260423.html` directamente.
+> ⚠️ **Este markdown es un índice estructural.** La fuente canónica de nodos y relaciones es `data/graph.json`; los arrays del HTML no se editan directamente. Después de cualquier cambio se ejecuta `node scripts/sync-graph.mjs`. Las narrativas se editan en `narrativas/*.md` y se regeneran con `python3 _generador_narrativas_html.py`.
 
 ---
 
@@ -33,20 +33,20 @@ companion_html: historia-computacion-hitos-20260423.html
 | # | Columna | Color | Cobertura resumida | Hitos clave |
 |---|---|---|---|---|
 | 1 | **LÓGICA** | IBM blue | Fundamentos matemáticos | Boole 1847 · Frege 1879 · Gödel 1931 · Shannon 1937 · HoTT 2013 · Lean 4 2021 · AlphaProof 2024 |
-| 2 | **ALGORITMOS** | Navy | Algoritmos fundamentales | Minimax 1928 · Dijkstra 1956 · Quicksort 1962 · Knuth 1968 · Cook-Levin 1971 · DH 1976 · RSA 1977 · PageRank 1998* · MapReduce 2004 · Nakamoto 2008 · Attention 2017* · Agentic 2024 |
+| 2 | **ALGORITMOS** | Navy | Algoritmos fundamentales | Minimax 1928 · Dijkstra 1959 · A* 1968 · Quicksort 1962 · Knuth 1968 · STRIPS 1971 · Cook-Levin 1971 · DH 1976 · RSA 1977 · PageRank 1998* · MapReduce 2004 · Nakamoto 2008 · Attention 2017* · Agentic 2024 |
 | 3 | **ARQUITECTURA** | IBM red | Concepto de "ordenador" | Babbage 1837 · Lovelace 1843 · Turing 1936 · von Neumann 1945 · Autómatas autoreplicantes 1948 · EDSAC 1949 |
 | 4 | **ELECTRÓNICA** | IBM yellow | De válvulas a chips | Z3 1941 · Colossus 1944 · ENIAC 1946 · Transistor 1947 · IC 1959 · Moore 1965 · Fin Moore 2019 · Project Silica 2019 · GAA 2022 |
 | 5 | **SOFTWARE** | IBM green | OS, lenguajes, dev infra | A-0 1952 · FORTRAN 1957 · COBOL 1959 · LISP 1958 · ALGOL 1960 · Dijkstra 1968 · Unix 1969 · C 1973 · GNU 1983 · Linux 1991 · Git 2005 · Docker 2013 · Copilot 2021 · Coding agents 2024 |
 | 6 | **PARADIGMAS** | Purple | Paradigmas de programación (renombrado de POO) | Simula 1967 · Smalltalk 1980 · C++ 1985 · Python 1991 · Java 1995 · JavaScript 1995 · TDD/Ágil 2001 · Funcional 2007 · Go+Rust 2010 · Swift+TS 2014 · Microservicios 2014 · Vibe Coding 2025 |
 | 7 | **MICRO+PC** | IBM orange | Microprocesador y PC | Intel 4004 1971 · 8008 1972 · 8080 1974 · Altair 1975 · Apple I/II 1976-77 · IBM PC 1981 · Mac 1984 · RISC 1980 · 386 1985 · Pentium 1993 · Athlon 64 2003 · Core 2 Duo 2006 · iPhone 2007 · Android 2008 · RISC-V 2010 · Raspberry Pi 2012 · Ryzen 2017 · M1 2020 · NPU mainstream 2024 · M5+18A 2026 · M6+Vera 2027 |
-| 8 | **ROBÓTICA** | Dark orange | Industrial → autónoma → VLA | Unimate 1961 · Shakey 1972 · PUMA 1978 · Roomba 2002 · DARPA UC 2007 · Spot 2015 · Humanoides 2024 · Robot FM 2024 (π0) · Cross-embodiment 2027 esp. |
+| 8 | **ROBÓTICA** | Dark orange | Reactiva → industrial → autónoma → VLA | Grey Walter 1948–49 · Unimate 1961 · Shakey 1966–72 · PUMA 1978 · SLAM 1986 · PROMETHEUS 1994 · Roomba 2002 · Stanley 2005 · DARPA UC 2007 · Spot 2015 · Humanoides y Robot FM 2024 · Cross-embodiment 2027 esp. |
 | 9 | **INTERNET** | Dark green | Red → web → cloud → edge | ARPANET 1969 · TCP/IP 1983 · WWW 1989 · Mosaic 1993 · Google 1998 · AWS 2006 · Kubernetes 2014 · Edge+Web3 2020 |
 | 10 | **DATA** | Light purple | Bases de datos | Codd 1970 · System R 1974 · Oracle 1979 · PostgreSQL/MySQL 1995-97 · NoSQL 2007 · FAISS 2017 · Vector DBs 2019 · pgvector+Iceberg 2024 · MCP 2024 · Agentic memory 2027 esp. |
-| 11 | **IA** | Pink | McCulloch-Pitts → LLMs | McCulloch-Pitts 1943 · Turing test 1950 · Dartmouth 1956 · Perceptrón 1958 · ELIZA 1965 · Invierno 1969 · Sistemas expertos 1980 · Backprop 1986 · Deep Blue 1997 · LeNet-5 1998 · DBN 2006 · ImageNet 2009 · AlexNet 2012 · Word2Vec 2013 · GANs 2014 · AlphaGo 2016 · Transformer 2017 · AlphaFold 1 2018 · BERT+GPT-1 2018 · GPT-3 2020 · AlphaFold 2 2021 · ChatGPT 2022 · Diffusion 2022 · GPT-4+LLaMA 2023 · o1 2024 · Nobel Hopfield+Hinton 2024 · DeepSeek-R1 2025 · Claude Opus 4.7 2026 |
+| 11 | **IA** | Pink | McCulloch-Pitts → agentes | McCulloch-Pitts 1943 · Turochamp 1948 · Turing test 1950 · Logic Theorist 1955–56 · Dartmouth 1956 · Perceptrón 1958 · DENDRAL 1965 · ELIZA 1964–66 · Lighthill 1973 · Sistemas expertos 1980 · segundo invierno 1987 · Backprop 1986 · Deep Blue 1997 · Watson 2011 · AlexNet 2012 · AlphaGo 2016 · Transformer 2017 · AlphaFold · ChatGPT 2022 · Nobel Física+Química 2024 · DeepSeek-R1 2025 · Claude Opus 4.7 2026 |
 | 12 | **PARALELISMO** | Cyan | GPUs + ASICs IA (renombrado de GPU) | GeForce 256 1999 · Shaders 2001 · CUDA 2006 · OpenCL 2009 · TPU v1 2015 · Tensor Cores 2017 · TPU v2 2017 · Cerebras WSE-1 2019 · TPU v5p 2023 · Hyperscaler Si 2024 · Etched 2024 · TPU v6 Trillium 2024 · TPU v7 Ironwood 2025 · NVIDIA Rubin 2026 · TPU v8 2027 esp. · Vera Rubin Ultra 2027 esp. |
-| 13 | **CUÁNTICA** | Magenta | Teoría → chips → FTQC | Benioff 1980 · Feynman 1981-82 · Deutsch 1985 · Shor 1994 · QEC qubit lógico 1995-97 · Grover 1996 · 2 qubits NMR 1998 · Sycamore 2019 · IBM Heron+System Two 2023 · Willow 2024 · Estim. ruptura RSA 2024 · MS Majorana 1 2025 · IBM Loon+Nighthawk 2025 · IBM Cockatoo 2027 esp. |
+| 13 | **CUÁNTICA** | Magenta | Teoría → chips → FTQC | Benioff 1980 · Feynman 1981–82 · Deutsch 1985 · Shor 1994 · QEC 1995–97 · Grover 1996 · 2 qubits NMR 1998 · Sycamore 2019 · IBM Heron 2023 · Willow 2024 · estim. ruptura RSA 2024 · MS Majorana 1 2025 (en debate) · IBM Loon+Nighthawk 2025 · IBM Cockatoo 2027 esp. |
 | 14 | **SUPERCOMPUTACIÓN** | Teal | TF → PF → EF | Cray-1 1976 · ASCI Red 1997 · Roadrunner 2008 · Fugaku 2020 · Frontier 2022 · Aurora 2024 · El Capitan 2024 · JUPITER EU 2025 |
-| 15 | **SIMULACIÓN** | Bronze | Monte Carlo → World Models | Monte Carlo 1947 · ENIAC weather 1950 · SPICE 1973 · CFD 1989 · NKS Wolfram 2002 · PhysX/Bullet 2008 · Omniverse 2021 · Digital Twins 2022 · Sora/Genie 2024 · NVIDIA Cosmos 2025 · Foundation simulation 2027 esp. |
+| 15 | **SIMULACIÓN** | Bronze | Monte Carlo → World Models | Monte Carlo 1947 · ENIAC weather 1950 · SPICE 1973 · CFD 1989 · NKS Wolfram 2002 · PhysX/Bullet 2008 · Omniverse 2021 · Digital Twins 2022 · Sora/Genie 2024 · NVIDIA Cosmos 2025 · Foundation simulation 2027 (hipótesis editorial) |
 
 > **\*** Marcadores `*1` y `*2` señalan duplicidades conceptuales: PageRank también está en INTERNET (como producto Google); Attention también en IA (como modelo Transformer).
 
@@ -112,6 +112,7 @@ Sección dedicada al "eslabón olvidado" entre el System/3 y el IBM PC. Incluye:
 
 ## Versiones · changelog
 
+- **v0.12.0-rc.1** (2026-07-18, local; no desplegada) — Auditoría IA y robótica: 226 nodos · 350 relaciones · 222 referencias. Doce nodos nuevos, correcciones de ELIZA, inviernos de la IA, Nobel 2024, Cosmos/Genesis y Opus 4.7; cautelas científicas sobre Majorana 1 y escenarios 2027; grafo canónico en JSON y validadores reproducibles.
 - **v0.11.0** (2026-04-26) — **GitHub Pages mirror activado**: `https://carlosortet.github.io/historia-computacion/` sirve la última versión del repo automáticamente en cada `git push` (sin esperar TTL Cloudflare). `index.html` con redirección + URL canónica preservada hacia Zoopa para evitar conflicto SEO. Backup público permanente · cache invalidation instantánea · URLs versionables por commit hash para citas académicas.
 - **v0.10.0** (2026-04-26) — **Accesibilidad WCAG 2.1 AA del grafo SVG**: cada nodo ahora es focuseable (`tabindex="0"`, `role="button"`, `aria-label` completo con año + hito + descripción + relación) · tooltip declarado como `role="tooltip"` con `aria-live="polite"` y `aria-hidden` sincronizado · navegación por teclado: `Tab` recorre nodos en orden cronológico, `Enter`/`Space` aísla relaciones, `Esc` resetea · tooltip se posiciona automáticamente bajo el nodo cuando se llega por focus · ring visual `:focus-visible` con outline amarillo IBM + glow drop-shadow.
 - **v0.9.0** (2026-04-26) — **Tier A SEO + Tier B OG + Tier C a11y + look 80s**: title 54 chars, description 150 chars, JSON-LD image fix · OG image 1200×630 generada con Nano Banana 2 (estética IBM × SGI) · `<main>`, skip-link, aria-labels, theme-color, favicon SVG inline · emojis modernos eliminados → símbolos 80s (`►`, `▸`, `>`) · cabeceras de tabla en **fósforo verde CRT** (`#33ff66` + glow) con cursor `▮` parpadeante al final.
@@ -126,10 +127,10 @@ Sección dedicada al "eslabón olvidado" entre el System/3 y el IBM PC. Incluye:
 
 ## Pendientes próximas iteraciones
 
-- **v0.12.0 (próxima)** — i18n: estructura bilingüe ES/EN con toggle inline, `hreflang`, JSON-LD multilingual + UI strings traducidas
-- **v0.13.0-v0.14.0** — Traducción contenido (214 nodos + 322 aristas + tablas extra) a EN
-- **v0.15.0** — Touch gestures mobile (pinch-zoom, two-finger pan)
-- **v0.16.0** — Touch targets 44×44 mínimo + role="tooltip" refinements
+- **v0.13.0 (próxima)** — i18n: estructura bilingüe ES/EN con toggle inline, `hreflang`, JSON-LD multilingual + UI strings traducidas
+- **v0.14.0-v0.15.0** — Traducción de 226 nodos, 350 relaciones y tablas extra a EN
+- **v0.16.0** — Touch gestures mobile (pinch-zoom, two-finger pan)
+- **v0.17.0** — Touch targets 44×44 mínimo + role="tooltip" refinements
 - **Backlog** — Cloudflare API token automatizado (purga cache en cada deploy) · CHANGELOG.md formal separado del git log
 
 ## Contribuciones

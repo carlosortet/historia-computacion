@@ -69,7 +69,7 @@ Java masifica la POO en entornos corporativos. J2EE (1999) la lleva a los servid
 
 **Brendan Eich** diseña JavaScript en 10 días en Netscape, mayo 1995. Originalmente "Mocha", luego "LiveScript", renombrado JavaScript para aprovechar el hype de Java (sin relación técnica). Estandarizado como ECMAScript en 1997.
 
-Durante su primera década, JavaScript es el lenguaje que nadie confiesa usar. Node.js (2009, Ryan Dahl) lo saca del navegador y lo instala en servidores. Con el tiempo pasa a ser el lenguaje más usado del mundo. Es el único lenguaje nativo del navegador hasta que WebAssembly llega en 2019.
+Durante su primera década, JavaScript carga con una reputación ambivalente. Node.js (2009, Ryan Dahl) lo extiende del navegador al servidor y, con el tiempo, se convierte en uno de los lenguajes más utilizados. WebAssembly, estandarizado como recomendación web en 2019, añade al navegador un formato binario portátil que convive con JavaScript; no es un reemplazo directo ni un único lenguaje nuevo.
 
 **Conduce a:** [[#2014 · Swift + TypeScript]] · [[#2007 · Renacimiento funcional]] (paralelo)
 
@@ -143,7 +143,7 @@ No es una persona ni una empresa: es un patrón que emerge en paralelo en múlti
 
 El nombre es provocador y preciso a la vez: el programador no necesita saber el nombre de la función, solo la intención. Es el cierre del arco que empieza con el compilador A-0 de Hopper (1952): cada salto de abstracción aleja al humano un paso más de los bits.
 
-**Depende de:** [[05_SOFTWARE#2024 · Coding agents]] · [[11_IA#2026 · Claude Opus 4.7 · 1M]] (como soporte de razonamiento)
+**Depende de:** [[05_SOFTWARE#2024 · Coding agents]] · [[11_IA#2026 · Claude Opus 4.7 · agentes]] (como soporte de razonamiento)
 
 ---
 
@@ -189,7 +189,7 @@ Lo que esta columna **aporta** a otras columnas:
 - ↘ Smalltalk-80 → habilita [[07_MICRO_PC#1984 · Macintosh]] (la GUI de Mac hereda conceptos PARC/Smalltalk)
 - ↘ Microservicios → habilita [[09_INTERNET#2014 · Kubernetes]] (la demanda de orquestación nace de los microservicios)
 - ↘ Python → habilita [[11_IA#2012 · AlexNet]] (puente crítico al ecosistema IA)
-- ↘ Vibe Coding → habilita [[11_IA#2026 · Claude Opus 4.7 · 1M]] (relación recíproca de soporte)
+- ↘ Vibe Coding → habilita [[11_IA#2026 · Claude Opus 4.7 · agentes]] (relación recíproca de soporte)
 
 ## Lectura siguiente
 

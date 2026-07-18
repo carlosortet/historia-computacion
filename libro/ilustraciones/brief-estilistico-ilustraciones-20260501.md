@@ -126,7 +126,7 @@ Cuando una ilustración lleva texto (caption, fecha, nombre):
 | Atributo | Especificación |
 |----------|----------------|
 | Formato | A2 plegado en interior del libro (594×420mm) |
-| Contenido | Mapa visual del Hilo Invisible · 270 personas · 322 conexiones · cronología 1642-2026 |
+| Contenido | Mapa visual del Hilo Invisible · 226 hitos · 350 relaciones · cronología 1642–2027 |
 | Estilo aspiracional | "Joan Miró se cruza con Edward Tufte se cruza con Stefan Sagmeister" |
 | Color | Paleta de 4 colores máximo (sepia + azul tinta + dorado + crema) |
 | Producción | Encargo a ilustrador profesional · presupuesto 2.500-4.000€ |

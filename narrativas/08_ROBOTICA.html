@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>En 1961, un brazo hidráulico mueve piezas calientes en una cadena de montaje de GM en New Jersey. En 2027, se espera el primer modelo de fundación robótica capaz de habitar cualquier cuerpo físico —humanoide, brazo industrial, dron, vehículo— sin reentrenamiento. Entre ambos extremos, la columna ROBÓTICA narra tres transiciones: de manipulación programada a percepción autónoma, de laboratorio a producto de consumo, y de programación por tarea a aprendizaje generalista. La columna recibe de IA (el perceptrón, el Transformer) y de PC (Raspberry Pi, iPhone) sus habilitadores clave.</p>
+    <p>En 1948–49, dos tortugas electrónicas demuestran en Bristol que unos pocos sensores y bucles de realimentación pueden producir conducta autónoma. En 2027, la industria espera modelos de fundación robótica capaces de transferir habilidades entre cuerpos físicos distintos. Entre ambos extremos, la columna ROBÓTICA narra cuatro transiciones: de control reactivo a planificación, de manipulación programada a navegación probabilística, de laboratorio a producto de consumo y de programación por tarea a aprendizaje generalista. La columna recibe de ALGORITMOS (A*, STRIPS), IA (Transformer) y PC (Raspberry Pi) sus habilitadores clave.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -545,9 +545,18 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">La cadena</h2>
     </div>
     <hr class="section-rule">
-    <div class="chain-item" id="1961-unimate">
+    <div class="chain-item" id="1949-elmer-y-elsie-1948-49">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">A</span>
+        <span class="chain-year">1949</span>
+        <h3 class="chain-title">ELMER y ELSIE (1948–49)&nbsp;<span class="chain-person">— William Grey Walter</span></h3>
+      </div>
+      <div class="chain-body"><p>El neurofisiólogo <strong>William Grey Walter</strong> construye en el Burden Neurological Institute de Bristol dos robots móviles analógicos, ELMER y ELSIE. Sus “tortugas” combinan sensores de luz y contacto con circuitos muy simples: buscan una fuente luminosa, evitan obstáculos y modifican su conducta cuando la batería necesita recarga.</p><p>No son ordenadores móviles en el sentido actual. Su relevancia está en la cibernética: muestran que la conducta aparentemente compleja puede emerger de realimentación, cuerpo y entorno, sin un plan central detallado. La Universidad de Bristol fecha su construcción entre 1948 y 1949; el grafo usa 1949 como punto de ordenación.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1972-shakey-sri">#1972 · Shakey · SRI</a> · <strong>Depende de:</strong> <a href="11_IA.html#1943-neurona-artificial">11_IA#1943 · Neurona artificial</a> como contexto cibernético paralelo</div>
+    </div>
+    <div class="chain-item" id="1961-unimate">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">B</span>
         <span class="chain-year">1961</span>
         <h3 class="chain-title">Unimate&nbsp;<span class="chain-person">— George Devol, Joseph Engelberger</span></h3>
       </div>
@@ -556,34 +565,61 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1972-shakey-sri">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">B</span>
+        <span class="badge" aria-hidden="true">C</span>
         <span class="chain-year">1972</span>
         <h3 class="chain-title">Shakey · SRI&nbsp;<span class="chain-person">— Charles Rosen, Nils Nilsson, Bertram Raphael</span></h3>
       </div>
       <div class="chain-body"><p><strong>SRI International</strong> construye Shakey entre 1966 y 1972. El equipo, liderado por <strong>Charles Rosen</strong> y con contribuciones de <strong>Nils Nilsson</strong> y <strong>Bertram Raphael</strong>, combina por primera vez tres capacidades en un solo sistema: visión por computador (cámara de TV), planificación simbólica (planificador STRIPS — Stanford Research Institute Problem Solver) y movimiento físico autónomo.</p><p>Shakey se mueve a ~1 m/min, tarda minutos en planificar cada acción y solo opera en un entorno de bloques simples. Pero demuestra que un robot puede razonar sobre su entorno antes de actuar. STRIPS influye en toda la planificación en IA durante décadas. El nombre viene del temblor que producían sus motores.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> (paralelo) · <strong>Depende de:</strong> <a href="11_IA.html#1958-perceptron">11_IA#1958 · Perceptrón</a> (el conexionismo temprano habilita la visión)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> SLAM (1986) · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1968-a-busqueda-heuristica">02_ALGORITMOS#1968 · A* · búsqueda heurística</a>, <a href="02_ALGORITMOS.html#1971-strips-planificacion">02_ALGORITMOS#1971 · STRIPS · planificación</a></div>
     </div>
     <div class="chain-item" id="1978-puma-600">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">C</span>
+        <span class="badge" aria-hidden="true">D</span>
         <span class="chain-year">1978</span>
         <h3 class="chain-title">PUMA 600&nbsp;<span class="chain-person">— Victor Scheinman, Unimation</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Victor Scheinman</strong> diseña el PUMA (Programmable Universal Machine for Assembly): brazo eléctrico con 6 grados de libertad, encoder en cada articulación, controlado por minicomputador PDP-11. Unimation lo comercializa desde 1978.</p><p>PUMA define la geometría de brazo articulado que veremos en prácticamente todos los robots industriales de los 40 años siguientes: KUKA, Fanuc, ABB. La programación por teach-pendant (guiar el brazo con el operador) se convierte en estándar. Más de 100.000 unidades instaladas en los años 80.</p></div>
+      <div class="chain-body"><p><strong>Victor Scheinman</strong> diseña el PUMA (Programmable Universal Machine for Assembly): brazo eléctrico con 6 grados de libertad, encoder en cada articulación, controlado por minicomputador PDP-11. Unimation lo comercializa desde 1978.</p><p>PUMA se convierte en una plataforma de referencia para automatización, investigación y enseñanza, y ayuda a consolidar la geometría del brazo articulado que adoptan numerosos robots posteriores. La programación mediante <em>teach pendant</em> —guiar y registrar posiciones con un mando— se convierte en una práctica habitual. Se elimina aquí una cifra de instalaciones no respaldada por una fuente primaria sólida.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2002-roomba">#2002 · Roomba</a></div>
+    </div>
+    <div class="chain-item" id="1986-slam-mapa-estocastico">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">E</span>
+        <span class="chain-year">1986</span>
+        <h3 class="chain-title">SLAM · mapa estocástico&nbsp;<span class="chain-person">— Smith, Self y Cheeseman</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Randall Smith</strong>, <strong>Matthew Self</strong> y <strong>Peter Cheeseman</strong> presentan en 1986 una representación probabilística de relaciones espaciales —el <em>stochastic map</em>— que permite actualizar de forma incremental la posición estimada del robot, los objetos del mapa y la incertidumbre de ambas.</p><p>El término SLAM (<em>simultaneous localization and mapping</em>) se consolida más tarde, por lo que es más preciso hablar aquí de una formulación fundacional y no de una invención instantánea. El problema es circular: para hacer un mapa hay que saber dónde está el robot; para localizar el robot hace falta un mapa. El enfoque probabilístico permite resolver ambos a la vez.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> PROMETHEUS (1994), Stanley (2005), robótica móvil moderna · <strong>Depende de:</strong> <a href="#1972-shakey-sri">#1972 · Shakey · SRI</a></div>
+    </div>
+    <div class="chain-item" id="1994-prometheus-vamp-vita-2">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">F</span>
+        <span class="chain-year">1994</span>
+        <h3 class="chain-title">PROMETHEUS · VaMP/VITA-2&nbsp;<span class="chain-person">— Ernst Dickmanns y equipos europeos</span></h3>
+      </div>
+      <div class="chain-body"><p>En la demostración final del programa europeo <strong>PROMETHEUS</strong>, los vehículos VaMP y VITA-2 recorren más de 1.000 km por autopistas próximas a París, en tráfico normal y a velocidades de hasta 130 km/h. Los sistemas usan visión para mantener carril, seguir vehículos y efectuar cambios de carril; llevan conductores de seguridad capaces de intervenir.</p><p>La precisión editorial importa: no eran coches comerciales sin supervisión, sino demostradores de investigación muy avanzados. Aun así, prueban en 1994 que la percepción visual y el control automático pueden funcionar a velocidad de autopista fuera de un circuito cerrado.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Stanley (2005) · <strong>Depende de:</strong> SLAM y navegación probabilística como contexto técnico</div>
     </div>
     <div class="chain-item" id="2002-roomba">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">2002</span>
         <h3 class="chain-title">Roomba&nbsp;<span class="chain-person">— iRobot (Colin Angle, Helen Greiner, Rodney Brooks)</span></h3>
       </div>
       <div class="chain-body"><p><strong>iRobot</strong> lanza el Roomba en septiembre de 2002. <strong>Colin Angle</strong> (CEO), <strong>Helen Greiner</strong> (presidenta) y <strong>Rodney Brooks</strong> (director técnico, también fundador de la empresa y profesor en MIT) llevan 10 años trabajando en robótica móvil. El precio inicial es 199 USD.</p><p>El Roomba no usa un mapa del hogar: navega con una combinación de sensores de infrarrojos, contacto y algoritmos probabilísticos que cubren el suelo de forma estadística. Es suficiente para limpiar. Más de 50 millones de unidades vendidas hasta 2024. Primera vez que la robótica entra al hogar como producto de serie, no como demostración de laboratorio.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2007-darpa-urban-challenge">#2007 · DARPA Urban Challenge</a> (paralelo) · <strong>Depende de:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Stanley (2005) como paralelo de maduración de la robótica móvil · <strong>Depende de:</strong> <a href="#1978-puma-600">#1978 · PUMA 600</a> como trayectoria de producto robótico</div>
+    </div>
+    <div class="chain-item" id="2005-stanley-darpa-grand-challenge">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">H</span>
+        <span class="chain-year">2005</span>
+        <h3 class="chain-title">Stanley · DARPA Grand Challenge&nbsp;<span class="chain-person">— Sebastian Thrun y Stanford Racing Team</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Stanley</strong>, un Volkswagen Touareg modificado por Stanford, gana el DARPA Grand Challenge del 8 de octubre de 2005. Completa 132 millas de desierto en 6 h 53 min 58 s sin conducción humana, usando láseres, cámaras, radar, GPS y una arquitectura que combina aprendizaje automático y razonamiento probabilístico.</p><p>El valor del hito no es solo ganar una carrera: cinco vehículos terminan el recorrido, mientras que en la edición de 2004 ninguno había superado el 5 % del trayecto. La conducción autónoma pasa de promesa frágil a programa de ingeniería reproducible.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2007-darpa-urban-challenge">#2007 · DARPA Urban Challenge</a> · <strong>Depende de:</strong> SLAM (1986), PROMETHEUS (1994)</div>
     </div>
     <div class="chain-item" id="2007-darpa-urban-challenge">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">2007</span>
         <h3 class="chain-title">DARPA Urban Challenge&nbsp;<span class="chain-person">— Sebastian Thrun, Chris Urmson</span></h3>
       </div>
@@ -592,7 +628,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2015-spot-boston-dynamics">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">2015</span>
         <h3 class="chain-title">Spot · Boston Dynamics&nbsp;<span class="chain-person">— Marc Raibert</span></h3>
       </div>
@@ -601,16 +637,16 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2024-humanoides-comerciales">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Humanoides comerciales&nbsp;<span class="chain-person">— múltiples empresas</span></h3>
       </div>
-      <div class="chain-body"><p>Primera ola comercial de robots humanoides: <strong>Figure 01</strong> (Figure AI, Brett Adcock), <strong>Tesla Optimus Gen 2</strong> (Elon Musk, liderazgo de ingeniería por <strong>Milan Kovac</strong>), <strong>1X NEO</strong> (Halodi Robotics, Norway), <strong>Apptronik Apollo</strong> (Jeff Cardenas, University of Texas), <strong>Unitree H1</strong> (Wang Xingxing, China).</p><p>El habilitador común: servomotores eléctricos económicos (costes caídos 10× en una década por la industria de los drones y los VEs) más modelos de lenguaje grandes que permiten razonamiento de sentido común. Amazon contrata 750 robots Figure para sus almacenes en 2024. BMW integra Figure en su planta de Spartanburg, Carolina del Sur.</p></div>
+      <div class="chain-body"><p>Primera ola comercial de robots humanoides: <strong>Figure 01</strong> (Figure AI, Brett Adcock), <strong>Tesla Optimus Gen 2</strong> (Elon Musk, liderazgo de ingeniería por <strong>Milan Kovac</strong>), <strong>1X NEO</strong> (Halodi Robotics, Norway), <strong>Apptronik Apollo</strong> (Jeff Cardenas, University of Texas), <strong>Unitree H1</strong> (Wang Xingxing, China).</p><p>El habilitador común: servomotores eléctricos más asequibles, mejores baterías, percepción aprendida y modelos de lenguaje que pueden traducir instrucciones a planes. En 2024 BMW y Figure anuncian un despliegue piloto en la planta de Spartanburg. Es todavía una fase de validación industrial, no una adopción masiva demostrada.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <strong>Depende de:</strong> <a href="11_IA.html#2017-transformer">11_IA#2017 · Transformer</a> · <a href="07_MICRO_PC.html#2012-raspberry-pi">07_MICRO_PC#2012 · Raspberry Pi</a> (hardware barato como puente)</div>
     </div>
     <div class="chain-item" id="2024-robot-foundation-models">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Robot Foundation Models&nbsp;<span class="chain-person">— Sergey Levine, equipo Physical Intelligence</span></h3>
       </div>
@@ -619,12 +655,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2027-robot-fm-cross-embodiment-esp">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2027</span>
         <h3 class="chain-title">Robot FM cross-embodiment (esp.)&nbsp;<span class="chain-person">— expectativa industria</span></h3>
       </div>
       <div class="chain-body"><p>Próxima frontera esperada: modelos VLA verdaderamente generalistas que transfieren entre plataformas físicas radicalmente distintas (humanoide, brazo industrial, dron, vehículo) sin fine-tuning. Los candidatos son los sucesores de π0 (π2/π3), RT-3 y sucesores de OpenVLA escalando a billion+ trayectorias de entrenamiento.</p><p>El paralelismo con los LLMs es explícito en la industria: un único modelo de lenguaje entiende inglés, francés y código; un único modelo robótico debería entender Spot, Figure y un brazo KUKA.</p></div>
-      <div class="chain-rel"><strong>Depende de:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <a href="15_SIMULACION.html#2025-nvidia-cosmos-genesis-2">15_SIMULACION#2025 · NVIDIA Cosmos · Genesis 2</a> (simulación sintética de datos de entrenamiento) · <a href="11_IA.html#2026-claude-opus-4-7-1m">11_IA#2026 · Claude Opus 4.7 · 1M</a> (razonamiento de alto nivel para planificación)</div>
+      <div class="chain-rel"><strong>Depende de:</strong> <a href="#2024-robot-foundation-models">#2024 · Robot Foundation Models</a> · <a href="15_SIMULACION.html#2025-nvidia-cosmos">15_SIMULACION#2025 · NVIDIA Cosmos</a> (datos sintéticos de entrenamiento) · <a href="11_IA.html#2026-claude-opus-4-7-agentes">11_IA#2026 · Claude Opus 4.7 · agentes</a> (razonamiento de alto nivel para planificación)</div>
     </div>
   </section>
 
@@ -642,6 +678,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <th>País/Institución</th>
       </tr></thead>
       <tbody>
+        <tr>
+          <td>1949</td>
+          <td>William Grey Walter</td>
+          <td>ELMER y ELSIE; conducta cibernética emergente</td>
+          <td>Burden Neurological Institute, Bristol</td>
+        </tr>
         <tr>
           <td>1954</td>
           <td>George Devol</td>
@@ -679,6 +721,30 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Unimation / Stanford, EE.UU.</td>
         </tr>
         <tr>
+          <td>1986</td>
+          <td>Randall Smith</td>
+          <td>Mapa estocástico; base de SLAM</td>
+          <td>SRI, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1986</td>
+          <td>Matthew Self</td>
+          <td>Mapa estocástico; base de SLAM</td>
+          <td>SRI, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1986</td>
+          <td>Peter Cheeseman</td>
+          <td>Incertidumbre probabilística en robótica</td>
+          <td>SRI / NASA Ames, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1994</td>
+          <td>Ernst Dickmanns</td>
+          <td>VaMP y visión dinámica para conducción</td>
+          <td>Universität der Bundeswehr München, Alemania</td>
+        </tr>
+        <tr>
           <td>1992</td>
           <td>Marc Raibert</td>
           <td>Fundador Boston Dynamics, BigDog, Spot</td>
@@ -701,6 +767,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Rodney Brooks</td>
           <td>Cofundador iRobot, director técnico</td>
           <td>MIT / iRobot, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>2005</td>
+          <td>Sebastian Thrun</td>
+          <td>Stanley, ganador del DARPA Grand Challenge</td>
+          <td>Stanford, EE.UU.</td>
         </tr>
         <tr>
           <td>2007</td>
@@ -768,16 +840,18 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↗</span>De <a href="11_IA.html#1958-perceptron">11_IA#1958 · Perceptrón</a> → habilita Shakey (visión temprana y razonamiento conexionista)</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1968-a-busqueda-heuristica">02_ALGORITMOS#1968 · A* · búsqueda heurística</a> → habilita la navegación de Shakey</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1971-strips-planificacion">02_ALGORITMOS#1971 · STRIPS · planificación</a> → permite a Shakey representar objetivos y secuencias de acciones</li>
       <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1948-automatas-autoreplicantes">03_ARQUITECTURA#1948 · Autómatas autoreplicantes</a> → paralelo conceptual con Unimate (máquinas que replican tareas humanas en fábricas)</li>
       <li><span class="arrow">↗</span>De <a href="11_IA.html#2017-transformer">11_IA#2017 · Transformer</a> → habilita Humanoides comerciales y Robot Foundation Models (el LLM como cerebro del robot)</li>
       <li><span class="arrow">↗</span>De <a href="07_MICRO_PC.html#2012-raspberry-pi">07_MICRO_PC#2012 · Raspberry Pi</a> → habilita Humanoides comerciales (hardware barato como puente para prototipado)</li>
-      <li><span class="arrow">↗</span>De <a href="15_SIMULACION.html#2025-nvidia-cosmos-genesis-2">15_SIMULACION#2025 · NVIDIA Cosmos · Genesis 2</a> → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)</li>
-      <li><span class="arrow">↗</span>De <a href="11_IA.html#2026-claude-opus-4-7-1m">11_IA#2026 · Claude Opus 4.7 · 1M</a> → habilita Robot FM cross-embodiment (razonamiento de alto nivel)</li>
+      <li><span class="arrow">↗</span>De <a href="15_SIMULACION.html#2025-nvidia-cosmos">15_SIMULACION#2025 · NVIDIA Cosmos</a> → habilita Robot FM cross-embodiment (datos sintéticos de entrenamiento)</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#2026-claude-opus-4-7-agentes">11_IA#2026 · Claude Opus 4.7 · agentes</a> → habilita Robot FM cross-embodiment (razonamiento de alto nivel)</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↘</span>No hay aristas salientes hacia otras columnas principales en el grafo: la robótica es receptora neta de habilitadores de IA, PC y simulación.</li>
+      <li><span class="arrow">↘</span>De Shakey (1972) → SLAM (1986) → PROMETHEUS (1994) → Stanley (2005): continuidad de percepción, localización y conducción autónoma</li>
+      <li><span class="arrow">↘</span>De SLAM (1986) → habilita la navegación que hoy consumen vehículos, drones y robots domésticos</li>
     </ul>
   </section>
 

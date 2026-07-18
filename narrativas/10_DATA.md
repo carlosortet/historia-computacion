@@ -1,7 +1,7 @@
 ---
 columna: DATA
 cat: DATA
-nodos_cubiertos: 10
+nodos_cubiertos: 11
 periodo: 1970 → 2027
 ---
 
@@ -113,7 +113,7 @@ El producto: una base de datos cuya primitiva de búsqueda no es "dame el regist
 
 MCP es el "USB-C para IA": antes de MCP, cada LLM tenía su propio método propietario de acceder a herramientas y datos. Con MCP, cualquier fuente de datos que implemente el protocolo es accesible desde cualquier agente.
 
-**Conduce a:** [[#2027 · Agentic memory (esp.)]] · **Depende de:** [[11_IA#2022 · ChatGPT]] (ChatGPT genera la demanda masiva que hace necesario el protocolo) · [[11_IA#2026 · Claude Opus 4.7 · 1M]] (Opus 4.7 como caso de uso avanzado de MCP)
+**Conduce a:** [[#2027 · Agentic memory (esp.)]] · **Depende de:** [[11_IA#2022 · ChatGPT]] (ChatGPT genera la demanda masiva que hace necesario el protocolo) · [[11_IA#2026 · Claude Opus 4.7 · agentes]] (Opus 4.7 como caso de uso avanzado de MCP)
 
 ---
 
@@ -164,7 +164,7 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[02_ALGORITMOS#2004 · MapReduce]] → habilita NoSQL (el procesamiento distribuido masivo da sentido al modelo NoSQL)
 - ↗ De [[11_IA#2017 · Transformer]] → habilita FAISS y Vector DBs (los embeddings del Transformer son lo que se indexa en vectorial)
 - ↗ De [[11_IA#2022 · ChatGPT]] → habilita MCP (ChatGPT genera la demanda masiva que hace necesario el protocolo estándar)
-- ↗ De [[11_IA#2026 · Claude Opus 4.7 · 1M]] → habilita Agentic memory (Opus 4.7 es el caso de uso avanzado que presiona la arquitectura de memoria)
+- ↗ De [[11_IA#2026 · Claude Opus 4.7 · agentes]] → habilita Agentic memory (Opus 4.7 es un caso de uso avanzado que presiona la arquitectura de memoria)
 - ↗ De [[04_ELECTRONICA#2019 · Project Silica · cristal 5D]] → habilita Agentic memory (almacenamiento de largo plazo para la capa de archivo)
 
 Lo que esta columna **aporta** a otras columnas:

@@ -1,6 +1,6 @@
 # Historia de la Computación · Hitos y Relaciones
 
-> Línea temporal estructurada y grafo de relaciones · 1837 → 2027
+> Línea temporal estructurada y grafo de relaciones · 1642 → 2027
 >
 > Por **Carlos Ortet** · [498 Advance — The European Intrepid Lab](https://498advance.com)
 
@@ -11,7 +11,7 @@
 
 ## Qué es esto
 
-Una línea temporal interactiva con **181 hitos verificados** y **246 relaciones causales** que cubren la historia entera de la computación, desde el álgebra booleana de Boole (1847) hasta los modelos esperados para 2027 (NVIDIA Vera Rubin Ultra, IBM Cockatoo cuántico, Robot FM cross-embodiment).
+Una línea temporal interactiva con **226 hitos documentados** y **350 relaciones tipificadas** que recorre la historia de la computación, desde la Pascalina de Pascal (1642) hasta escenarios explícitamente marcados como esperados para 2027. Los nodos futuros no se presentan como hechos consumados.
 
 Está organizada en **15 columnas temáticas** en el grafo + **8 tablas extra** complementarias (no en grafo) accesibles desde la cabecera.
 
@@ -20,20 +20,20 @@ Está organizada en **15 columnas temáticas** en el grafo + **8 tablas extra** 
 | # | Columna | Cobertura |
 |---|---|---|
 | 1 | LÓGICA | Boole · Frege · Gödel · Shannon → HoTT · Lean 4 · AlphaProof |
-| 2 | ALGORITMOS | Minimax · Dijkstra · Knuth · RSA · MapReduce · Attention · Agentic |
+| 2 | ALGORITMOS | Minimax · Dijkstra · A* · STRIPS · Knuth · RSA · MapReduce · Attention · Agentic |
 | 3 | ARQUITECTURA | Babbage · Turing · von Neumann · autómatas autoreplicantes |
 | 4 | ELECTRÓNICA | Z3 · ENIAC · transistor · IC · Moore · GAA · Project Silica |
 | 5 | SOFTWARE | Hopper · FORTRAN · COBOL · Unix · C · GNU · Linux · Git · Docker · Copilot · Coding agents |
 | 6 | PARADIGMAS | Simula · Smalltalk · C++ · Python · Java · JavaScript · TDD/Ágil · Funcional · Go+Rust · Swift+TS · Microservicios · Vibe Coding |
 | 7 | MICRO+PC | Intel 4004 → RISC → 386 → Pentium → Athlon 64 → Ryzen → iPhone → Android → M1 → M6+Vera · RISC-V |
-| 8 | ROBÓTICA | Unimate · Shakey · PUMA · Roomba · DARPA UC · Spot · humanoides → Foundation Models |
+| 8 | ROBÓTICA | Grey Walter · Unimate · Shakey · SLAM · PROMETHEUS · Stanley · Roomba · DARPA UC · Spot · humanoides → Foundation Models |
 | 9 | INTERNET | ARPANET · TCP/IP · WWW · Mosaic · Google · AWS · Kubernetes · Edge+Web3 |
 | 10 | DATA | Codd · System R · Oracle · NoSQL · FAISS · vector DBs · pgvector · MCP · Agentic memory |
-| 11 | IA | McCulloch-Pitts · Dartmouth · perceptrón · backprop · LeNet-5 · ImageNet · AlexNet · Word2Vec · Transformer · GPT-3 · AlphaFold · Diffusion · GPT-4 · o1 · Nobel Hinton/Hopfield · DeepSeek-R1 · Opus 4.7 |
+| 11 | IA | McCulloch-Pitts · Turochamp · Logic Theorist · Dartmouth · perceptrón · DENDRAL · ELIZA · dos inviernos · backprop · Deep Blue · Watson · AlexNet · Transformer · AlphaFold · ChatGPT · Nobel Física+Química · Opus 4.7 |
 | 12 | PARALELISMO | GeForce 256 · CUDA · OpenCL · Tensor Cores · TPU v1→v8 · Cerebras · Etched · Rubin · Vera |
-| 13 | CUÁNTICA | Benioff · Feynman · Deutsch · Shor · QEC · Grover · 2 qubits · Sycamore · Heron · Willow · Majorana · Loon · Estim. ruptura RSA · Cockatoo |
+| 13 | CUÁNTICA | Benioff · Feynman · Deutsch · Shor · QEC · Grover · 2 qubits · Sycamore · Heron · Willow · Majorana (en debate) · Loon · Estim. ruptura RSA · Cockatoo (esp.) |
 | 14 | SUPERCOMPUTACIÓN | Cray-1 · ASCI Red · Roadrunner · Fugaku · Frontier · Aurora · El Capitan · JUPITER |
-| 15 | SIMULACIÓN | Monte Carlo · ENIAC weather · SPICE · CFD · NKS · PhysX · Omniverse · World Models · Cosmos · Foundation Sim |
+| 15 | SIMULACIÓN | Monte Carlo · ENIAC weather · SPICE · CFD · NKS · PhysX · Omniverse · World Models · Cosmos · Foundation Sim (hipótesis) |
 
 ### 8 tablas extra (no en grafo · accesibles desde cabecera)
 
@@ -66,9 +66,24 @@ La página incluye un apéndice extenso sobre el **IBM System/23 Datamaster (198
 ## Archivos en este repo
 
 - `historia-computacion-hitos.html` — la página completa, autocontenida (CSS + JS + SVG inline)
-- `historia-computacion-hitos.md` — versión markdown del contenido (línea base verificada)
+- `data/graph.json` — **fuente canónica** de los 226 nodos y 350 relaciones
+- `data/graph.schema.json` — contrato de estructura del grafo
+- `data/research/ia-timeline-20260718.md` — registro de procedencia y decisiones de la auditoría IA
+- `libro/fact-check-editorial-20260718.md` — hechos confirmados, riesgos y pendientes antes de circulación editorial
+- `narrativas/*.md` — fuentes editoriales de los 15 ensayos y su índice
+- `historia-computacion-hitos.md` — índice estructural y registro de versión
 - `SY34-0241-1_IBM_5324_Service_Manual.pdf` — manual técnico oficial IBM 5324 System/23 (May 1982, 17 MB · espejo de bitsavers.org)
 - `LICENSE` — CC BY-SA 4.0 (contenido) · el PDF de IBM mantiene su copyright original
+
+## Flujo de mantenimiento seguro
+
+1. Editar `data/graph.json`, no los arrays JavaScript incrustados en el HTML.
+2. Ejecutar `node scripts/sync-graph.mjs`; valida esquema, categorías, fechas, IDs, duplicados, huérfanos e inversiones temporales y sincroniza el HTML.
+3. Editar las narrativas en Markdown y ejecutar `python3 _generador_narrativas_html.py`.
+4. Ejecutar `node scripts/check-narrative-links.mjs` y `node scripts/check-content-consistency.mjs`.
+5. Revisar el diff y el registro de fact-check antes de publicar.
+
+Los hitos previstos llevan `(esp.)` y un lenguaje probabilístico. Una fuente corporativa acredita lo que una empresa anuncia; no equivale por sí sola a consenso científico.
 
 ## Manifiesto
 
@@ -98,6 +113,7 @@ Contenido bajo **CC BY-SA 4.0** (ver `LICENSE`). El PDF del manual IBM es propie
 
 ## Versiones
 
+- **v0.12.0-rc.1** (2026-07-18, local; no desplegada) — Auditoría IA: 226 nodos · 350 relaciones · 222 referencias. Añadidos Turochamp, tortugas de Grey Walter, Logic Theorist, DENDRAL, A*, STRIPS, informe Lighthill, segundo invierno, SLAM, PROMETHEUS, Stanley y Watson. Corregidos ELIZA, Nobel 2024, Cosmos/Genesis, Opus 4.7 y el grado de certeza de Majorana 1 y Foundation Simulation. Fuente canónica JSON y validadores reproducibles.
 - **v0.11.0** (2026-04-26) — **GitHub Pages mirror activado**: `https://carlosortet.github.io/historia-computacion/` sirve la última versión del repo automáticamente en cada `git push` (sin esperar TTL Cloudflare). `index.html` con redirección + URL canónica preservada hacia Zoopa para evitar conflicto SEO. Ventajas: backup público permanente · cache invalidation instantánea · URLs versionables por commit hash para citas académicas.
 - **v0.10.0** (2026-04-26) — **Accesibilidad WCAG 2.1 AA del grafo SVG**: cada nodo ahora es focuseable (`tabindex="0"`, `role="button"`, `aria-label` completo con año + hito + descripción + relación) · tooltip declarado como `role="tooltip"` con `aria-live="polite"` y `aria-hidden` sincronizado · navegación por teclado: `Tab` recorre nodos en orden cronológico, `Enter`/`Space` aísla relaciones, `Esc` resetea · tooltip se posiciona automáticamente bajo el nodo cuando se llega por focus · ring visual `:focus-visible` con outline amarillo IBM + glow drop-shadow.
 - **v0.9.0** (2026-04-26) — **Tier A SEO + Tier B OG + Tier C a11y + look 80s**: title 54 chars, description 150 chars, JSON-LD image fix · OG image 1200×630 generada con Nano Banana 2 (estética IBM × SGI) · `<main>`, skip-link, aria-labels, theme-color, favicon SVG inline · emojis modernos eliminados → símbolos 80s (`►`, `▸`, `>`) · cabeceras de tabla en **fósforo verde CRT** (`#33ff66` + glow) con cursor `▮` parpadeante al final.

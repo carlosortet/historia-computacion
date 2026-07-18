@@ -561,7 +561,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <h3 class="chain-title">Dijkstra · shortest path&nbsp;<span class="chain-person">— Edsger Dijkstra</span></h3>
       </div>
       <div class="chain-body"><p><strong>Edsger Dijkstra</strong> escribe el algoritmo del camino más corto en un café de Ámsterdam en 1956, en aproximadamente 20 minutos, sin papel ni lápiz ("lo diseñé sin papel, lo que creo que es una de las razones por las que es tan elegante"). Lo publica en 1959 en <em>Numerische Mathematik</em>. El algoritmo recorre un grafo dirigido con pesos y encuentra el camino de menor coste desde un nodo origen a todos los demás. Complejidad: O(V²) en la versión original, O(E + V log V) con heap de Fibonacci.</p><p>Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GPS, no hay planificación de red de telecomunicaciones. Los grafos de redes neuronales también heredan su lógica de recorrido. Dijkstra trabajaba en el Mathematisch Centrum de Ámsterdam con un computador <strong>ARMAC</strong> — es el primer algoritmo diseñado con una aplicación real de computación en mente.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> ARPANET routing (1969) como aplicación directa · <strong>Depende de:</strong> Complejidad formal de TAOCP (1968) — el análisis riguroso llega después.</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> A* (1968), ARPANET routing (1969) como aplicación · <strong>Depende de:</strong> teoría de grafos y optimización combinatoria.</div>
     </div>
     <div class="chain-item" id="1962-quicksort">
       <div class="chain-head">
@@ -572,18 +572,36 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>C. A. R. Hoare</strong> (Tony Hoare) publica Quicksort en 1962 en <em>The Computer Journal</em>, con 28 años. El algoritmo: divide el array en torno a un pivote, ordena recursivamente cada mitad. Complejidad media: O(n log n). Peor caso: O(n²) — pero en la práctica es el algoritmo de ordenación más rápido para datos aleatorios durante décadas. La recursividad aquí no es un truco: es la estructura del problema. Hoare trabaja en Elliott Brothers, fabricante de ordenadores, cuando lo diseña — la necesidad era práctica. El patrón divide-and-conquer se convierte en técnica fundamental de diseño de algoritmos, de Mergesort a FFT.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> TAOCP de Knuth (1968) — Quicksort es uno de los algoritmos que Knuth analiza formalmente · <strong>Depende de:</strong> Minimax (1928) — cadena de formalización algorítmica.</div>
     </div>
-    <div class="chain-item" id="1968-knuth-taocp-vol-1">
+    <div class="chain-item" id="1968-a-busqueda-heuristica">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">D</span>
+        <span class="chain-year">1968</span>
+        <h3 class="chain-title">A* · búsqueda heurística&nbsp;<span class="chain-person">— Peter Hart, Nils Nilsson, Bertram Raphael</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Peter Hart</strong>, <strong>Nils Nilsson</strong> y <strong>Bertram Raphael</strong>, en SRI, publican A<em> en 1968. El algoritmo ordena la exploración de un grafo con <code>f(n) = g(n) + h(n)</code>: el coste ya recorrido más una estimación del coste restante. Si la heurística no sobreestima, A</em> conserva la solución óptima y evita explorar grandes regiones que Dijkstra recorrería.</p><p>A* nace en el entorno del proyecto Shakey. Es el puente preciso entre un resultado algorítmico abstracto y un robot que necesita escoger una ruta en un mundo físico. La cronología recibida lo fecha en 1969; el artículo original de IEEE es de 1968.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> STRIPS (1971), <a href="08_ROBOTICA.html#1972-shakey-sri">08_ROBOTICA#1972 · Shakey · SRI</a> · <strong>Depende de:</strong> Dijkstra (1956)</div>
+    </div>
+    <div class="chain-item" id="1968-knuth-taocp-vol-1">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">1968</span>
         <h3 class="chain-title">Knuth · TAOCP Vol 1&nbsp;<span class="chain-person">— Donald Knuth</span></h3>
       </div>
       <div class="chain-body"><p><strong>Donald Knuth</strong> publica el Vol. 1 de <em>The Art of Computer Programming</em> (TAOCP) en 1968, en Stanford. Antes de Knuth, los algoritmos se describían informalmente, sin análisis de coste. Knuth formaliza la notación O() (aunque Landau la había introducido en 1909, Knuth la populariza en CS), el análisis amortizado, y el análisis probabilístico. Inventa MIX, un computador hipotético estándar para análisis comparativo. El Vol. 4B (el más reciente) se publicó en 2022 — el proyecto lleva más de 50 años activo. Knuth interrumpió la redacción en 1977 para crear TeX porque la composición tipográfica de los manuscritos era inaceptable. TeX es ahora el estándar de publicación científica.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Cook-Levin (1971), Lean 4 (2021) — antecedente de la formalización matemática como práctica · <strong>Depende de:</strong> Quicksort (1962) y los algoritmos que analiza; Lógica formal como fundamento.</div>
     </div>
+    <div class="chain-item" id="1971-strips-planificacion">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">F</span>
+        <span class="chain-year">1971</span>
+        <h3 class="chain-title">STRIPS · planificación&nbsp;<span class="chain-person">— Richard Fikes / Nils Nilsson</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Richard Fikes</strong> y <strong>Nils Nilsson</strong> publican STRIPS en <em>Artificial Intelligence</em> en 1971. El sistema representa un estado del mundo, un objetivo y operadores con precondiciones y efectos; después busca una secuencia de acciones que transforme el estado inicial en uno donde el objetivo sea verdadero.</p><p>Su importancia no reside solo en Shakey. STRIPS fija el vocabulario de la planificación clásica y llega, con numerosas extensiones, hasta los planificadores de logística, los lenguajes PDDL y los agentes que alternan razonamiento y herramientas. Conviene distinguirlo de A<em>: A</em> prioriza por dónde buscar; STRIPS define qué significa actuar y alcanzar una meta.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="08_ROBOTICA.html#1972-shakey-sri">08_ROBOTICA#1972 · Shakey · SRI</a>, Algoritmos agénticos (2024) · <strong>Depende de:</strong> A* (1968), lógica de predicados</div>
+    </div>
     <div class="chain-item" id="1971-cook-levin-np">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">1971</span>
         <h3 class="chain-title">Cook-Levin · NP&nbsp;<span class="chain-person">— Stephen Cook / Leonid Levin</span></h3>
       </div>
@@ -592,7 +610,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1976-diffie-hellman">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">1976</span>
         <h3 class="chain-title">Diffie-Hellman&nbsp;<span class="chain-person">— Whitfield Diffie / Martin Hellman</span></h3>
       </div>
@@ -601,7 +619,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1977-rsa">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">1977</span>
         <h3 class="chain-title">RSA&nbsp;<span class="chain-person">— Ron Rivest / Adi Shamir / Leonard Adleman</span></h3>
       </div>
@@ -610,7 +628,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1994-dna-computing">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">1994</span>
         <h3 class="chain-title">DNA computing&nbsp;<span class="chain-person">— Leonard Adleman</span></h3>
       </div>
@@ -619,16 +637,16 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1998-pagerank">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">1998</span>
         <h3 class="chain-title">PageRank&nbsp;<span class="chain-person">— Larry Page / Sergey Brin</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Larry Page</strong> y <strong>Sergey Brin</strong> (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en enero-abril de 1998. Trabajo iniciado en 1996 como "BackRub". PageRank calcula la importancia de una página web como el eigenvector dominante del grafo de hiperenlaces: una página es importante si páginas importantes enlazan a ella. El algoritmo convierte un problema de búsqueda en un problema de álgebra lineal sobre un grafo de miles de millones de nodos. Page y Brin fundan Google ese mismo año. Sin PageRank, el directorio Yahoo o el AltaVista basado en keywords seguirían siendo la norma.</p></div>
+      <div class="chain-body"><p><strong>Larry Page</strong> y <strong>Sergey Brin</strong> (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en 1998, a partir del proyecto BackRub iniciado en 1996. PageRank estima la importancia de una página a partir de la estructura del grafo de hiperenlaces: importa no solo cuántas páginas enlazan, sino la importancia asignada a esas páginas. Page y Brin fundan Google en 1998; Stanford patenta la tecnología y la licencia a la empresa. PageRank no fue el único componente del buscador, pero sí una innovación fundacional de su clasificación inicial.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Google (NET) — aplicación directa; búsqueda semántica · <strong>Depende de:</strong> Dijkstra (1956) — algoritmia sobre grafos como antecedente; TAOCP — cultura del análisis algorítmico riguroso.</div>
     </div>
     <div class="chain-item" id="2004-mapreduce">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">J</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2004</span>
         <h3 class="chain-title">MapReduce&nbsp;<span class="chain-person">— Jeffrey Dean / Sanjay Ghemawat</span></h3>
       </div>
@@ -637,7 +655,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2008-nakamoto-consensus">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2008</span>
         <h3 class="chain-title">Nakamoto consensus&nbsp;<span class="chain-person">— Satoshi Nakamoto</span></h3>
       </div>
@@ -646,7 +664,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2017-attention">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">L</span>
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">2017</span>
         <h3 class="chain-title">Attention&nbsp;<span class="chain-person">— Ashish Vaswani et al.</span></h3>
       </div>
@@ -655,7 +673,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2024-algoritmos-agenticos">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">M</span>
+        <span class="badge" aria-hidden="true">O</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Algoritmos agénticos&nbsp;<span class="chain-person">— Múltiples autores</span></h3>
       </div>
@@ -698,9 +716,33 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         </tr>
         <tr>
           <td>1968</td>
+          <td>Peter Hart</td>
+          <td>A*; búsqueda heurística óptima</td>
+          <td>SRI, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1968</td>
+          <td>Nils Nilsson</td>
+          <td>A* y planificación robótica</td>
+          <td>SRI, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1968</td>
+          <td>Bertram Raphael</td>
+          <td>A* y sistema Shakey</td>
+          <td>SRI, EE.UU.</td>
+        </tr>
+        <tr>
+          <td>1968</td>
           <td>Donald Knuth</td>
           <td>TAOCP; notación O(); análisis formal de algoritmos; TeX</td>
           <td>EE.UU. / Stanford</td>
+        </tr>
+        <tr>
+          <td>1971</td>
+          <td>Richard Fikes</td>
+          <td>STRIPS; planificación clásica</td>
+          <td>SRI, EE.UU.</td>
         </tr>
         <tr>
           <td>1971</td>
@@ -820,11 +862,13 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
       <li><span class="arrow">↘</span>De Dijkstra (1956) → habilita <a href="09_INTERNET.html#1969-arpanet">09_INTERNET#1969 · ARPANET</a> — routing de internet</li>
+      <li><span class="arrow">↘</span>De Dijkstra (1956) → A* (1968) → habilita <a href="08_ROBOTICA.html#1972-shakey-sri">08_ROBOTICA#1972 · Shakey · SRI</a> — navegación heurística</li>
+      <li><span class="arrow">↘</span>De STRIPS (1971) → habilita <a href="08_ROBOTICA.html#1972-shakey-sri">08_ROBOTICA#1972 · Shakey · SRI</a> y anticipa la planificación agéntica</li>
       <li><span class="arrow">↘</span>De Cook-Levin (1971) → habilita <a href="13_CUANTICA.html#1994-algoritmo-de-shor">13_CUANTICA#1994 · Algoritmo de Shor</a> — complejidad computacional de la factorización</li>
       <li><span class="arrow">↘</span>De RSA (1977) → bajo amenaza de <a href="13_CUANTICA.html#1994-algoritmo-de-shor">13_CUANTICA#1994 · Algoritmo de Shor</a></li>
       <li><span class="arrow">↘</span>De MapReduce (2004) → habilita <a href="10_DATA.html#2007-nosql-bigtable-dynamo">10_DATA#2007 · NoSQL · BigTable · Dynamo</a>; <a href="09_INTERNET.html#2006-aws-cloud-publica">09_INTERNET#2006 · AWS · cloud pública</a></li>
       <li><span class="arrow">↘</span>De Attention (2017) → parallel con <a href="11_IA.html#2017-transformer">11_IA#2017 · Transformer</a> — mismo paper, primitiva algorítmica</li>
-      <li><span class="arrow">↘</span>De Algoritmos agénticos (2024) → parallel con <a href="11_IA.html#2026-claude-opus-4-7-1m">11_IA#2026 · Claude Opus 4.7 · 1M</a></li>
+      <li><span class="arrow">↘</span>De Algoritmos agénticos (2024) → parallel con <a href="11_IA.html#2026-claude-opus-4-7-agentes">11_IA#2026 · Claude Opus 4.7 · agentes</a></li>
       <li><span class="arrow">↘</span>De TAOCP (1968) → habilita <a href="01_LOGICA.html#2021-lean-4-mathlib">01_LOGICA#2021 · Lean 4 + mathlib</a> (formalización como práctica)</li>
     </ul>
   </section>

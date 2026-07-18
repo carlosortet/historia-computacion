@@ -1,13 +1,13 @@
 ---
 titulo: Narrativas de la Historia de la Computación · Índice
 fecha_creacion: 2026-04-26
-fecha_actualizacion: 2026-04-26
+fecha_actualizacion: 2026-07-18
 autor: Carlos Ortet
 tipo: knowledge / índice de ensayos narrativos
-companion_html: ../historia-computacion-hitos-20260423.html
-companion_md: ../historia-computacion-hitos-20260423.md
-total_nodos: 214
-total_aristas: 322
+companion_html: ../historia-computacion-hitos.html
+companion_md: ../historia-computacion-hitos.md
+total_nodos: 226
+total_aristas: 350
 total_archivos: 16
 periodo: 1642 → 2027
 licencia: CC BY-SA 4.0
@@ -15,11 +15,11 @@ licencia: CC BY-SA 4.0
 
 # Narrativas de la Historia de la Computación
 
-> 15 ensayos narrativos · uno por columna del grafo · 214 hitos verificados · de Pascal (1642) a Vera Rubin Ultra (2027)
+> 15 ensayos narrativos · uno por columna del grafo · 226 hitos documentados · de Pascal (1642) a Vera Rubin Ultra (2027)
 
 ## El proyecto
 
-Existe una [línea temporal interactiva](https://zoopa.es/files/historia-computacion-hitos-20260423.html) con 214 hitos y 322 relaciones causales que cubre la historia entera de la computación. Sirve para navegar visualmente. Pero el grafo no cuenta historia — la insinúa.
+Existe una [línea temporal interactiva](https://zoopa.es/files/historia-computacion-hitos-20260423.html) con 226 hitos y 350 relaciones tipificadas que recorre la historia de la computación. Sirve para navegar visualmente. Pero el grafo no cuenta una historia por sí solo: la insinúa.
 
 Este directorio contiene la versión narrativa: 15 ensayos en markdown, uno por cada columna temática del grafo. Cada ensayo recorre su cadena causal en orden cronológico, conectando personas, fechas, contextos y consecuencias. Pueden leerse independientemente o como un todo.
 
@@ -29,13 +29,13 @@ Este directorio contiene la versión narrativa: 15 ensayos en markdown, uno por 
 narrativas-historia-computacion/
 ├── 00_INDICE.md             ← estás aquí
 ├── 01_LOGICA.md             ← Boole → Lean 4
-├── 02_ALGORITMOS.md         ← Minimax → Agentic
+├── 02_ALGORITMOS.md         ← Minimax → A* + STRIPS → Agentic
 ├── 03_ARQUITECTURA.md       ← Babbage → autómatas autoreplicantes
 ├── 04_ELECTRONICA.md        ← Z3 → Project Silica
 ├── 05_SOFTWARE.md           ← Hopper → coding agents
 ├── 06_PARADIGMAS.md         ← Simula → Vibe Coding
 ├── 07_MICRO_PC.md           ← Intel 4004 → M6 + Vera
-├── 08_ROBOTICA.md           ← Unimate → Foundation Models
+├── 08_ROBOTICA.md           ← Tortugas de Grey Walter → Stanley → Foundation Models
 ├── 09_INTERNET.md           ← ARPANET → Edge + Web3
 ├── 10_DATA.md               ← Codd → agentic memory
 ├── 11_IA.md                 ← McCulloch-Pitts → Opus 4.7
@@ -55,7 +55,7 @@ Cómo se descubrió que el pensamiento podía reducirse a operaciones formales. 
 
 ### 2. [[02_ALGORITMOS|ALGORITMOS]] · Los pasos para resolver
 
-De los algoritmos clásicos (**Dijkstra** 1956, **Knuth** 1968) a la criptografía moderna (**RSA** 1977) y los pilares del cloud (**MapReduce** 2004). El siglo XXI lo dominan dos: **Attention** (Vaswani et al. 2017) que define el Transformer, y **algoritmos agénticos** (2024) que orquestan acciones, no solo respuestas.
+De la teoría de juegos de **von Neumann** (1928) a los algoritmos de búsqueda y planificación que dieron autonomía a Shakey: **Dijkstra** (1959), **A\*** (1968) y **STRIPS** (1971). La cadena continúa por la criptografía (**RSA**, 1977), los pilares del cloud (**MapReduce**, 2004), **Attention** (2017) y los algoritmos agénticos (2024), que orquestan acciones además de respuestas.
 
 > Cada salto de algoritmo es un salto de lo que un ordenador puede *hacer útilmente*.
 
@@ -91,7 +91,7 @@ De **Intel 4004** (1971, primer microprocesador) al **iPhone** (Jobs 2007) que c
 
 ### 8. [[08_ROBOTICA|ROBÓTICA]] · Industrial → autónoma → encarnada
 
-**Unimate** (Engelberger 1961) trabaja en GM soldando coches. **Shakey** (SRI 1972) razona y se mueve. **PUMA** (1978) define el brazo industrial. **Roomba** (2002) lleva la robótica al salón. **DARPA Urban Challenge** (2007) demuestra coche autónomo. **Spot** (Boston Dynamics 2015), humanoides (2024), **Robot Foundation Models** (π0 de Sergey Levine 2024). 2027 esperado: cross-embodiment universal.
+Las tortugas **ELMER y ELSIE** de Grey Walter (1948–49) muestran conducta autónoma con sensores y realimentación. **Unimate** (1961) industrializa el brazo programable; **Shakey** (1966–72) integra percepción, A* y STRIPS; **SLAM** (1986) formaliza la localización probabilística. Europa demuestra conducción asistida a velocidad de autopista con **PROMETHEUS** (1994), **Stanley** gana el DARPA Grand Challenge (2005) y, tras Spot y los humanoides, los **Robot Foundation Models** (2024) buscan transferir habilidades entre cuerpos.
 
 > El cuerpo del cómputo. Empezamos con brazos atornillados; acabamos con humanoides aprendiendo de vídeo.
 
@@ -109,7 +109,7 @@ De **Intel 4004** (1971, primer microprocesador) al **iPhone** (Jobs 2007) que c
 
 ### 11. [[11_IA|IA]] · La cadena más larga
 
-83 años. **McCulloch-Pitts** (1943, neurona artificial matemática). Test de **Turing** (1950). **Dartmouth** (McCarthy 1956, donde se acuña "AI"). **Perceptrón** (Rosenblatt 1958). **ELIZA** (Weizenbaum 1965). **Invierno IA** (Minsky 1969). Resurgir: **backprop** (Rumelhart-Hinton-Williams 1986). **Deep Blue** vence a Kasparov (1997). **AlexNet** (Krizhevsky-Sutskever-Hinton 2012) inicia la revolución deep learning. **AlphaGo** (DeepMind 2016). **Transformer** (2017). **GPT-3** (2020). **ChatGPT** (2022). **Nobel a Hopfield + Hinton** (2024). **Claude Opus 4.7** (2026).
+Más de 80 años de avances y retrocesos. **McCulloch-Pitts** (1943) formalizan la neurona; **Turochamp** (1948), el test de **Turing** (1950) y **Logic Theorist** (1955–56) anticipan distintas vías. **Dartmouth** (1956) da nombre al campo; **DENDRAL** (1965) inaugura los sistemas expertos y **ELIZA** (1964–66) revela nuestra tendencia a antropomorfizar. El informe **Lighthill** (1973) ayuda a explicar el primer invierno y el colapso del mercado experto (1987) el segundo. Después llegan **backprop** (1986), **Deep Blue** (1997), **Watson** (2011), **AlexNet** (2012), **AlphaGo** (2016), **Transformer** (2017), **ChatGPT** (2022), el doble reconocimiento Nobel en Física y Química (2024) y **Claude Opus 4.7** (2026).
 
 > 80 años de altibajos hasta que la economía y el cómputo alinearon. Hoy define la frontera.
 
@@ -121,7 +121,7 @@ De **Intel 4004** (1971, primer microprocesador) al **iPhone** (Jobs 2007) que c
 
 ### 13. [[13_CUANTICA|CUÁNTICA]] · La frontera más extraña
 
-**Benioff** (1980) y **Feynman** (1981-82) proponen la idea. **Deutsch** (1985) la formaliza. **Shor** (1994): algoritmo que rompe RSA en tiempo polinomial. **QEC** (Shor-Steane 1995-97): el qubit lógico, abstracción que protege del ruido. **Grover** (1996), 2 qubits NMR (1998). **Sycamore** (Google 2019) reclama supremacía. **IBM Heron + System Two** (2023). **Willow** (Google 2024). **Microsoft Majorana 1** (2025) — qubits topológicos. **IBM Loon + Nighthawk** (2025). 2027: **IBM Cockatoo**, primer ordenador cuántico tolerante a fallos.
+**Benioff** (1980) y **Feynman** (1981–82) proponen la idea. **Deutsch** (1985) la formaliza. **Shor** (1994) muestra cómo factorizar eficientemente en un computador cuántico ideal. **QEC** (1995–97) introduce el qubit lógico; siguen Grover, los experimentos NMR, Sycamore, IBM Heron y Willow. **Microsoft Majorana 1** (2025) mantiene abierta —y discutida— la vía topológica. Las hojas de ruta de IBM para 2027 se conservan como expectativas, no como hechos consumados.
 
 > El cómputo cuántico no es "más rápido". Es *otra cosa*. Permite resolver problemas que el cómputo clásico no puede ni intentar.
 
@@ -133,7 +133,7 @@ De **Intel 4004** (1971, primer microprocesador) al **iPhone** (Jobs 2007) que c
 
 ### 15. [[15_SIMULACION|SIMULACIÓN]] · Modelar la realidad
 
-**Monte Carlo** (Ulam-von Neumann 1947, en Los Alamos). **ENIAC weather** (Charney-Fjørtoft-von Neumann 1950). **SPICE** (Berkeley 1973). **CFD industrial** (años 90). **NKS** (Wolfram 2002). **PhysX**+**Bullet** (motores físicos, 2008). **Omniverse** (Nvidia 2021). **Digital Twins** (2022). **Sora**+**Genie** (2024) generan vídeo + mundos jugables desde texto. **NVIDIA Cosmos** (2025): foundation model para simulación física. 2027: foundation simulation universal.
+**Monte Carlo** (Ulam y von Neumann, 1947), meteorología en ENIAC (1950), **SPICE** (1973), CFD industrial, motores físicos y **Omniverse** trazan la tradición de simulación programada. **Sora** y **Genie** (2024) añaden entornos generados a partir de datos, con limitaciones físicas explícitas. **NVIDIA Cosmos** (2025) amplía datos sintéticos para IA física y complementa los simuladores. “Foundation simulation” (2027) se conserva como hipótesis editorial de orquestación, no como modelo universal anunciado.
 
 > La simulación es la inversa del cómputo: en vez de procesar el mundo, lo crea. Es el futuro del entrenamiento de IA y robots.
 
@@ -181,7 +181,7 @@ Las "autopistas" cross-column principales:
 | **Claude Shannon** | LÓGICA, ALGORITMOS | Tesis 1937 + teoría de la información 1948 |
 | **Donald Knuth** | ALGORITMOS, SOFTWARE | TAOCP + TeX + análisis de algoritmos |
 | **Edsger Dijkstra** | ALGORITMOS, SOFTWARE | Dijkstra + GOTO considered harmful + concurrencia |
-| **Geoffrey Hinton** | IA, varias | Backprop + DBN + AlexNet + Nobel 2024 |
+| **Geoffrey Hinton** | IA, varias | Backprop + DBN + AlexNet; Nobel 2024 por contribuciones fundacionales a redes neuronales |
 | **Linus Torvalds** | SOFTWARE | Linux + Git |
 | **Ken Thompson** | SOFTWARE | Unix + B (precursor de C) |
 | **Tim Berners-Lee** | INTERNET | HTML + HTTP + URI |
@@ -193,10 +193,11 @@ Las "autopistas" cross-column principales:
 | Versión | Fecha | Cambios |
 |---|---|---|
 | **v1.0** | 2026-04-26 | Generación inicial · 15 narrativas + índice |
+| **v1.1** | 2026-07-18 | Auditoría IA · 226 nodos · 350 relaciones · nuevos hitos, fuentes y cautelas editoriales |
 
 ## Mantenimiento
 
-Cuando se actualice el HTML principal (nodos nuevos, ediciones), regenerar las narrativas afectadas. La integridad fuente es el HTML — estos .md son su versión narrativa derivada.
+La fuente canónica del grafo es `data/graph.json`; no deben editarse a mano los arrays incrustados en el HTML. Tras modificar y revisar el JSON, ejecutar `node scripts/sync-graph.mjs`. Las narrativas Markdown son la fuente editorial de sus HTML derivados y se regeneran con `python3 _generador_narrativas_html.py`; después, `node scripts/check-narrative-links.mjs` comprueba enlaces y anclas.
 
 ## Licencia
 
