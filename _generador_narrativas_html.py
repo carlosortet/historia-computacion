@@ -15,8 +15,9 @@ import re
 import sys
 from pathlib import Path
 
-SRC_DIR = Path("/Users/cop/Documents/OBSIDIAN_WORKSPACE/BIBLIOTECA_COP_2026/proyectos-claude/06_COP_PERSONAL/narrativas-historia-computacion")
-DST_DIR = Path("/Users/cop/Documents/03_PERSONAL/historia-computacion/narrativas")
+ROOT_DIR = Path(__file__).resolve().parent
+SRC_DIR = ROOT_DIR / "narrativas"
+DST_DIR = ROOT_DIR / "narrativas"
 
 # Mapeo columna → color del tab + nombre
 COLUMN_META = {
@@ -629,7 +630,7 @@ def md_inline(text):
         # separa archivo y anchor
         if "#" in target:
             file_part, anchor = target.split("#", 1)
-            anchor_slug = re.sub(r"[^a-z0-9]+", "-", anchor.lower()).strip("-")
+            anchor_slug = slug(anchor)
         else:
             file_part = target
             anchor_slug = ""
@@ -756,7 +757,9 @@ def render_section_content(lines, section_title):
                 label = heading
                 person = ""
 
-            anchor = slug(heading)
+            # El ID excluye la persona/autores para que los wikilinks estables
+            # del tipo "#2017 · Transformer" coincidan con el destino.
+            anchor = slug(f"{year} {label}" if year else label)
             out.append(f'    <div class="chain-item" id="{anchor}">')
             out.append(f'      <div class="chain-head">')
             if badge:
@@ -997,18 +1000,20 @@ def get_nav_links(current_idx, all_files):
 
 
 def main():
-    if not SRC_DIR.exists():
-        print(f"ERROR: source dir no existe: {SRC_DIR}", file=sys.stderr)
+    src_dir = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else SRC_DIR
+    dst_dir = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else DST_DIR
+    if not src_dir.exists():
+        print(f"ERROR: source dir no existe: {src_dir}", file=sys.stderr)
         sys.exit(1)
-    DST_DIR.mkdir(parents=True, exist_ok=True)
+    dst_dir.mkdir(parents=True, exist_ok=True)
 
-    md_files = sorted([f for f in os.listdir(SRC_DIR) if f.endswith(".md") and not f.startswith(".")])
+    md_files = sorted([f for f in os.listdir(src_dir) if f.endswith(".md") and not f.startswith(".")])
     print(f"Encontrados {len(md_files)} archivos .md")
 
     for idx, filename in enumerate(md_files):
-        src_path = SRC_DIR / filename
+        src_path = src_dir / filename
         dst_filename = filename.replace(".md", ".html")
-        dst_path = DST_DIR / dst_filename
+        dst_path = dst_dir / dst_filename
 
         with open(src_path, "r", encoding="utf-8") as f:
             text = f.read()
@@ -1046,7 +1051,7 @@ def main():
 
         print(f"  ✓ {filename} → {dst_path.name} ({len(html)//1024}KB)")
 
-    print(f"\nGenerados {len(md_files)} archivos HTML en {DST_DIR}")
+    print(f"\nGenerados {len(md_files)} archivos HTML en {dst_dir}")
 
 
 def remove_first_h1(body):

@@ -545,7 +545,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">La cadena</h2>
     </div>
     <hr class="section-rule">
-    <div class="chain-item" id="1980-modelo-cuantico-paul-benioff">
+    <div class="chain-item" id="1980-modelo-cuantico">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">A</span>
         <span class="chain-year">1980</span>
@@ -554,7 +554,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Paul Benioff</strong> (Argonne National Laboratory) publica el primer modelo matemático de una máquina de Turing cuántica: un sistema cuántico de dos estados (qubit) que implementa los pasos de una máquina de Turing mediante evolución unitaria. El paper muestra que la mecánica cuántica no impide construir un ordenador — no que construir uno sea práctico.</p><p>Benioff trabaja en física teórica, no en ingeniería informática. El paper pasa desapercibido durante dos años.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Simulación cuántica (Feynman, 1982)</div>
     </div>
-    <div class="chain-item" id="1982-simulacion-cuantica-richard-feynman">
+    <div class="chain-item" id="1982-simulacion-cuantica">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">B</span>
         <span class="chain-year">1982</span>
@@ -563,7 +563,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Richard Feynman</strong> (Caltech) presenta <em>Simulating Physics with Computers</em> en una conferencia del MIT (dic 1981, publicado 1982). El argumento: simular un sistema cuántico con un ordenador clásico requiere tiempo exponencial en el número de partículas. Un ordenador que usa mecánica cuántica podría hacerlo en tiempo polinómico.</p><p>Feynman no sabe construir un ordenador cuántico. Da la motivación aplicada más poderosa del campo: si quieres simular la naturaleza con exactitud, necesitas una máquina que sea cuántica.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Computador universal (Deutsch, 1985), 2 qubits NMR (1998) · <strong>También conecta a:</strong> Monte Carlo (1947 en SIM) de manera paralela — ambos abordan la simulación física con diferentes herramientas</div>
     </div>
-    <div class="chain-item" id="1985-computador-universal-david-deutsch">
+    <div class="chain-item" id="1985-computador-universal">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">C</span>
         <span class="chain-year">1985</span>
@@ -572,7 +572,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>David Deutsch</strong> (Universidad de Oxford) publica <em>Quantum Theory, the Church-Turing Principle and the Universal Quantum Computer</em> (1985). Formaliza el modelo del computador cuántico universal: análogo cuántico de la máquina de Turing universal. El algoritmo de Deutsch es el primero que demuestra ventaja cuántica para un problema específico (trivial, pero la prueba de principio existe).</p><p>La tesis Church-Turing cuántica: cualquier función computable puede simularse eficientemente por un computador cuántico universal. No demostrada, pero es el marco teórico que guía el campo.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Algoritmo de Shor (1994) · <strong>Depende de:</strong> Simulación cuántica (1982)</div>
     </div>
-    <div class="chain-item" id="1994-algoritmo-de-shor-peter-shor">
+    <div class="chain-item" id="1994-algoritmo-de-shor">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">D</span>
         <span class="chain-year">1994</span>
@@ -581,7 +581,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Peter Shor</strong> (Bell Labs) publica el algoritmo de factorización cuántica en tiempo polinómico. La factorización de un número de n bits lleva tiempo O(n³) en un ordenador cuántico frente a tiempo subexponencial en los mejores algoritmos clásicos conocidos. RSA-2048 — el cifrado que protege gran parte de las comunicaciones actuales — se basa en que factorizar es computacionalmente imposible en tiempo práctico.</p><p>El paper de Shor convierte la computación cuántica de curiosidad teórica en amenaza estratégica para las comunicaciones seguras. DARPA y NSA empiezan a financiar el campo seriamente.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> QEC (1995), Algoritmo de Grover (1996), estimación ruptura RSA (2024) · <strong>Depende de:</strong> Computador universal (1985)</div>
     </div>
-    <div class="chain-item" id="1995-qec-qubit-logico-shor-steane-kitaev">
+    <div class="chain-item" id="1995-qec-qubit-logico">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">1995</span>
@@ -590,7 +590,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Peter Shor</strong> (1995) publica los primeros códigos de corrección de errores cuánticos — el equivalente cuántico del código de paridad clásico, pero mucho más complejo porque medir destruye el estado cuántico. <strong>Andrew Steane</strong> (Oxford, 1996) simplifica el esquema con los códigos CSS (Calderbank-Shor-Steane). <strong>Alexei Kitaev</strong> (Caltech / Microsoft, 1997-2003) propone los surface codes: la disposición 2D de qubits físicos donde el error se detecta midiendo los vecinos sin colapsar los qubits de datos.</p><p>El concepto fundamental: un qubit lógico = N qubits físicos entrelazados + corrección continua de errores. Se comporta como un qubit "perfecto" aunque cada componente sea ruidoso. La métrica más importante del campo desde entonces: ¿cuántos qubits lógicos tiene el chip?</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> 2 qubits NMR (1998) como primer hardware, Willow (2024), IBM Heron (2023)</div>
     </div>
-    <div class="chain-item" id="1996-algoritmo-de-grover-lov-grover">
+    <div class="chain-item" id="1996-algoritmo-de-grover">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">F</span>
         <span class="chain-year">1996</span>
@@ -599,7 +599,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Lov Grover</strong> (Bell Labs) publica el algoritmo de búsqueda cuántica no estructurada. Dado un conjunto de N elementos sin ordenar, un algoritmo clásico necesita O(N) evaluaciones para encontrar el elemento objetivo. Grover necesita O(√N).</p><p>La ventaja es cuadrática, no exponencial como la de Shor. Para bases de datos de 1 billón de entradas: clásico necesita 1 billón de pasos, Grover necesita 1 millón. Aplicaciones: criptografía (rompe cifrados simétricos con la mitad de bits de seguridad efectiva), búsqueda en bases de datos.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> contexto de amenaza criptográfica junto a Shor · <strong>Depende de:</strong> Algoritmo de Shor (1994) en paralelo</div>
     </div>
-    <div class="chain-item" id="1998-2-qubits-nmr-chuang-gershenfeld-kubinec">
+    <div class="chain-item" id="1998-2-qubits-nmr">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">1998</span>
@@ -608,7 +608,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Isaac Chuang</strong> (IBM), <strong>Neil Gershenfeld</strong> (MIT) y <strong>Mark Kubinec</strong> (UC Berkeley) demuestran un ordenador cuántico de 2 qubits usando Resonancia Magnética Nuclear (NMR): moléculas en solución actúan como qubits, manipuladas con pulsos de radiofrecuencia. Ejecutan el algoritmo de Deutsch en hardware real.</p><p>NMR tiene un límite inherente: a temperatura ambiente, el número de qubits que se pueden controlar coherentemente es pequeño. La vía NMR se abandona gradualmente. Pero esta demostración de 1998 es la primera prueba experimental de que los algoritmos cuánticos se pueden ejecutar.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Sycamore (2019) · <strong>Depende de:</strong> QEC (1995) — motiva el hardware experimental, Feynman (1982)</div>
     </div>
-    <div class="chain-item" id="2019-sycamore-google-ai-quantum">
+    <div class="chain-item" id="2019-sycamore">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">2019</span>
@@ -617,7 +617,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Google</strong> anuncia "supremacía cuántica" con Sycamore (oct 2019): 53 qubits superconductores. La tarea: muestrear la distribución de probabilidad de un circuito cuántico aleatorio. Google afirma que Sycamore lo hace en 200 segundos; un superordenador clásico tardaría 10.000 años.</p><p><strong>IBM</strong> disputa el resultado el mismo día: estimaciones más optimistas de la simulación clásica sitúan el tiempo en 2.5 días, no 10.000 años. La controversia sobre "supremacía vs ventaja cuántica" define el debate público del campo.</p><p>El nombre "supremacía cuántica" fue propuesto por <strong>John Preskill</strong> (Caltech) en 2012. El equipo de hardware lo lidera <strong>Julian Kelly</strong>.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Willow (2024) · <strong>Depende de:</strong> 2 qubits NMR (1998)</div>
     </div>
-    <div class="chain-item" id="2023-ibm-heron-system-two-ibm-quantum">
+    <div class="chain-item" id="2023-ibm-heron-system-two">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">2023</span>
@@ -626,7 +626,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>IBM</strong> presenta el procesador Heron R1 (4 dic 2023): 133 qubits, tasa de error de gate 2-qubit 3× mejor que el procesador Eagle anterior. La novedad arquitectónica: acopladores fijos que permiten menor crosstalk entre qubits. Integrado en IBM Quantum System Two: primer sistema cuántico modular de IBM, que combina varios procesadores.</p><p>Heron R2 (jul 2024) escala a 156 qubits. El roadmap de IBM es público desde 2020 y se sigue con notable precisión: Eagle (127 qubits, 2021) → Osprey (433, 2022) → Condor (1.121, 2023) → Heron (133 qubits con mejor fidelidad, 2023).</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> IBM Loon + Nighthawk (2025), IBM Cockatoo (2027) · <strong>Depende de:</strong> QEC (1995) como teoría subyacente a la mejora de fidelidad</div>
     </div>
-    <div class="chain-item" id="2024-willow-google-quantum-ai">
+    <div class="chain-item" id="2024-willow">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">2024</span>
@@ -635,25 +635,25 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Google Quantum AI</strong> presenta Willow (dic 2024): 105 qubits. El resultado técnico clave: por primera vez, añadir más qubits físicos al sistema de corrección de errores reduce el error total — en lugar de acumularlo. Este es el umbral necesario para la computación cuántica tolerante a fallos: demostrar que la corrección de errores escala en la dirección correcta.</p><p>En el benchmark de referencia del campo, Willow realiza un cálculo en 5 minutos que llevaría 10^25 años a un superordenador clásico (10.000 veces más que la edad del universo). El equipo lo lidera <strong>Hartmut Neven</strong> y <strong>Julian Kelly</strong>.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> MS Majorana 1 (2025) en paralelo, IBM Cockatoo (2027) · <strong>Depende de:</strong> Sycamore (2019), QEC (1995)</div>
     </div>
-    <div class="chain-item" id="2024-estimacion-ruptura-rsa-gidney-eker">
+    <div class="chain-item" id="2024-estimacion-ruptura-rsa">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Estimación ruptura RSA&nbsp;<span class="chain-person">— Gidney, Ekerå</span></h3>
       </div>
       <div class="chain-body"><p><strong>Craig Gidney</strong> (Google) y <strong>Martin Ekerå</strong> (Royal Institute of Technology, KTH) publican en 2019 la estimación de recursos para romper RSA-2048: ~20 millones de qubits físicos en 8 horas. Optimizaciones de Gidney (2024) reducen la estimación a ~1.300 qubits lógicos × 1 semana de cómputo.</p><p>La traducción práctica: con los chips actuales (Willow demuestra qubits lógicos pero a pequeña escala, Heron sin qubits lógicos demostrados en número suficiente), la amenaza efectiva a RSA está a más de una década. Pero "harvest now, decrypt later" es la amenaza real: adversarios pueden capturar tráfico cifrado hoy y descifrarlo cuando tengan el hardware. Esto justifica migrar a criptografía post-cuántica (PQC, NIST ha estandarizado las primeras primitivas en 2024) antes de que el hardware madure.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> urgencia migración a PQC · <strong>Depende de:</strong> Algoritmo de Shor (1994), RSA <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> urgencia migración a PQC · <strong>Depende de:</strong> Algoritmo de Shor (1994), RSA <a href="02_ALGORITMOS.html#1977-rsa">02_ALGORITMOS#1977 · RSA</a></div>
     </div>
-    <div class="chain-item" id="2025-ms-majorana-1-microsoft">
+    <div class="chain-item" id="2025-ms-majorana-1">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">MS Majorana 1&nbsp;<span class="chain-person">— Microsoft</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Microsoft</strong> anuncia Majorana 1 (feb 2025): primer chip cuántico basado en qubits topológicos. El sustrato: heterostructura InAs/Al (arseniuro de indio / aluminio) que genera modos de Majorana cero — estados cuánticos en los extremos de un nanohilo que codifican información de forma no local.</p><p>La promesa del qubit topológico: error intrínsecamente más bajo que el superconductor (Google/IBM) porque la información no está localizada en un punto físico sino distribuida. El coste: décadas de física experimental para demostrar que los modos de Majorana son reales (la controversia scientific sobre la detección empezó en 2012 y se resolvió con este chip).</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> vía alternativa a los chips superconductores · <strong>Depende de:</strong> Willow (2024) en paralelo</div>
+      <div class="chain-body"><p><strong>Microsoft</strong> anuncia Majorana 1 en febrero de 2025: una arquitectura InAs/Al (arseniuro de indio/aluminio) que la empresa presenta como procesador basado en un “núcleo topológico” y diseñado para escalar. La promesa del enfoque es proteger la información de ciertos errores mediante propiedades topológicas.</p><p>La distinción entre anuncio, evidencia y consenso es esencial. El artículo asociado informa medidas de paridad y un procedimiento para ajustar dispositivos hacia una fase topológica, pero no cierra la demostración de un qubit topológico operativo. Análisis posteriores cuestionan si los datos descartan estados triviales. En 2026 la cuestión sigue abierta; por eso el hito se conserva como apuesta tecnológica relevante, con su grado de incertidumbre explícito.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> vía alternativa a los chips superconductores, pendiente de validación independiente · <strong>Depende de:</strong> investigación en modos de Majorana; Willow (2024) solo como desarrollo paralelo</div>
     </div>
-    <div class="chain-item" id="2025-ibm-loon-nighthawk-ibm-quantum">
+    <div class="chain-item" id="2025-ibm-loon-nighthawk">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2025</span>
@@ -662,7 +662,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>IBM</strong> anuncia Loon y Nighthawk (12 nov 2025). Loon: primer chip que demuestra todos los componentes técnicos necesarios para la computación cuántica tolerante a fallos (FTQC) — couplers de larga distancia, multiplexores de señal, sin crosstalk residual. Nighthawk: 120 qubits orientados a demostrar "ventaja cuántica computacional" en problemas reales (optimización química, materiales).</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> IBM Cockatoo (2027) · <strong>Depende de:</strong> IBM Heron (2023)</div>
     </div>
-    <div class="chain-item" id="2027-ibm-cockatoo-esp-ibm-quantum">
+    <div class="chain-item" id="2027-ibm-cockatoo-esp">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">2027</span>
@@ -795,16 +795,16 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1931-incompletitud">01_LOGICA#1931 · Incompletitud</a> → Gödel y la indecidibilidad inspiran la búsqueda de los límites de la computación, contexto del que surge la computación cuántica</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1971-cook-levin">15_ALGORITMOS#1971 · Cook-Levin</a> → la frontera NP justifica buscar ventaja cuántica en problemas intratables</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> → RSA es el cifrado que Shor amenaza, justificando la financiación del campo</li>
+      <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1931-incompletitud-entscheidungsproblem">01_LOGICA#1931 · Incompletitud · Entscheidungsproblem</a> → Gödel y la indecidibilidad inspiran la búsqueda de los límites de la computación, contexto del que surge la computación cuántica</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1971-cook-levin-np">02_ALGORITMOS#1971 · Cook-Levin · NP</a> → la frontera NP justifica buscar ventaja cuántica en problemas intratables</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1977-rsa">02_ALGORITMOS#1977 · RSA</a> → RSA es el cifrado que Shor amenaza, justificando la financiación del campo</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↘</span>De Algoritmo de Shor (1994) → amenaza directa a <a href="15_ALGORITMOS.html#1977-rsa">15_ALGORITMOS#1977 · RSA</a> (cripto clásica)</li>
+      <li><span class="arrow">↘</span>De Algoritmo de Shor (1994) → amenaza directa a <a href="02_ALGORITMOS.html#1977-rsa">02_ALGORITMOS#1977 · RSA</a> (cripto clásica)</li>
       <li><span class="arrow">↘</span>De Feynman (1982) → paralelo conceptual con <a href="15_SIMULACION.html#1947-monte-carlo">15_SIMULACION#1947 · Monte Carlo</a> (ambos atacan simulación física)</li>
       <li><span class="arrow">↘</span>De Sycamore/Willow → presión sobre <a href="14_SUPERCOMPUTACION.html">14_SUPERCOMPUTACION</a> para mantener relevancia en benchmarks</li>
-      <li><span class="arrow">↘</span>De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a <a href="09_DATOS.html#pgvector-iceberg">09_DATOS#pgvector+Iceberg</a> y toda la seguridad de datos</li>
+      <li><span class="arrow">↘</span>De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a <a href="10_DATA.html#2024-pgvector-iceberg">10_DATA#2024 · pgvector + Iceberg</a> y toda la seguridad de datos</li>
     </ul>
   </section>
 

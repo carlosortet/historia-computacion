@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "El Hilo Invisible — tablas principales",
+  "type": "object",
+  "required": ["version", "description", "columns", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "columns": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/column" }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": ["id", "order", "category", "summary", "narrative"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^main-[a-z]+$" },
+          "order": { "type": "integer", "minimum": 1, "maximum": 15 },
+          "category": { "enum": ["LOG", "ALG", "ARQ", "ELE", "SOF", "POO", "PC", "ROBOT", "NET", "DATA", "IA", "GPU", "CUA", "SUP", "SIM"] },
+          "summary": { "type": "string", "minLength": 1 },
+          "narrative": { "type": "string", "pattern": "^narrativas/.+\\.html$" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "column": {
+      "type": "object",
+      "required": ["key", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "enum": ["year", "label", "desc", "rel"] },
+        "label": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -151,13 +151,23 @@ NVLink 6 aumenta el ancho de banda inter-GPU, crítico para modelos que no caben
 
 ---
 
+### 2027 · TPU v8 / Trainium 3 (esp.) — escenario de continuidad
+
+El grafo agrupa aquí una expectativa de evolución del silicio propio de Google y AWS, no productos con especificaciones verificadas. El cuello de botella se desplaza gradualmente del número de operaciones a la memoria y a la comunicación entre chips: ancho de banda, óptica coempaquetada y formatos numéricos de menor precisión son líneas de investigación plausibles.
+
+La versión y el año se mantienen como marcador especulativo para distinguir la trayectoria de los *hyperscalers* de la hoja de ruta pública de NVIDIA. Deberán revisarse cuando Google o AWS publiquen nombres, fechas y fichas técnicas oficiales.
+
+**Conduce a:** mayor integración de cómputo y red · **Depende de:** TPU v7 Ironwood (2025), Hyperscaler Silicon (2024)
+
+---
+
 ### 2027 · Vera Rubin Ultra (esp.) — NVIDIA
 
 **NVIDIA** Vera Rubin Ultra: integra en un solo package la CPU Vera (arquitectura arm-compatible diseñada por NVIDIA) con la GPU Rubin Ultra. NVLink directo entre CPU y GPU elimina el cuello de botella del bus PCIe. La CPU Vera diseñada explícitamente como acompañante de la GPU — no como CPU de propósito general sino como orquestador de workloads de IA.
 
 El concepto: una "AI factory" en un package. Ya no un servidor con CPU separada y GPU separada, sino una unidad integrada para entrenar y servir modelos.
 
-**Conduce a:** convergencia CPU+GPU+NPU en un package · **Depende de:** NVIDIA Rubin (2026), [[08_PC#Apple M6]]
+**Conduce a:** convergencia CPU+GPU+NPU en un package · **Depende de:** NVIDIA Rubin (2026), [[07_MICRO_PC#2027 · Apple M6 + Vera (esp.)]]
 
 ---
 
@@ -181,15 +191,15 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[11_IA#2017 · Transformer]] → impulsa el diseño de Tensor Cores y TPU v5/v7 específicos para Transformers
 - ↗ De [[11_IA#2012 · AlexNet]] → primer caso de uso que justifica CUDA para IA
 - ↗ De [[11_IA#2022 · ChatGPT]] → explosión de demanda que hace rentable el silicio especializado
-- ↗ De [[07_SOFTWARE#1991 · Python]] → Python como frontend de CUDA; sin Python no hay ecosistema IA sobre GPU
+- ↗ De [[06_PARADIGMAS#1991 · Python]] → Python como frontend de CUDA; sin Python no hay ecosistema IA sobre GPU
 
 Lo que esta columna **aporta** a otras columnas:
 - ↘ De CUDA (2006) → habilita [[11_IA#2012 · AlexNet]] (entrenamiento viable en 2× GTX 580)
-- ↘ De CUDA (2006) → habilita [[14_SUPERCOMPUTACION#2022 · Frontier]] (GPUs AMD como acelerador del primer exascale)
-- ↘ De Tensor Cores (2017) → habilita [[08_PC#2026 · NVIDIA Rubin]] y cadena de chips avanzados
-- ↘ De OpenCL (2009) → habilita [[14_SUPERCOMPUTACION#Aurora]] como arquitectura Intel alternativa
-- ↘ De TPU v2 (2017) → habilita [[11_IA#2023 · Gemini Ultra]] (entrenamiento sobre hardware propio)
-- ↘ De Rubin (2026) → habilita [[08_PC#Apple M6 + Vera]] como plataforma unificada
+- ↘ De CUDA (2006) → habilita [[14_SUPERCOMPUTACION#2022 · Frontier · 1 EF]] (GPUs AMD como acelerador del primer exascale)
+- ↘ De Tensor Cores (2017) → habilita [[#2026 · NVIDIA Rubin]] y cadena de chips avanzados
+- ↘ De OpenCL (2009) → habilita [[14_SUPERCOMPUTACION#2024 · Aurora]] como arquitectura Intel alternativa
+- ↘ De TPU v2 (2017) → habilita [[11_IA#2023 · Gemini Ultra → 2.5]] (entrenamiento sobre hardware propio)
+- ↘ De Rubin (2026) → habilita [[07_MICRO_PC#2027 · Apple M6 + Vera (esp.)]] como plataforma unificada
 
 ## Lectura siguiente
 

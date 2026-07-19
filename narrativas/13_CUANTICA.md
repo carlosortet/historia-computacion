@@ -1,7 +1,7 @@
 ---
 columna: CUANTICA
 cat: CUA
-nodos_cubiertos: 13
+nodos_cubiertos: 14
 periodo: 1980 → 2027
 ---
 
@@ -123,17 +123,17 @@ En el benchmark de referencia del campo, Willow realiza un cálculo en 5 minutos
 
 La traducción práctica: con los chips actuales (Willow demuestra qubits lógicos pero a pequeña escala, Heron sin qubits lógicos demostrados en número suficiente), la amenaza efectiva a RSA está a más de una década. Pero "harvest now, decrypt later" es la amenaza real: adversarios pueden capturar tráfico cifrado hoy y descifrarlo cuando tengan el hardware. Esto justifica migrar a criptografía post-cuántica (PQC, NIST ha estandarizado las primeras primitivas en 2024) antes de que el hardware madure.
 
-**Conduce a:** urgencia migración a PQC · **Depende de:** Algoritmo de Shor (1994), RSA [[15_ALGORITMOS#1977 · RSA]]
+**Conduce a:** urgencia migración a PQC · **Depende de:** Algoritmo de Shor (1994), RSA [[02_ALGORITMOS#1977 · RSA]]
 
 ---
 
 ### 2025 · MS Majorana 1 — Microsoft
 
-**Microsoft** anuncia Majorana 1 (feb 2025): primer chip cuántico basado en qubits topológicos. El sustrato: heterostructura InAs/Al (arseniuro de indio / aluminio) que genera modos de Majorana cero — estados cuánticos en los extremos de un nanohilo que codifican información de forma no local.
+**Microsoft** anuncia Majorana 1 en febrero de 2025: una arquitectura InAs/Al (arseniuro de indio/aluminio) que la empresa presenta como procesador basado en un “núcleo topológico” y diseñado para escalar. La promesa del enfoque es proteger la información de ciertos errores mediante propiedades topológicas.
 
-La promesa del qubit topológico: error intrínsecamente más bajo que el superconductor (Google/IBM) porque la información no está localizada en un punto físico sino distribuida. El coste: décadas de física experimental para demostrar que los modos de Majorana son reales (la controversia scientific sobre la detección empezó en 2012 y se resolvió con este chip).
+La distinción entre anuncio, evidencia y consenso es esencial. El artículo asociado informa medidas de paridad y un procedimiento para ajustar dispositivos hacia una fase topológica, pero no cierra la demostración de un qubit topológico operativo. Análisis posteriores cuestionan si los datos descartan estados triviales. En 2026 la cuestión sigue abierta; por eso el hito se conserva como apuesta tecnológica relevante, con su grado de incertidumbre explícito.
 
-**Conduce a:** vía alternativa a los chips superconductores · **Depende de:** Willow (2024) en paralelo
+**Conduce a:** vía alternativa a los chips superconductores, pendiente de validación independiente · **Depende de:** investigación en modos de Majorana; Willow (2024) solo como desarrollo paralelo
 
 ---
 
@@ -179,15 +179,15 @@ El objetivo posterior: Starling (2029) — primer sistema orientado a FTQC a gra
 ## Cross-column dependencies
 
 Lo que esta columna **recibe** de otras columnas:
-- ↗ De [[01_LOGICA#1931 · Incompletitud]] → Gödel y la indecidibilidad inspiran la búsqueda de los límites de la computación, contexto del que surge la computación cuántica
-- ↗ De [[15_ALGORITMOS#1971 · Cook-Levin]] → la frontera NP justifica buscar ventaja cuántica en problemas intratables
-- ↗ De [[15_ALGORITMOS#1977 · RSA]] → RSA es el cifrado que Shor amenaza, justificando la financiación del campo
+- ↗ De [[01_LOGICA#1931 · Incompletitud · Entscheidungsproblem]] → Gödel y la indecidibilidad inspiran la búsqueda de los límites de la computación, contexto del que surge la computación cuántica
+- ↗ De [[02_ALGORITMOS#1971 · Cook-Levin · NP]] → la frontera NP justifica buscar ventaja cuántica en problemas intratables
+- ↗ De [[02_ALGORITMOS#1977 · RSA]] → RSA es el cifrado que Shor amenaza, justificando la financiación del campo
 
 Lo que esta columna **aporta** a otras columnas:
-- ↘ De Algoritmo de Shor (1994) → amenaza directa a [[15_ALGORITMOS#1977 · RSA]] (cripto clásica)
+- ↘ De Algoritmo de Shor (1994) → amenaza directa a [[02_ALGORITMOS#1977 · RSA]] (cripto clásica)
 - ↘ De Feynman (1982) → paralelo conceptual con [[15_SIMULACION#1947 · Monte Carlo]] (ambos atacan simulación física)
 - ↘ De Sycamore/Willow → presión sobre [[14_SUPERCOMPUTACION]] para mantener relevancia en benchmarks
-- ↘ De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a [[09_DATOS#pgvector+Iceberg]] y toda la seguridad de datos
+- ↘ De Estimación ruptura RSA (2024) → urge migración criptográfica, afecta a [[10_DATA#2024 · pgvector + Iceberg]] y toda la seguridad de datos
 
 ## Lectura siguiente
 

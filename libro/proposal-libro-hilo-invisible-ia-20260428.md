@@ -1,6 +1,7 @@
 ---
 titulo: Propuesta libro · El Hilo Invisible de la IA
 fecha_creacion: 2026-04-28
+fecha_actualizacion: 2026-07-19
 autor: Carlos Ortet
 empresa: Zoopa · 498 Advance
 estado: borrador para envío editorial
@@ -22,28 +23,28 @@ tags:
 
 > **Cómo cuatro siglos de encuentros improbables y mentes brillantes crearon, contra todo pronóstico, la inteligencia artificial**
 
-*Una historia colectiva — de Pascal (1642) a Claude (2026) — contada por sus conexiones causales*
+*Una historia colectiva — de Pascal (1642) a la IA científica (2026) — contada por conexiones documentadas*
 
 ---
 
 ## SINOPSIS · 130 palabras
 
-En 1847, un profesor sin doctorado de la Irlanda rural llamado **George Boole** intenta convertir el pensamiento en álgebra para descubrir las leyes divinas de la mente. Muere a los 49 años sin ver jamás una aplicación práctica de su trabajo. Noventa años después, un estudiante de máster del MIT llamado **Claude Shannon** — 21 años, sin saberlo — se da cuenta de que el álgebra de Boole es exactamente el lenguaje de los relés telefónicos. Sin esa coincidencia imprevisible, sin esa serendipia entre dos vidas que jamás se cruzaron, no habría transistor, ni internet, ni ChatGPT. **El Hilo Invisible de la IA** es la historia de cómo, a través de conexiones humanas y coincidencias improbables, 214 hitos y unas 270 mentes —separadas por siglos, océanos y disciplinas— terminaron dando forma a algo que ninguna de ellas buscaba. Casi siempre persiguiendo preguntas equivocadas, construyeron —**sin proponérselo y para nuestro futuro**— la inteligencia artificial que está transformando el mundo.
+En 1847, **George Boole** intenta convertir el razonamiento en álgebra. Muere a los 49 años sin ver ordenadores digitales. Noventa años después, **Claude Shannon**, estudiante de máster de 21 años en el MIT, reconoce que el álgebra de Boole puede describir circuitos de relés. Esa conexión entre una lógica del siglo XIX y la ingeniería del XX ayuda a abrir el camino hacia el ordenador moderno. **El Hilo Invisible de la IA** cuenta cómo ideas nacidas en matemáticas, electrónica, lenguaje, datos y robótica fueron encontrándose durante casi cuatro siglos. Un grafo documentado de 239 hitos y 380 relaciones permite seguir esa historia sin reducirla a una sucesión de genios: como una obra colectiva, llena de esperas, cruces de disciplinas y consecuencias que sus protagonistas no podían prever.
 
 ---
 
 ## TESIS CENTRAL
 
-> **El progreso técnico no es una sucesión de genios solitarios. Es un grafo causal de inteligencia colectiva en el que cada idea espera décadas a su próximo eslabón. La IA actual no la inventó OpenAI ni Google: la construyeron — sin saberlo, sin coordinarse, sin proponérselo — 270 personas durante 380 años.**
+> **El progreso técnico no es una sucesión de genios solitarios. Es una red de inteligencia colectiva en la que ideas, instrumentos e instituciones se habilitan mutuamente, a veces después de décadas. La IA actual no empieza en 2022: acumula casi cuatro siglos de trabajo distribuido.**
 
-Cuatro afirmaciones que el libro demuestra con datos, no con argumento:
+Cuatro hipótesis que el libro contrasta con casos documentados y un mapa explícito:
 
 1. **Casi ningún hito tiene un único autor.** Los nombres famosos son las cumbres visibles de redes invisibles.
 2. **La velocidad real del progreso son décadas, no años.** Boole→Shannon: 90 años. Backprop→AlexNet: 26 años. Feynman→Cockatoo: 47 años. Lo que llamamos "exponencial" es una sucesión de esperas.
 3. **El cruce de disciplinas es donde nace lo nuevo.** Los avances mayores (Shannon, von Neumann, Berners-Lee, Vaswani) ocurrieron en personas que dominaban dos campos a la vez.
-4. **Lo que llamamos "inteligencia artificial" es, sin que lo sepa nadie, **inteligencia colectiva humana ejecutada por máquina**.
+4. **Lo que llamamos “inteligencia artificial” también puede leerse como inteligencia colectiva humana sedimentada en máquinas, datos e instituciones.**
 
-El libro no demuestra estas tesis con argumento. Las demuestra con **214 hitos verificados, 322 relaciones causales explícitas, ~270 personas documentadas, 203 fuentes primarias citadas**.
+La evidencia de trabajo ya existe: **239 hitos documentados, 380 relaciones tipificadas y 241 referencias**. El grafo no “prueba” por sí solo una teoría del progreso; hace visibles sus supuestos, permite discutir cada conexión y convierte la tesis en una propuesta auditable.
 
 ---
 
@@ -55,18 +56,18 @@ El lector encontrará a:
 
 - **Boole** intentando descubrir las leyes divinas del pensamiento, muriendo a los 49 años sin ver una sola aplicación práctica de su álgebra
 - **Shannon**, con 21 años, cosiendo lógica matemática y relés telefónicos en su tiempo libre y escribiendo la tesis que cambió el siglo XX
-- **Walter Pitts** (matemático autodidacta, 18 años, vagabundo) y **Warren McCulloch** (neurocientífico que lo acogió en su casa) publicando juntos en 1943 — colaborando desde la cocina de McCulloch — el primer modelo matemático de neurona artificial. Sin ese paper no existe el deep learning. Sin el techo y la mesa que un científico ofreció a un sin techo, no existe ChatGPT.
-- **Hopper** literalmente sacando una polilla del relé del Mark II en 1947 — ese día se acuñó el término *"bug"*
+- **Walter Pitts**, joven matemático autodidacta, y **Warren McCulloch**, neurofisiólogo, publicando juntos en 1943 un modelo lógico de neurona que se convertiría en antecedente directo de las redes neuronales
+- **Hopper** y su equipo registrando una polilla encontrada en el relé del Mark II en 1947 — un episodio real y célebre de *debugging*, aunque el término *bug* ya existía
 - **Hollerith** mirando a los revisores de tren ponchando billetes y entendiendo que así se podía procesar el censo de EEUU
 - **Lovelace** muriendo de cáncer a los 36 años sin ver nunca una máquina programable
 - **Pascal** construyendo a los 19 años una calculadora para ayudar a su padre, recaudador de impuestos
 - **Leibniz** inventando el binario para glorificar a Dios — 1 = existencia, 0 = la nada
 - **Berners-Lee** rechazando patentar la web para que el conocimiento no tuviera precio
 - **Eich** escribiendo JavaScript en 10 días — hoy el lenguaje más usado del mundo
-- **Hinton** recibiendo el Nobel 2024 por el algoritmo (backpropagation) que la industria ignoró durante 30 años
-- **Larry Page** intentando vender PageRank a Yahoo por 1M$ — Yahoo lo rechazó, así nació Google
-- **Vaswani** titulando el paper que inventó el Transformer "*Attention Is All You Need*" — homenaje a los Beatles
-- **John Carmack** abriendo el código de Quake en 2005 — diez años después es la base sobre la que se simulan los robots actuales
+- **Hinton** recibiendo el Nobel de Física 2024, junto a Hopfield, por descubrimientos e invenciones fundamentales que permiten el aprendizaje automático con redes neuronales
+- **Larry Page y Sergey Brin** convirtiendo el proyecto universitario BackRub en Google; Stanford conserva la patente de PageRank y licencia su explotación
+- **Vaswani y sus siete coautores** convirtiendo la atención en la arquitectura que reorganiza el procesamiento del lenguaje
+- **A* y STRIPS**, creados para Shakey, reapareciendo décadas después en navegación, planificación y agentes
 
 ### El alma del libro
 
@@ -74,21 +75,21 @@ El lector encontrará a:
 
 Mentes separadas por siglos, océanos y disciplinas, persiguiendo preguntas casi siempre equivocadas, terminaron tejiendo —sin saberlo— la inteligencia artificial que hoy transforma el mundo.
 
-Si Boole no hubiera intentado leer la mente de Dios, no habría transistor. Si Pitts no hubiera huido de casa a los 15 años, no habría redes neuronales. Si Shannon no hubiera leído a Boole noventa años después, todo se habría detenido ahí. Los grandes avances no suelen ser lineales, sino acumulaciones accidentales de intentos dispersos.
+Boole no podía anticipar los circuitos digitales; Wiener no fundó la cibernética pensando en robots domésticos; las GPU no se diseñaron para entrenar redes profundas. Los grandes avances rara vez siguen un plan único: acumulan métodos, instrumentos e instituciones creados para problemas distintos.
 
-El Hilo Invisible no es una tesis, es una observación: cada vez que la humanidad ha avanzado de verdad, ha sido por accidente, colectivamente, persiguiendo otra cosa.
+El Hilo Invisible convierte esa observación en una tesis contrastable: el progreso técnico es colectivo, pero no inevitable ni neutral. Depende de decisiones sobre financiación, apertura, datos, métricas y distribución del poder.
 
 Un hilo que no se teje en los nombres, sino entre ellos: una única conversación de la especie, sostenida durante casi cuatro siglos sin saberlo. **Reconocerla puede cambiar lo que viene.**
 
 ### Por qué importa este tono
 
-El mercado editorial actual de IA es **dominantemente apocalíptico** (Suleyman *Coming Wave*, Bostrom *Superintelligence*, Tegmark *Life 3.0*). Falta una voz que reconcilie al lector general con su propia tecnología. Este libro no es ni utópico ni distópico: es **realista con esperanza**, porque los datos justifican la esperanza.
+Buena parte del mercado editorial de IA se concentra en el riesgo, la predicción o el uso práctico. Falta espacio para una historia coral que explique la infraestructura intelectual y material de la IA sin caer ni en la celebración automática ni en el apocalipsis. El tono propuesto es **curioso, crítico y esperanzado**, con la incertidumbre visible.
 
 ---
 
 ## EL DELTA · POR QUÉ ESTE LIBRO Y NO OTRO
 
-| Comp title | Año | Foco | Lo que le falta |
+| Título comparable | Año | Foco | Espacio que deja |
 |---|---|---|---|
 | Walter Isaacson · *The Innovators* | 2014 | Biográfico, USA-céntrico | Pre-IA · biografías encadenadas, sin grafo causal estructural |
 | James Gleick · *The Information* | 2011 | Shannon-céntrico, teoría info | Una sola disciplina · sin IA |
@@ -96,10 +97,11 @@ El mercado editorial actual de IA es **dominantemente apocalíptico** (Suleyman 
 | Yuval Noah Harari · *Homo Deus* | 2016 | Especulación filosófica | Poca técnica · sin demostración cuantitativa |
 | Ethan Mollick · *Co-Intelligence* | 2024 | Uso pragmático de IA | Sin profundidad histórica |
 | Mustafa Suleyman · *The Coming Wave* | 2023 | IA como amenaza | Especulativo · sin grafo causal |
+| Toby Walsh · *The Shortest History of AI* | 2025 | Síntesis breve en seis ideas | Excelente puerta de entrada; menor amplitud infraestructural y sin companion de datos |
 
-**Ningún libro existente** demuestra cuantitativamente la tesis de la inteligencia colectiva en computación con un mapa causal explícito. **Este lo hace.**
+La oportunidad no depende de afirmar que no existe ningún precedente. El diferencial defendible es la combinación de **narrativa coral + grafo auditable + companion abierto + perspectiva europea y en español**.
 
-Diferencia clave: los competidores cuentan biografías (Isaacson) o ideas (Gleick). Este libro cuenta **conexiones**. Y demuestra — con un grafo de 322 aristas — que la conexión es la unidad básica del progreso, no el inventor.
+Diferencia clave: otros títulos privilegian biografías, ideas o escenarios. Este libro toma la **conexión** como unidad narrativa y muestra 380 relaciones con tipos distintos —causa, habilitación, continuidad, paralelismo y puente— para que el lector pueda seguir y cuestionar el argumento.
 
 ---
 
@@ -123,15 +125,15 @@ EPÍLOGO   · UNA NOTA PERSONAL              (10 pp)              ← José Orte
 La narrativa popular empieza en 1946 con ENIAC. Es falsa. Empieza en 1642 con la Pascalina y atraviesa Irlanda, Viena, Polonia, Rusia, Japón, Brasil y Holanda antes de llegar a Silicon Valley. Este capítulo deconstruye la narrativa heroica americana y propone leer la historia como un grafo, no como una lista de inventores. Datos contra anécdota.
 
 **2 · El grafo invisible: cómo realmente sucede el progreso**
-Presenta el método del libro. 214 hitos, 322 conexiones, 15 columnas temáticas. El progreso no es lineal — es un tejido. Aquí el lector aprende a "leer" el grafo, los 5 tipos de relación causal (causal · habilita · continúa · paralelo · puente), y por qué importa la diferencia. Doble página con el grafo entero desplegado, en blanco y negro.
+Presenta el método del libro: 239 hitos, 380 relaciones y 15 columnas temáticas. El lector aprende a leer cinco tipos de vínculo (causa · habilita · continúa · paralelo · puente), a distinguir evidencia de interpretación y a reconocer los nodos futuros como hipótesis. Doble página con el grafo entero desplegado.
 
 **3 · Cinco patrones de inteligencia emergente**
-Identifica los cinco patrones que se repiten a lo largo de los 380 años:
+Identifica cinco patrones que se repiten a lo largo de casi cuatro siglos:
 1. **Descubrimiento simultáneo** (Cook + Levin para NP, Kilby + Noyce para el chip, Newton + Leibniz para el cálculo)
 2. **El eslabón dormido** (algoritmos esperando hardware: backprop 26 años, RSA antes que el e-commerce)
 3. **El cruce de disciplinas** (Shannon: lógica + electricidad; Vaswani: traducción + atención)
 4. **La deuda heredada** (Lean 4 vive de Church 1936; Transformer vive de von Neumann 1945)
-5. **El accidente útil** (CUDA nació para Quake, sirvió para GPT)
+5. **La reutilización imprevista** (el hardware gráfico y el GPGPU acaban acelerando redes neuronales)
 
 ---
 
@@ -147,35 +149,35 @@ Un solo cerebro escribió la arquitectura de los ordenadores actuales (1945), in
 Turing intentó responder al *Entscheidungsproblem* de Hilbert (1928). Para hacerlo tuvo que inventar la máquina universal — el ordenador. Es decir: la respuesta a "qué NO puede hacer la lógica" forzó la existencia de la máquina que calcula. Y Church (independientemente, simultáneamente, en el mismo edificio de Princeton) llegó al mismo resultado por otro camino.
 
 **7 · La obstinación de Grace Hopper · contra el binario**
-1952. Una matemática de la Marina decide que es absurdo escribir código en binario. Inventa el primer compilador (A-0). La industria la ignora durante 7 años. Sigue. En 1959 lidera CODASYL → COBOL. **El 70% de las transacciones bancarias actuales corren en su lenguaje.** La historia de cómo una idea correcta puede tardar décadas en ser tomada en serio. (También fue Hopper quien sacó literalmente una polilla del relé del Mark II en 1947 y pegó el insecto en el cuaderno de log con la nota "first actual case of bug being found" — desde entonces, los errores de programa se llaman *bugs*.)
+1952. Una matemática de la Marina sostiene que programar debe acercarse al lenguaje humano. Desarrolla A-0 y, años después, participa en el impulso que conduce a COBOL. La historia de cómo una abstracción discutida puede convertirse en infraestructura duradera. El capítulo incluye el episodio documentado de la polilla encontrada en el Mark II en 1947, aclarando que *bug* ya se usaba antes en ingeniería.
 
 **8 · UNIX como contagio cultural**
-Bell Labs, 1969. Dos ingenieros que querían jugar a Space Travel construyen un sistema operativo en una semana. Cincuenta años después, ese sistema corre en el 100% de los servidores web, en tu Mac, en tu Android, en tu iPhone, y en cada centro de datos que entrena IA. Cómo una decisión técnica (modular, en C, simple) se convirtió en infraestructura civilizatoria sin que nadie lo planeara.
+Bell Labs, 1969. La necesidad de ejecutar *Space Travel* ayuda a empujar a Ken Thompson hacia un sistema más pequeño que Multics. Unix evoluciona, se reescribe en C y su filosofía modular se propaga a BSD, Linux, macOS, Android y buena parte de la infraestructura de internet. El capítulo cuenta una influencia extraordinaria sin convertir una genealogía compleja en una cuota de mercado imposible de verificar.
 
-**9 · ARPANET · la red diseñada por miedo a la bomba**
-La cosa más colaborativa que ha construido la humanidad — internet — nació de la paranoia militar de la Guerra Fría. RAND quería un sistema que sobreviviera al ataque nuclear soviético. Paul Baran propone packet switching en 1964. Larry Roberts lo implementa en 1969 con 4 nodos. **El primer mensaje de la historia de internet fue "LO" — pretendían enviar "LOGIN" pero el sistema cayó tras dos caracteres.** Veinte años después, **Tim Berners-Lee** añade hipertexto en CERN para que los físicos compartan papers — y rechaza patentarlo: el conocimiento no debe tener precio. **Cómo una infraestructura militar se convirtió en la mayor herramienta de cooperación pacífica de la historia: por la decisión moral de un físico inglés.**
+**9 · ARPANET · de la investigación financiada por defensa a la web abierta**
+La Guerra Fría financia trabajos de redes distribuidas, pero ARPANET no se diseñó simplemente como una red capaz de sobrevivir a una bomba: su objetivo inmediato era compartir recursos informáticos entre centros de investigación. Paul Baran desarrolla ideas de comunicaciones distribuidas; ARPA conecta cuatro nodos en 1969. **El primer mensaje fue “LO”**: el sistema cayó antes de completar “LOGIN”. Veinte años después, **Tim Berners-Lee** propone la Web en CERN y CERN libera la tecnología sin royalties. El arco no es una fábula de origen único, sino una transformación institucional: financiación pública, estándares y apertura.
 
 **10 · Codd, las filas y las columnas · datos como abstracción**
-1970. Edgar Codd, ingeniero de IBM, publica un paper de 11 páginas en *Communications of the ACM*: "A Relational Model of Data for Large Shared Data Banks". Inventa la idea de "tabla". Cincuenta años después, esa abstracción sostiene la economía mundial: cada banco, cada Amazon, cada Netflix corre sobre el modelo relacional. Y entonces, en 2024, Anthropic publica MCP — los datos vuelven a cambiar de forma para servir a los LLMs. Cómo la forma de los datos define lo que el cómputo puede hacer.
+1970. Edgar Codd, investigador de IBM, publica “A Relational Model of Data for Large Shared Data Banks”. No inventa las tablas: formaliza un modelo basado en relaciones y separación entre la representación lógica y el almacenamiento físico. Esa abstracción transforma las bases de datos. En 2024, MCP propone otra interfaz: conectar modelos con herramientas y fuentes de datos. Cómo la forma de acceso condiciona lo que el cómputo puede hacer.
 
-**11 · CUDA antes de la IA · por qué Nvidia ganó la lotería**
-1999, GeForce 256. 2006, CUDA. 2012, AlexNet entrena en dos GPUs gamer y gana ImageNet por 10 puntos. 2024, Nvidia vale 3 billones de dólares. La cadena: 25 años de adolescentes comprando tarjetas para jugar a Quake → Nvidia desarrolla CUDA para venderles más → Krizhevsky y Hinton lo usan accidentalmente → deep learning explota. **John Carmack escribió en 1999 una función de raíz cuadrada inversa con una constante mágica — `0x5f3759df` — que nadie entiende del todo, para que Quake 3 corriera en tarjetas baratas. Veinte años después, esa misma matemática vectorial ejecuta GPT-5.** El boom actual de IA está literalmente financiado por décadas de adolescentes comprando juegos de disparos. *Una de las pruebas más bellas de la tesis del libro: la salvación viene de donde menos lo esperas.*
+**11 · CUDA antes de la IA · cómo un mercado gráfico preparó otro**
+1999, GeForce 256. 2006, CUDA. 2012, AlexNet se entrena en dos GPU GTX 580 y reduce drásticamente el error de ImageNet. La cadena no es un accidente puro: décadas de inversión en gráficos crean procesadores paralelos programables; investigadores de GPGPU y NVIDIA construyen CUDA; los equipos de aprendizaje profundo aprovechan esa plataforma. El resultado es una convergencia entre mercado de consumo, herramientas de software y necesidad científica que ninguna de las partes había diseñado completa.
 
 ---
 
 ### PARTE III · LOS CÍRCULOS QUE SE CIERRAN
 
-**12 · Backprop dormido 30 años (1986 → 2012)**
-La IA actual nace en una cocina de Chicago en 1943. Allí, **Warren McCulloch** (neurocientífico) y **Walter Pitts** (matemático autodidacta de 18 años, vagabundo al que McCulloch acogió en su casa) escriben "*A Logical Calculus of the Ideas Immanent in Nervous Activity*". Proponen el primer modelo matemático de neurona artificial: se activa o no según el umbral de sus entradas. **Sin ese paper, escrito por un científico y un sin techo en una mesa de cocina, no existe ChatGPT.** Cuarenta y tres años después — en 1986 — Rumelhart, Hinton y Williams publican backpropagation en *Nature*. Es la base entrenable de todas las redes neuronales modernas. Y queda en el cajón durante 26 años porque no había hardware para entrenarla. Hasta que en 2012 dos investigadores enchufan dos GPUs gamer a Caffe, entrenan AlexNet, y arranca todo. **En 2024 Hinton recibe el Nobel por backprop.** Setenta años después de McCulloch y Pitts. *Lección: una idea correcta sin sustrato físico es solo una posibilidad teórica. El progreso requiere que convergan ideas, materia, y tiempo. Y, a veces, la generosidad de un científico que abre su cocina a un vagabundo.*
+**12 · De McCulloch-Pitts a AlexNet · las ramas que sobrevivieron**
+En 1943, **Warren McCulloch** y **Walter Pitts** publican un modelo lógico de neurona. La cibernética de Wiener, el aprendizaje hebbiano, el perceptrón, el Neocognitron, las redes bayesianas, Q-learning, las SVM y LSTM muestran que la historia no fue un duelo simple entre símbolos y neuronas. En 2012, Krizhevsky, Sutskever y Hinton combinan redes convolucionales, ImageNet y dos GPU GTX 580 para producir AlexNet. En 2024, el Nobel de Física reconoce a Hopfield y Hinton por contribuciones fundamentales que permiten el aprendizaje automático con redes neuronales. *Lección: los inviernos reducen expectativas y financiación, pero no detienen todas las tradiciones de investigación.*
 
-**13 · AlphaProof · la IA cierra el círculo de Hilbert**
-1928, Hilbert plantea el *Entscheidungsproblem*. 1931, Gödel responde: hay verdades indemostrables. 1936, Turing y Church inventan el ordenador para responder. 2024, DeepMind lanza AlphaProof: un LLM combinado con Lean 4 resuelve 4 de 6 problemas de la IMO 2024 — medalla de plata olímpica. Una IA razonando en lógica formal a nivel élite. **El círculo de 96 años se cierra: la lógica que dio nacimiento al ordenador hoy se demuestra por el ordenador**.
+**13 · De AlphaProof a Gemini · dos formas de razonar en matemáticas**
+1928, Hilbert plantea el *Entscheidungsproblem*. En 1931, Gödel demuestra límites de los sistemas formales; en 1936, Church y Turing caracterizan la computabilidad. En 2024, AlphaProof y AlphaGeometry 2 alcanzan nivel de medalla de plata en la IMO mediante una combinación vinculada a representación formal. En 2025, Gemini Deep Think alcanza el nivel de oro resolviendo cinco de seis problemas en lenguaje natural, bajo evaluación con criterios de la competición. **El contraste entre prueba verificable y solución juzgada por expertos permite explicar logros relacionados sin tratarlos como equivalentes.**
 
 **14 · Robot Foundation Models · el cuerpo encuentra al cerebro**
-1961: Unimate suelda coches en GM. 60 años de robots con brazos atornillados haciendo una sola cosa. 2024: Sergey Levine publica π0, el primer Robot Foundation Model — una sola red neuronal que generaliza entre brazos, gripers, manos humanoides. La cadena: 60 años de mecánica + 70 años de IA + 25 años de simulación → convergencia. **Hoy un robot puede aprender una tarea nueva mirando un vídeo**.
+De las tortugas de Grey Walter (1948–49) a Unimate, Shakey, SLAM, PROMETHEUS y Stanley: la autonomía física se construye por capas. En 2024, π0 y otros modelos VLA combinan visión, lenguaje y acción sobre varios robots y tareas. No son agentes físicos universales, pero señalan una transición: de programar cada movimiento a entrenar políticas reutilizables con datos heterogéneos.
 
 **15 · Cuántica · 40 años de promesa (Feynman → Cockatoo)**
-1981: Feynman se pregunta si un ordenador clásico puede simular física cuántica. Responde: no. Propone construir uno cuántico. 1985: Deutsch lo formaliza. 1994: Shor demuestra que un cuántico podría romper RSA. 2019: Google reclama supremacía con Sycamore. 2024: Google Willow demuestra qubits lógicos. 2027 (esperado): IBM Cockatoo — primer ordenador cuántico tolerante a fallos. **40 años de progreso lentísimo seguidos por una posible inflexión inminente. La paciencia como virtud técnica**.
+1981–82: Feynman pregunta cómo simular eficientemente sistemas cuánticos. 1985: Deutsch formaliza un computador cuántico universal. 1994: Shor muestra que una máquina cuántica tolerante a fallos podría factorizar eficientemente. Sycamore, Heron y Willow representan avances distintos; Majorana 1 mantiene abierta una vía discutida. Cockatoo aparece en la hoja de ruta de IBM para 2027 como sistema modular, no como garantía de un ordenador tolerante a fallos. **La paciencia técnica incluye saber distinguir resultados, anuncios y objetivos.**
 
 **16 · Cuántica vs clásica · dos formas distintas de pensar el mundo**
 No son "más rápido" y "más lento". Son **distintos**. El clásico procesa 0s y 1s. El cuántico procesa superposiciones de 0 y 1 que colapsan en medición. La diferencia conceptual obliga a repensar qué significa "calcular". Por qué este libro dedica una parte entera a cuántica aunque hoy no use ningún producto cuántico: porque entender los DOS paradigmas es entender el siglo XXI.
@@ -184,18 +186,30 @@ No son "más rápido" y "más lento". Son **distintos**. El clásico procesa 0s 
 
 ### PARTE IV · LA INTELIGENCIA EMERGENTE
 
-**17 · 214 hitos · 322 conexiones · ~270 personas**
-Capítulo de síntesis: una visualización del grafo completo, página doble. El lector ve por primera vez la geografía: dónde están los nodos densos (IA, hardware), dónde están los puentes (Shannon, Vaswani, Codd), qué conexiones cruzan continentes y siglos. Y los datos: el 73% de los hitos tienen entre 2 y 5 personas implicadas. Solo el 8% son verdaderamente "uniautoría". La media de tiempo entre idea y aplicación masiva es de 22 años.
+**17 · 239 hitos · 380 conexiones · un mapa discutible**
+Capítulo de síntesis: una visualización del grafo completo en doble página. El lector ve dónde se concentran los nodos, qué puentes atraviesan disciplinas y qué relaciones son interpretación editorial. Las métricas sobre autoría o tiempo de maduración solo se incorporarán si pueden reproducirse desde datos estructurados; el libro no presentará porcentajes sin método y denominador publicados.
 
 **18 · La pregunta de Newton · ¿quiénes son los gigantes hoy?**
-Newton dijo "estoy sobre los hombros de gigantes" — y citaba a Hooke, Galileo, Kepler. Hoy, ¿sobre quiénes están los hombros de OpenAI, Anthropic, DeepMind? La respuesta tiene 214 nombres y la mitad llevan muertos décadas. La mayoría no son ricos. Muchos murieron jóvenes (Boole 49, Turing 41, Lovelace 36, Galois 20). Y casi ninguno trabajó solo. **El libro cierra con una pregunta política: si la inteligencia colectiva es el verdadero motor del progreso, ¿qué le debemos colectivamente a quienes la construyen?**
+Newton escribió que veía más lejos por estar “sobre hombros de gigantes”. Hoy, ¿sobre quiénes se sostienen OpenAI, Anthropic y DeepMind? La respuesta no cabe en una lista de fundadores: incluye investigadores, ingenieros, instituciones, infraestructuras públicas, comunidades de software y trabajadores de datos. **El libro cierra con una pregunta política: si la inteligencia colectiva impulsa el progreso, ¿cómo reconocemos y distribuimos su valor?**
 
 ---
 
 ### EPÍLOGO
 
-**El abuelo IBM y la promesa cumplida · una nota personal**
-1981. Mi padre, José Ortet, técnico de IBM, llega a casa con cajas de tarjetas perforadas. Yo tengo 8 años y juego con ellas como si fueran cartas. 45 años después, la primera versión de este libro la escribió un modelo de lenguaje entrenado en 10 trillones de tokens. La cadena que conecta esas dos escenas es exactamente la que cuenta este libro. Y la lección personal: **cada generación recibe el regalo de las anteriores. La nuestra recibe el más grande**.
+**El legado IBM · una nota personal**
+1981. Mi padre, José Ortet, técnico de IBM, llega a casa con materiales de trabajo que convierten la computación en algo tangible. Décadas después, este proyecto se desarrolla con herramientas de IA y con una base documental abierta. La cadena entre ambas escenas es la que cuenta el libro. La tecnología se hereda; también la responsabilidad de explicarla bien.
+
+---
+
+## EJE TRANSVERSAL · IA Y SOCIEDAD
+
+El libro incorporará tres contrapuntos documentales en los capítulos donde nacen los problemas, no como un apéndice moral desconectado:
+
+- **Gender Shades (2018)** permite explicar por qué los promedios de precisión pueden ocultar disparidades entre grupos.
+- **Datasheets for Datasets (2018–2021)** conecta la historia de las bases de datos con procedencia, composición, usos previstos y mantenimiento.
+- **Reglamento europeo de IA (2024)** muestra cómo una capacidad técnica se convierte en objeto de obligaciones institucionales graduadas por riesgo y aplicadas por fases.
+
+Las preguntas recurrentes serán: quién está representado, quién documenta los datos y quién responde cuando un sistema actúa. Este eje mejora la propuesta europea y evita una historia de la IA reducida a métricas, productos y potencia de cálculo. Su plan de integración está en `libro/eje-editorial-ia-sociedad-20260719.md`.
 
 ---
 
@@ -209,18 +223,18 @@ Newton dijo "estoy sobre los hombros de gigantes" — y citaba a Hooke, Galileo,
 
 ### Componente digital · ya en vivo
 - **Página interactiva**: https://zoopa.es/files/historia-computacion-hitos-20260423.html
-  - 214 hitos · 322 conexiones · 16 narrativas largas (16,000 palabras) · 203 fuentes formales · diseño IBM × Silicon Graphics
+  - 239 hitos · 380 relaciones tipificadas · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 - **Mirror permanente**: https://carlosortet.github.io/historia-computacion/
 - **Repo público open-source** CC BY-SA 4.0: https://github.com/carlosortet/historia-computacion
-- **Touch responsivo** en mobile/iPad · accesible WCAG 2.1 AA · pinch zoom
+- **Interfaz responsive y navegación por teclado**; auditoría formal WCAG pendiente antes de afirmar conformidad
 - **QR codes** marginales en el libro → cada capítulo conecta con su narrativa larga online
-- **Open data**: el grafo (214 nodos, 322 aristas) reutilizable bajo CC BY-SA 4.0
+- **Open data**: el grafo (239 nodos, 380 relaciones) reutilizable bajo CC BY-SA 4.0
 
 ### Versiones planeadas
-- **Hardcover** primera edición (mercado regalo + bibliotecas)
-- **Paperback** edición lectura
-- **Ebook** EPUB con grafos interactivos vía SVG
-- **Audiobook** (sin lámina, con descarga PDF complementaria)
+- **Tapa dura** como edición inicial (regalo y bibliotecas)
+- **Rústica** como edición de lectura
+- **Libro electrónico** en EPUB; la interactividad avanzada permanecería en el companion web
+- **Audiolibro** con PDF complementario para láminas y cronologías
 
 ---
 
@@ -237,8 +251,8 @@ Newton dijo "estoy sobre los hombros de gigantes" — y citaba a Hooke, Galileo,
 | **Extensión** | ~360 páginas + lámina desplegable + 24 ilustraciones |
 | **Categoría** | Divulgación científica · Historia de la tecnología · Ensayo |
 | **Lectores meta** | Profesionales tech · estudiantes universitarios STEM y humanidades · lector ilustrado de divulgación tipo Sapiens / The Information / The Innovators |
-| **Tono** | Smart Brevity — frases cortas, datos concretos, cero floritura |
-| **Lanzamiento sugerido** | Q4 2026 (campaña Navidad, momento ChatGPT/Claude/Gemini en pleno hype IA) |
+| **Tono** | Narrativo y preciso · escenas breves · conceptos claros · incertidumbre visible |
+| **Lanzamiento sugerido** | Q4 2027 o Q1 2028, sujeto al calendario editorial |
 
 ## El momento
 
@@ -247,40 +261,40 @@ Vivimos el **momento IA**. ChatGPT (2022), GPT-4, Claude, Gemini, AlphaFold, Sor
 A la vez, hay un vacío editorial estructural:
 
 - Los grandes libros de historia de la computación son **pre-IA** (Isaacson 2014, Gleick 2011, Dyson 2012)
-- Los libros sobre IA son **especulativos** (Suleyman 2023, Mustafa) o **prácticos** (Mollick 2024)
-- Ninguno traza la genealogía completa de 380 años con datos verificables y un mapa causal explícito
-- Ninguno argumenta — desde los datos — que la IA es **inteligencia colectiva humana**
+- Muchos libros sobre IA son **prospectivos** (Suleyman 2023) o **prácticos** (Mollick 2024)
+- Las síntesis históricas recientes —incluida la de Toby Walsh— confirman el interés, pero dejan espacio para una genealogía infraestructural más amplia
+- Pocos combinan narración, un mapa de relaciones explícito y datos abiertos revisables
 
 Este libro cubre exactamente ese hueco. Y llega en el momento en que la conversación lo demanda.
 
 ## Por qué este autor
 
-**Carlos Ortet** es CEO de Zoopa (innovation agency · clientes CaixaBank, Banco Sabadell, Danone, Inter Miami, LIDL Europe) y director de **498 Advance**, división AI R&D que pioneró la disciplina de **GEO — Generative Engine Optimization** (la SEO de la era LLM). Inventor de [GEOradar](https://georadar.app) y [SAM — Semantic Alignment Machine](https://sam.georadar.app).
+**Carlos Ortet** es fundador y CEO de Zoopa y director de **498 Advance**, su división de I+D en IA. Su trabajo reciente se centra en **GEO — Generative Engine Optimization** y en productos como [GEOradar](https://georadar.app) y [SAM — Semantic Alignment Machine](https://sam.georadar.app). La versión para circulación editorial deberá acompañarse de una biografía breve con enlaces y credenciales comprobables.
 
-Tiene credenciales únicas para este libro:
+Su encaje con el proyecto se apoya en cinco activos:
 
-1. **Insider de la IA actual** — trabaja diariamente con LLMs, conoce el estado del arte sin teorizar
+1. **Práctica actual en IA** — trabaja con LLMs y productos de análisis de visibilidad en sistemas generativos
 2. **Pedigree histórico** — su padre, José Ortet, fue técnico IBM 30+ años; el autor creció con tarjetas perforadas y manuales SY-codes
 3. **Comunicador profesional** — clientes le contratan para traducir IA al lenguaje del C-suite
-4. **Network europeo** — Zoopa con base Barcelona/Madrid · conexiones LIDL Europe (Berlín), CERN (Ginebra), Inter Miami (USA)
-5. **Audiencia preexistente** — el website [zoopa.es](https://zoopa.es) y companion del libro (en vivo) tienen tráfico orgánico
+4. **Red profesional internacional** — experiencia entre Barcelona/Madrid y proyectos para organizaciones europeas y americanas
+5. **Plataforma propia** — website, companion y canales profesionales disponibles; las métricas de audiencia deberán anexarse antes del envío
 
 ## Activos de marketing ya existentes
 
-A diferencia de la mayoría de propuestas, **el material está hecho**:
+A diferencia de una propuesta puramente conceptual, **ya existe un prototipo público y material de base**:
 
-1. **Página companion en vivo**: 214 hitos · 322 conexiones · 16 narrativas (16,000 palabras) · 203 fuentes formales · diseño IBM × Silicon Graphics — esta página ya genera tráfico orgánico
+1. **Página companion en vivo**: 239 hitos · 380 relaciones · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 2. **Repo público GitHub** open-source · CC BY-SA 4.0 — adoptable por universidades
-3. **Mirror Pages** garantizado · backup permanente
-4. **Mobile + iPad responsive** · pinch zoom · WCAG 2.1 AA accesible
+3. **Mirror en GitHub Pages y repositorio versionado** · política de preservación por formalizar con el editor
+4. **Responsive y navegable por teclado** · auditoría externa de accesibilidad pendiente
 5. **Open Graph image** · perfiles sociales preparados
-6. **OpenAI/Claude/Gemini/Perplexity citan ya el contenido del companion** — el autor mide GEO visibility y tiene la página optimizada
+6. **Arquitectura verificable**: fuente canónica JSON, esquema, validadores y registro de decisiones editoriales
 
-Antes de la salida del libro, el website ya actúa como funnel:
+Antes de la salida, el website puede actuar como embudo medible:
 
-- Lectores curiosos llegan por SEO/GEO orgánico
-- Quedan suscritos a la newsletter de pre-lanzamiento
-- El libro convierte a comprador a una audiencia ya alineada
+- captación SEO/GEO con analítica y origen de tráfico;
+- newsletter con tasa de conversión y cohortes;
+- pruebas de capítulos que permitan medir lectura, suscripción y preventa.
 
 ## Estrategia comercial
 
@@ -291,40 +305,41 @@ Antes de la salida del libro, el website ya actúa como funnel:
 - Bibliotecas universitarias y municipales — formato hardcover regalable
 
 ### Adopción corporativa
-- Onboarding de empresas tech (regalable a nuevos engineers): "léelo en tu primera semana"
-- Programas de innovación (Telefónica, BBVA, Santander, CaixaBank — clientes existentes del autor)
-- Consulting + speaking engagements derivados (el autor ya cobra €3-5k por charla; el libro multiplicaría)
+- Onboarding de empresas tecnológicas: "léelo en tu primera semana"
+- Programas de innovación y formación corporativa, sujetos a acuerdos de adopción
+- Consultoría y conferencias derivadas, sin incluir proyecciones hasta disponer de histórico documentado
 
 ### Mercado lector general
 - Lector tipo Sapiens / Co-Intelligence / How We Got to Now
 - Curiosos de IA que quieren contexto sin requerir base técnica
 - Profesores no-tech que quieren explicar a sus alumnos "cómo hemos llegado aquí"
-- Pre-orders impulsados por LinkedIn (el autor tiene perfil establecido)
+- Piloto de preventa en LinkedIn y newsletter, condicionado a métricas de conversión reales
 
-## Por qué venderá
+## Argumentos comerciales
 
 | Factor | Razón |
 |---|---|
-| **Narrativa única** | Primer libro que cuenta la historia como **grafo causal demostrado**, no como sucesión |
-| **Tesis políticamente resonante** | "Los gigantes son comunidades" alinea con momento cultural anti-individualista |
-| **Tesis económicamente útil** | Empresas necesitan entender el patrón para invertir en colectivos, no en estrellas |
-| **Visualidad ya probada** | El website demuestra que la información se puede hacer hermosa; trasladable a libro |
-| **Tono Smart Brevity** | Frases cortas, sin floritura — ritmo lector moderno (no Penrose, no Hofstadter) |
-| **Referencias verificadas** | 203 fuentes formales, prevención total de fact-checking malo |
-| **Edad de autor** | 50s, mid-career — credibilidad ejecutiva sin pomposidad académica |
-| **Hook IA en título** | Discoverability Amazon · alineado con vocabulario del lector general 2026-2030 |
+| **Arquitectura narrativa** | Historia coral apoyada en un grafo auditable, no solo en una sucesión cronológica |
+| **Tesis cultural** | “Los gigantes son comunidades” ofrece una lectura contemporánea del progreso técnico |
+| **Utilidad profesional** | Ayuda a entender por qué ideas, datos, hardware e instituciones deben converger |
+| **Prototipo visual evaluable** | El companion permite probar legibilidad y dirección de arte antes de la inversión impresa |
+| **Ritmo narrativo conciso** | Escenas breves, conceptos claros y capas de profundidad para distintos lectores |
+| **Base documental** | 241 referencias y un registro de decisiones; reduce riesgo, sin sustituir el fact-check editorial |
+| **Autor** | Experiencia ejecutiva en innovación y una motivación personal vinculada a IBM |
+| **Título claro y localizable** | Alineado con el vocabulario del lector general; metadatos y palabras clave se validarán con la editorial |
 
 ## Plazos propuestos
 
 | Hito | Fecha estimada |
 |---|---|
-| Firma de contrato | Q2 2026 (inmediato — material en companion ya disponible) |
-| Manuscrito completo | Q3 2026 (60% material base ya en narrativas · ensamblaje + capítulos nuevos en 4 meses) |
-| Edición + ilustración | Q3 2026 (paralelo) |
-| **Lanzamiento** | **Q4 2026 — campaña Navidad** |
-| Tour autor (Madrid · Barcelona · Lisboa · México DF · BA) | Q1 2027 |
+| Circulación de propuesta y conversaciones | Q3 2026 |
+| Muestra revisada + índice contratado | Q4 2026 |
+| Manuscrito completo | Q2 2027 |
+| Fact-check, edición y arte | Q2–Q3 2027 |
+| **Ventana de publicación** | **Q4 2027 / Q1 2028** |
+| Presentaciones y campaña | Desde lanzamiento |
 
-Este timing aprovecha el **pico actual de la conversación IA** (ChatGPT, Claude, Gemini, AlphaProof, π0 todos en titulares) y se anticipa a la saturación editorial 2027-2028 cuando el mercado se inundará de libros sobre IA. Carlos llega primero con la única tesis cuantitativa de inteligencia colectiva.
+El calendario prioriza un manuscrito bien documentado y da tiempo real para fact-check, edición visual y derechos de imagen. La actualidad no depende de una marca o versión concreta: el libro explica la genealogía que hace posibles esas sucesiones de productos.
 
 ## Compromiso del autor
 
@@ -336,9 +351,9 @@ Este timing aprovecha el **pico actual de la conversación IA** (ChatGPT, Claude
 
 ## Cierre
 
-El libro existe ya, en parte, en formato website. Lo que pedimos al editor es: **dignificarlo en libro, distribuirlo a lectores que no saben aún que lo necesitan, y monetizar conjuntamente una conversación que va a durar décadas**.
+El proyecto ya dispone de investigación, estructura, prototipo digital y una voz narrativa reconocible. Se busca un socio editorial que aporte edición de desarrollo, fact-check independiente, dirección de arte, distribución y una estrategia internacional proporcionada al potencial del libro.
 
-La historia que cuenta no envejecerá. La conexión Boole→Shannon seguirá siendo cierta dentro de un siglo. La tesis de la inteligencia colectiva irá ganando relevancia conforme la IA generativa nos obligue a redefinir qué significa "autor". **Este es el libro de fondo de las próximas dos décadas de divulgación tech.**
+Los nombres de producto cambiarán; la pregunta de fondo permanecerá: cómo una sociedad convierte conocimiento acumulado en nuevas capacidades y cómo reconoce a quienes las hacen posibles. Ese es el territorio duradero de **El Hilo Invisible de la IA**.
 
 ---
 
@@ -353,6 +368,7 @@ La historia que cuenta no envejecerá. La conexión Boole→Shannon seguirá sie
 - `proposal-libro-hilo-invisible-ia-20260428.html` — versión McKinsey imprimible
 - `onepager-libro-hilo-invisible-ia-20260428.md` — one-pager para email frío
 - `positioning-matrix-libro-hilo-invisible-ia-20260428.html` — matriz de posicionamiento editorial (2 ejes · 18 competidores plotted · white space identificado)
+- `eje-editorial-ia-sociedad-20260719.md` — integración transversal de evaluación, datos y regulación
 
 ## Contacto editorial
 

@@ -89,7 +89,7 @@ La columna SOFTWARE es la historia de la abstracción como herramienta. Cada gen
 
 ### 1969 · Unix — Ken Thompson / Dennis Ritchie
 
-**Ken Thompson** y **Dennis Ritchie** crean Unix en Bell Labs (Murray Hill, New Jersey) en 1969, empezando con un PDP-7 que nadie más quería. La filosofía: cada herramienta hace una sola cosa bien; la composición de herramientas resuelve problemas complejos; todo es un archivo. Thompson escribe el kernel inicial en ensamblador; Ritchie diseña C para reescribirlo. Unix introduce la *pipeline* (la salida de un programa es la entrada del siguiente), el filesystem jerárquico con inodes, y los procesos como abstracción. En 1973, Unix se reescribe completamente en C — primer sistema operativo portátil entre arquitecturas de hardware distintas. La cadena Unix → BSD → macOS → iOS y Unix → Linux → Android → servidores cubre el 90%+ del cómputo moderno.
+**Ken Thompson** y **Dennis Ritchie** crean Unix en Bell Labs (Murray Hill, New Jersey) en 1969, empezando con un PDP-7 poco utilizado. La filosofía que se consolida: herramientas pequeñas y componibles, una interfaz de archivos ampliamente compartida y procesos como abstracción. Thompson escribe el kernel inicial en ensamblador; Ritchie diseña C y el sistema se reescribe progresivamente en ese lenguaje en 1973, un paso decisivo para su portabilidad. Las familias Unix y sus descendientes —BSD, macOS, iOS, Linux y Android— ocupan una parte central de la infraestructura informática actual, sin que una única cuota describa todos esos mercados.
 
 **Conduce a:** C (1973), GNU (1983); sustrato de macOS, Linux, Android, iOS · **Depende de:** Programación estructurada (1968) — filosofía; CTSS (1961) — modelo multiusuario; Manchester Atlas (1962) — memoria virtual como prerequisito.
 
@@ -113,7 +113,7 @@ La columna SOFTWARE es la historia de la abstracción como herramienta. Cada gen
 
 ### 1991 · Linux kernel — Linus Torvalds
 
-**Linus Torvalds** (Universidad de Helsinki) publica la primera versión del kernel Linux el 17 de septiembre de 1991 en comp.os.minix: "I'm doing a (free) operating system (just a hobby, won't be big and professional like GNU) for 386(486) AT clones." En 1992 adopta la GPL. En 1993, las distribuciones Slackware y Debian aparecen. Linux + herramientas GNU = sistema operativo completo y libre. Hoy Linux corre en el 96.4% de los servidores web, el 100% de las supercomputadoras del TOP500 (desde 2017), y es la base de Android (70%+ de smartphones). El modelo de desarrollo distribuido de Linux — miles de contribuidores coordinados por listas de correo y, desde 2005, por Git — es el prototipo de la colaboración open source.
+**Linus Torvalds** (Universidad de Helsinki) anuncia su kernel en comp.os.minix en agosto de 1991 y publica Linux 0.01 en septiembre: "I'm doing a (free) operating system (just a hobby, won't be big and professional like GNU) for 386(486) AT clones." En 1992 adopta la GPL. En 1993 aparecen Slackware y Debian. El kernel Linux, combinado con herramientas GNU y otros componentes, se convierte en la base de numerosas distribuciones, de Android y de la totalidad de los sistemas de la lista TOP500 desde noviembre de 2017. Su presencia exacta en servidores y dispositivos depende de la métrica y la fecha; lo estable es su papel central en infraestructura y desarrollo abierto.
 
 **Conduce a:** Docker (2013), Android (2008) · **Depende de:** GNU (1983) — las herramientas; C (1973) — el lenguaje; Unix (1969) — la filosofía.
 
@@ -187,25 +187,25 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[03_ARQUITECTURA#1944 · Harvard Mark I]] → donde Hopper aprende a programar
 - ↗ De [[03_ARQUITECTURA#1962 · Manchester Atlas]] → la memoria virtual habilita los sistemas operativos multitarea (Unix)
 - ↗ De [[04_ELECTRONICA#1959 · Circuito integrado]] → el hardware que hace posible que el software sea práctico
-- ↗ De [[IA#2017 · Transformer]] → Copilot y los agentes de código usan transformers como motor
+- ↗ De [[11_IA#2017 · Transformer]] → Copilot y los agentes de código usan transformers como motor
 
 Lo que esta columna **aporta** a otras columnas:
 
-- ↘ De Unix (1969) → habilita [[DATA#1970 · Modelo relacional]] (bases de datos en entornos Unix); [[NET#1969 · ARPANET]] — Unix es el SO de los servidores ARPANET
-- ↘ De LISP (1958) → habilita [[IA]] — sistemas expertos, programación funcional, Word2Vec como herencia cultural
-- ↘ De Linux (1991) → habilita [[NET#2006 · AWS]] — los servidores cloud corren Linux; Android (2008)
-- ↘ De Docker (2013) → habilita [[NET#2014 · Kubernetes]]
-- ↘ De Copilot (2021) → habilita [[IA#2024 · Coding agents]] como categoría de producto
-- ↘ De COBOL (1959) → sustrato de [[ARQ#1964 · IBM System/360]] — COBOL corre en S/360 durante décadas
+- ↘ De Unix (1969) → habilita [[10_DATA#1970 · Modelo relacional]] (bases de datos en entornos Unix); [[09_INTERNET#1969 · ARPANET]] — Unix es el SO de los servidores ARPANET
+- ↘ De LISP (1958) → habilita [[11_IA]] — sistemas expertos, programación funcional, Word2Vec como herencia cultural
+- ↘ De Linux (1991) → habilita [[09_INTERNET#2006 · AWS · cloud pública]] — los servidores cloud corren Linux; Android (2008)
+- ↘ De Docker (2013) → habilita [[09_INTERNET#2014 · Kubernetes]]
+- ↘ De Copilot (2021) → habilita [[#2024 · Coding agents]] como categoría de producto
+- ↘ De COBOL (1959) → sustrato de [[03_ARQUITECTURA#1964 · IBM System/360]] — COBOL corre en S/360 durante décadas
 
 ---
 
 ## Lectura siguiente
 
 - Si te interesa la cadena de paradigmas de programación (POO, funcional, agile) → POO en el grafo
-- Si quieres ver cómo el software de sistemas se convierte en infraestructura cloud → [[NET]] en el grafo
+- Si quieres ver cómo el software de sistemas se convierte en infraestructura cloud → [[09_INTERNET]] en el grafo
 - Si quieres la arquitectura de las máquinas que ejecutan este software → [[03_ARQUITECTURA]]
-- Si quieres ver cómo el software se encuentra con la inteligencia artificial → [[IA]] en el grafo
+- Si quieres ver cómo el software se encuentra con la inteligencia artificial → [[11_IA]] en el grafo
 
 ---
 

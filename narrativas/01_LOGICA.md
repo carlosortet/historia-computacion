@@ -1,8 +1,8 @@
 ---
 columna: LÓGICA
 cat: LOG
-nodos_cubiertos: 10
-periodo: 1673 → 2024
+nodos_cubiertos: 11
+periodo: 1673 → 2025
 ---
 
 # LÓGICA · Del binario a la prueba automática
@@ -11,7 +11,7 @@ periodo: 1673 → 2024
 
 ## El arco
 
-La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamiento en cálculo. Durante dos siglos, la lógica avanza dentro de la filosofía y las matemáticas puras, sin tocar ninguna máquina. El giro llega en 1937, cuando Shannon demuestra que los operadores de Boole son el plano eléctrico de un circuito. A partir de ahí, la lógica deja de ser abstracción y se convierte en ingeniería. El segundo arco, que empieza en Gödel y Turing, traza los límites de lo que puede demostrarse: y esos límites fuerzan la aparición del ordenador. El tercer arco, abierto en 2013 con HoTT, pregunta si las máquinas pueden hacer matemáticas formales por sí solas. En 2024, AlphaProof responde que sí, al nivel de olimpiada.
+La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamiento en cálculo. Durante dos siglos, la lógica avanza dentro de la filosofía y las matemáticas puras, sin tocar ninguna máquina. El giro llega en 1937, cuando Shannon demuestra que los operadores de Boole son el plano eléctrico de un circuito. A partir de ahí, la lógica deja de ser abstracción y se convierte en ingeniería. El segundo arco, que empieza en Gödel y Turing, traza los límites de lo que puede demostrarse: y esos límites fuerzan la aparición del ordenador. El tercer arco, abierto en 2013 con HoTT, pregunta hasta dónde pueden ayudar las máquinas a construir y verificar matemáticas. AlphaProof alcanza nivel de plata en 2024 con prueba formal; Gemini Deep Think obtiene estándar de oro en 2025 con soluciones evaluadas en lenguaje natural. Son logros distintos y no deben confundirse.
 
 ## La cadena
 
@@ -95,6 +95,16 @@ La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamient
 
 ---
 
+### 2025 · Gemini Deep Think · oro IMO — Google DeepMind
+
+Una versión avanzada de **Gemini Deep Think** obtiene **35 de 42 puntos** en la International Mathematical Olympiad de 2025, suficiente para el estándar de medalla de oro. Resuelve cinco de los seis problemas dentro del límite oficial de cuatro horas y media y redacta las soluciones en lenguaje natural; coordinadores de la IMO las califican con los mismos criterios que las de los participantes.
+
+El cambio frente a 2024 es metodológico. AlphaProof dependía de formalización en Lean y AlphaGeometry de un sistema especializado; Gemini trabaja de extremo a extremo sobre el enunciado natural. Eso amplía el alcance, pero no equivale a una demostración formal verificada por máquina ni elimina la inteligencia irregular que muestran estos modelos en tareas sencillas.
+
+**Conduce a:** nueva generación de asistentes matemáticos híbridos · **Depende de:** AlphaProof / AlphaGeometry (2024), Transformer y aprendizaje por refuerzo para razonamiento
+
+---
+
 ## Personas clave
 
 | Año | Persona | Aportación | País/Institución |
@@ -110,6 +120,7 @@ La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamient
 | 2013 | Vladimir Voevodsky | Axioma de univalencia; Univalent Foundations | Rusia / EE.UU. / IAS Princeton |
 | 2021 | Leonardo de Moura | Lean 4; asistente de pruebas práctico para matemáticos | Brasil / Microsoft Research |
 | 2021 | Peter Scholze | Formalización del liquid tensor experiment en Lean | Alemania / Universidad de Bonn |
+| 2025 | Google DeepMind, equipo Gemini Deep Think | Soluciones en lenguaje natural con estándar de oro IMO | Reino Unido / EE.UU. |
 
 ---
 
@@ -121,14 +132,16 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[03_ARQUITECTURA#1936 · Máquina universal]] → Turing responde directamente al Entscheidungsproblem (paralelo a Church 1936)
 - ↗ De [[02_ALGORITMOS#1968 · Knuth · TAOCP Vol 1]] → antecedente cultural de la formalización algorítmica que habilita Lean 4
 - ↗ De [[05_SOFTWARE#2021 · GitHub Copilot]] / [[03_ARQUITECTURA]] Transformer → AlphaProof usa un LLM como generador de pasos de prueba
+- ↗ De [[11_IA#2024 · o1 · reasoning]] → contexto del aprendizaje por refuerzo aplicado a razonamiento matemático prolongado
 
 Lo que esta columna **aporta** a otras columnas:
 
 - ↘ De Shannon 1937 → habilita [[04_ELECTRONICA#1941 · Z3]], [[04_ELECTRONICA#1944 · Colossus]], [[04_ELECTRONICA#1946 · ENIAC]] — puente lógica-electrónica
 - ↘ De Church (lambda calculus) → habilita [[05_SOFTWARE#1958 · LISP]] y toda la programación funcional
 - ↘ De Gödel → habilita [[02_ALGORITMOS#1971 · Cook-Levin · NP]] (vía cadena Gödel → Turing → complejidad)
-- ↘ De Shannon 1948 → habilita TCP/IP y toda la comunicación digital — sustrato matemático de [[NET]]
+- ↘ De Shannon 1948 → habilita TCP/IP y toda la comunicación digital — sustrato matemático de [[09_INTERNET]]
 - ↘ De Lean 4 → habilita [[#2024 · AlphaProof / AlphaGeometry]]
+- ↘ De AlphaProof (2024) → continúa en [[#2025 · Gemini Deep Think · oro IMO]], con el paso de sistemas especializados a soluciones de extremo a extremo
 
 ---
 
@@ -143,4 +156,4 @@ Lo que esta columna **aporta** a otras columnas:
 
 ## Fuente
 
-Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html
+Datos del grafo interactivo y del contraste documental registrado en [ai-history-crosscheck-20260719.md](../data/research/ai-history-crosscheck-20260719.md).

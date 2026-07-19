@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "El Hilo Invisible — grafo canónico",
+  "type": "object",
+  "required": ["nodes", "edges"],
+  "additionalProperties": false,
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "cat", "year", "label", "desc", "rel"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*$" },
+          "cat": {
+            "enum": ["LOG", "ALG", "ARQ", "ELE", "SOF", "POO", "PC", "ROBOT", "NET", "DATA", "IA", "GPU", "CUA", "SUP", "SIM"]
+          },
+          "year": { "type": "integer", "minimum": 1500, "maximum": 2100 },
+          "label": { "type": "string", "minLength": 1 },
+          "desc": { "type": "string", "minLength": 1 },
+          "rel": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["a", "b", "t"],
+        "additionalProperties": false,
+        "properties": {
+          "a": { "type": "string" },
+          "b": { "type": "string" },
+          "t": { "enum": ["causal", "enables", "continues", "parallel", "bridges"] }
+        }
+      }
+    }
+  }
+}

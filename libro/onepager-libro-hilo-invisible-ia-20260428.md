@@ -1,6 +1,7 @@
 ---
 titulo: One-pager · El Hilo Invisible de la IA
 fecha_creacion: 2026-04-28
+fecha_actualizacion: 2026-07-19
 autor: Carlos Ortet
 empresa: Zoopa · 498 Advance
 tipo: one-pager editorial
@@ -21,13 +22,13 @@ tags:
 
 ## El gancho
 
-En 1847, un profesor irlandés sin doctorado intentó convertir el pensamiento en álgebra para entender la mente divina. Murió pobre a los 49 sin ver una sola aplicación. **Noventa años después**, un estudiante de máster del MIT de 21 años — sin saberlo — usó esa álgebra para construir el primer circuito digital. Sin esa coincidencia imposible entre dos vidas que jamás se cruzaron, no habría ChatGPT.
+En 1847, George Boole intentó convertir el razonamiento en álgebra. **Noventa años después**, Claude Shannon, estudiante de máster de 21 años en el MIT, mostró que esa lógica podía describir circuitos de relés. Una idea del siglo XIX se convirtió en lenguaje de la ingeniería digital.
 
-**El Hilo Invisible de la IA** demuestra, con 214 hitos verificados y 322 conexiones causales, que **la IA actual no la inventó OpenAI: la construyeron ~270 personas durante 380 años — sin proponérselo, sin coordinarse, sin saberlo**.
+**El Hilo Invisible de la IA** recorre, mediante **239 hitos, 380 relaciones tipificadas y 241 referencias**, la historia colectiva que conduce a la IA actual. No empieza en 2022: conecta casi cuatro siglos de lógica, electrónica, software, datos, robótica e instituciones.
 
 ## La tesis
 
-> El progreso técnico es un grafo de inteligencia colectiva. Lo que llamamos "IA" es inteligencia humana acumulada y ejecutada por máquina. **Y casi siempre lo construyeron personas que perseguían preguntas equivocadas y obtuvieron, sin proponérselo, respuestas que nos salvaron.**
+> El progreso técnico puede leerse como un grafo de inteligencia colectiva. Lo que llamamos “IA” acumula trabajo humano en modelos, máquinas, datos e instituciones.
 
 ## El alma del libro
 
@@ -35,49 +36,51 @@ En 1847, un profesor irlandés sin doctorado intentó convertir el pensamiento e
 
 Mentes separadas por siglos, océanos y disciplinas, persiguiendo preguntas casi siempre equivocadas, terminaron tejiendo —sin saberlo— la inteligencia artificial que hoy transforma el mundo.
 
-Si Boole no hubiera intentado leer la mente de Dios, no habría transistor. Si Pitts no hubiera huido de casa a los 15 años, no habría redes neuronales. Si Shannon no hubiera leído a Boole noventa años después, todo se habría detenido ahí.
+Boole no podía anticipar los circuitos digitales; Wiener no fundó la cibernética pensando en robots domésticos; las GPU no se diseñaron para entrenar redes profundas. Los avances se acumulan colectivamente, pero dependen de decisiones sobre financiación, apertura, datos y poder.
 
-El Hilo Invisible no es una tesis, es una observación: cada vez que la humanidad ha avanzado de verdad, ha sido **por accidente, colectivamente, persiguiendo otra cosa**.
+El Hilo Invisible convierte esa observación en una tesis contrastable: **el progreso técnico es una red humana, no una secuencia inevitable de genios y productos**.
 
 Un hilo que no se teje en los nombres, sino entre ellos: una única conversación de la especie, sostenida durante casi cuatro siglos sin saberlo. **Reconocerla puede cambiar lo que viene.**
 
 ## Anécdotas que vertebran el libro
 
 - **Boole** muere a los 49 sin ver una aplicación de su álgebra · 90 años después salva el siglo XX
-- **Walter Pitts** (vagabundo, 18 años) y **Warren McCulloch** (científico) escriben en la cocina de éste el primer modelo de neurona artificial en 1943 — sin ese paper, no existe ChatGPT
-- **Hopper** saca literalmente una polilla del relé del Mark II en 1947 — desde entonces los errores se llaman "bugs"
+- **Walter Pitts** y **Warren McCulloch** publican en 1943 un modelo lógico de neurona que se convierte en antecedente de las redes neuronales
+- **Hopper** y su equipo registran una polilla hallada en un relé del Mark II: episodio real de *debugging*, aunque el término *bug* era anterior
 - **Berners-Lee** rechaza patentar la web — el conocimiento no debe tener precio
-- **Hinton** recibe el Nobel 2024 por backprop · ignorado durante 30 años
-- **Page** intenta vender PageRank a Yahoo por 1M$ · le rechazan · funda Google
-- **Carmack** escribe la raíz cuadrada inversa para Quake en 1999 · esa matemática hoy ejecuta GPT-5
+- **Hopfield y Hinton** reciben el Nobel de Física 2024 por contribuciones fundacionales que permiten el aprendizaje automático con redes neuronales
+- **Page y Brin** convierten BackRub en Google · Stanford conserva la patente de PageRank y licencia su explotación
+- **A* y STRIPS**, creados para Shakey, reaparecen décadas después en navegación, planificación y agentes
 
 ## Por qué ahora
 
 - **Momento IA**: ChatGPT, Claude, AlphaProof, π0 — el público demanda contexto histórico
-- **Vacío editorial**: los grandes libros (Isaacson 2014, Gleick 2011) son pre-IA. Los libros sobre IA (Mollick, Suleyman) carecen de profundidad histórica
-- **Tesis políticamente resonante**: anti-individualista en momento cultural anti-individualista
-- **Lanzamiento Q4 2026 (Navidad)**: aprovecha el pico actual de conversación pública sobre IA (ChatGPT, Claude, AlphaProof, π0) · primero en el mercado antes de la saturación editorial esperada 2027-2028
+- **Vacío editorial**: entre las grandes historias pre-IA, los manuales prácticos y las síntesis breves recientes, falta una narrativa coral con grafo y datos abiertos
+- **Tesis cultural relevante**: sustituye el mito del genio aislado por redes de colaboración comprobables
+- **Vocación duradera**: explica la infraestructura histórica detrás de productos que cambian cada pocos meses
+- **Perspectiva sociotécnica**: integra evaluación, procedencia de datos y regulación mediante Gender Shades, Datasheets y el Reglamento europeo de IA
 
 ## El delta vs competencia
 
-| Comp title | Lo que falta |
+| Título comparable | Espacio que deja |
 |---|---|
 | Isaacson · *The Innovators* (2014) | Pre-IA · biográfico no estructural |
 | Gleick · *The Information* (2011) | Una sola disciplina |
 | Mollick · *Co-Intelligence* (2024) | Sin historia |
-| Suleyman · *The Coming Wave* (2023) | Especulativo · sin datos |
+| Suleyman · *The Coming Wave* (2023) | Prospectivo · no centrado en genealogía histórica |
+| Walsh · *The Shortest History of AI* (2025) | Síntesis breve; menor amplitud infraestructural y sin companion abierto |
 
 ## El autor
 
-**Carlos Ortet** · CEO de Zoopa (innovation agency · clientes CaixaBank, Banco Sabadell, Danone, Inter Miami, LIDL Europe). Director de **498 Advance** (AI R&D). Pionero de la disciplina **GEO**. Inventor de [GEOradar](https://georadar.app). Hijo de José Ortet — técnico IBM 30+ años — creció con tarjetas perforadas y manuales SY-codes. Speaker corporativo activo (€3-5k/charla).
+**Carlos Ortet** · fundador y CEO de Zoopa; director de **498 Advance**, su división de I+D en IA. Trabaja en GEO y en productos como [GEOradar](https://georadar.app). Hijo de José Ortet —técnico de IBM durante más de treinta años—, creció entre tarjetas perforadas y manuales de sistemas. La propuesta completa reserva un anexo para verificar biografía, métricas de audiencia y actividad de divulgación antes de circularla.
 
 ## Activos ya construidos · diferenciador clave
 
-✓ **[Página interactiva en vivo](https://zoopa.es/files/historia-computacion-hitos-20260423.html)** · 214 hitos · 322 conexiones · 16 ensayos narrativos (16,000 palabras) · 203 fuentes formales citadas · diseño IBM × Silicon Graphics
+✓ **[Página interactiva en vivo](https://zoopa.es/files/historia-computacion-hitos-20260423.html)** · 239 hitos · 380 relaciones · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 ✓ **[Repo open-source GitHub](https://github.com/carlosortet/historia-computacion)** CC BY-SA 4.0
-✓ Mobile + iPad responsive · WCAG 2.1 AA
-✓ El 60% del manuscrito ya tiene material base en las narrativas existentes
-✓ Tráfico orgánico SEO/GEO ya generándose · funnel para pre-orders
+✓ Responsive y navegable por teclado · auditoría WCAG formal pendiente
+✓ Investigación, estructura y material narrativo de base ya disponibles
+✓ Fuente canónica JSON, esquema, validadores y registro de decisiones
 
 ## Especificaciones del libro
 
@@ -86,20 +89,20 @@ Un hilo que no se teje en los nombres, sino entre ellos: una única conversació
 | **Extensión** | ~360 páginas + lámina desplegable + 24 ilustraciones |
 | **Categoría** | Divulgación científica · Historia de la tecnología |
 | **Lector meta** | Profesionales tech · estudiantes STEM y humanidades · lector ilustrado tipo Sapiens |
-| **Tono** | Smart Brevity — frases cortas, datos concretos |
+| **Tono** | Narrativo y preciso · escenas breves · incertidumbre visible |
 | **Estructura** | 4 partes · 18 capítulos (3 método + 8 puentes + 5 círculos + 2 emergencia + epílogo) |
 | **Idioma** | Español (derechos EN/PT/IT/FR negociables tras lanzamiento) |
-| **Formatos** | Hardcover · paperback · ebook · audiobook |
+| **Formatos** | Tapa dura · rústica · libro electrónico · audiolibro |
 
 ## Calendario propuesto
 
 | | |
 |---|---|
-| Firma contrato | Q2 2026 (inmediato) |
-| Manuscrito completo | Q3 2026 |
-| Edición + ilustración | Q3 2026 (paralelo) |
-| **Lanzamiento** | **Q4 2026 (Navidad)** |
-| Tour autor | Q1 2027 (Madrid · Barcelona · Lisboa · México DF · Buenos Aires) |
+| Propuesta y conversaciones | Q3 2026 |
+| Muestra revisada + índice | Q4 2026 |
+| Manuscrito completo | Q2 2027 |
+| Edición, fact-check y arte | Q2–Q3 2027 |
+| **Publicación** | **Q4 2027 / Q1 2028** |
 
 ## Lo que pedimos
 

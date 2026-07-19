@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IA · De la neurona de papel a la era del razonamiento · Narrativas Historia Computación · 498 Advance</title>
-<meta name="description" content="Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje que razonan en tiempo real.">
+<meta name="description" content="Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje con inferencia extendida y uso de herramientas.">
 <meta name="author" content="Carlos Ortet · 498 Advance">
 <link rel="canonical" href="https://zoopa.es/files/narrativas/narrativa-ia.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A1A1A'/%3E%3Ctext x='50' y='62' font-family='IBM Plex Sans,sans-serif' font-size='52' font-weight='900' fill='%2333B1FF' text-anchor='middle' letter-spacing='-3'%3E498%3C/text%3E%3C/svg%3E">
@@ -526,7 +526,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <span class="doc-num">SX-498A-V02 · CAP-11</span>
   </header>
   <h1 class="page-title">IA · De la neurona de papel a la era del razonamiento</h1>
-  <p class="page-subtitle">Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje que razonan en tiempo real.</p>
+  <p class="page-subtitle">Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje con inferencia extendida y uso de herramientas.</p>
   <hr class="title-rule">
 
 
@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>La IA nace dos veces: primero como proyecto simbólico (reglas, lógica, sistemas expertos) y luego como proyecto estadístico y conexionista (redes, gradientes, datos masivos). Cada ciclo tiene su invierno. El punto de inflexión real llega en 2012 con AlexNet y la GPU barata: las redes neuronales escalan, la curva no se detiene. A partir de 2017, el Transformer unifica casi todo. A partir de 2022, el campo ya no trabaja con modelos sino con productos de consumo masivo que llegan a 100 millones de usuarios en dos meses. El problema que la columna resuelve es uno: hacer que las máquinas aprendan de la experiencia, no de las reglas escritas a mano.</p>
+    <p>La IA no nace de una sola tradición. La lógica y la búsqueda alimentan el proyecto simbólico; la cibernética introduce control y realimentación; Hebb y el perceptrón abren la vía conexionista; Bellman y Q-learning formalizan la decisión secuencial; Pearl y el aprendizaje estadístico devuelven la incertidumbre al centro. Los ciclos de entusiasmo y contracción tampoco tienen una causa única: las promesas, la financiación, el hardware y los límites técnicos se mueven a ritmos distintos. El punto de inflexión industrial llega en 2012 con AlexNet, ImageNet y GPU programable. Desde 2017, el Transformer unifica gran parte del aprendizaje de lenguaje; desde 2022, la interfaz conversacional convierte esos modelos en productos masivos. El hilo conductor no es una marcha inevitable hacia “inteligencia general”, sino la alternancia entre representar, buscar, aprender, predecir y actuar.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -545,311 +545,446 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">La cadena</h2>
     </div>
     <hr class="section-rule">
-    <div class="chain-item" id="1943-neurona-artificial-mcculloch-y-pitts">
+    <div class="chain-item" id="1943-neurona-artificial">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">A</span>
         <span class="chain-year">1943</span>
         <h3 class="chain-title">Neurona artificial&nbsp;<span class="chain-person">— McCulloch y Pitts</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Warren McCulloch</strong> (neurocientífico) y <strong>Walter Pitts</strong> (matemático de 18 años, autodidacta) publican <em>A Logical Calculus of the Ideas Immanent in Nervous Activity</em>. Proponen un modelo matemático de neurona que opera con lógica binaria: la neurona se activa o no según el umbral de sus entradas. Pitts había llegado a Chicago como vagabundo; McCulloch lo acogió y colaboraron en la cocina de su casa.</p><p>El paper no construye nada físico. Es pura abstracción: demostrar que redes de neuronas formales pueden computar cualquier función lógica.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón (1958) · <strong>Depende de:</strong> <a href="03_ARQUITECTURA.html#1936-m-quina-universal">03_ARQUITECTURA#1936 · Máquina universal</a> (Turing), <a href="01_LOGICA.html#1847-lgebra-booleana">01_LOGICA#1847 · Álgebra booleana</a> (Boole)</div>
+      <div class="chain-body"><p><strong>Warren McCulloch</strong> (neurofisiólogo) y <strong>Walter Pitts</strong> (joven matemático autodidacta) publican <em>A Logical Calculus of the Ideas Immanent in Nervous Activity</em>. Proponen un modelo matemático de neurona que opera con lógica binaria: la neurona se activa o no según el umbral de sus entradas. El trabajo nace del cruce entre neurofisiología, lógica matemática y la escuela de biofísica matemática de Chicago.</p><p>El paper no construye nada físico. Es pura abstracción: demostrar que redes de neuronas formales pueden computar cualquier función lógica.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón (1958) · <strong>Depende de:</strong> <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a> (Turing), <a href="01_LOGICA.html#1847-algebra-booleana">01_LOGICA#1847 · Álgebra booleana</a> (Boole)</div>
     </div>
-    <div class="chain-item" id="1950-test-de-turing-alan-turing">
+    <div class="chain-item" id="1948-cibernetica">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">B</span>
+        <span class="chain-year">1948</span>
+        <h3 class="chain-title">Cibernética&nbsp;<span class="chain-person">— Norbert Wiener</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Norbert Wiener</strong> publica <em>Cybernetics, or Control and Communication in the Animal and the Machine</em>. Su unidad elemental no es la regla lógica ni la neurona aislada, sino el <strong>bucle de realimentación</strong>: el sistema observa el efecto de su acción y corrige su comportamiento. La misma estructura permite describir un servomecanismo, un organismo o una organización.</p><p>Wiener da nombre a un campo deliberadamente interdisciplinar y formula preguntas técnicas y políticas sobre automatización mucho antes de que exista la IA como disciplina. La cibernética no es un sinónimo antiguo de IA: es una genealogía parcialmente rival que conecta control, comunicación, biología y conducta.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="08_ROBOTICA.html#1949-elmer-y-elsie-1948-49">08_ROBOTICA#1949 · ELMER y ELSIE (1948–49)</a>, teoría de control y agentes autónomos · <strong>Depende de:</strong> <a href="01_LOGICA.html#1948-teoria-de-la-informacion">01_LOGICA#1948 · Teoría de la Información</a> como desarrollo contemporáneo y de la ingeniería de servomecanismos</div>
+    </div>
+    <div class="chain-item" id="1948-turochamp">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">C</span>
+        <span class="chain-year">1948</span>
+        <h3 class="chain-title">Turochamp&nbsp;<span class="chain-person">— Alan Turing / David Champernowne</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Alan Turing</strong> y <strong>David Champernowne</strong> diseñan hacia 1948 un programa completo para jugar al ajedrez. Ningún ordenador disponible podía ejecutarlo; Turing siguió las instrucciones a mano en una partida posterior, actuando él mismo como procesador.</p><p>Su importancia no es la fuerza de juego, sino la arquitectura intelectual: evaluación de posiciones, anticipación de jugadas y búsqueda limitada por recursos. Turochamp convierte la máquina universal en un agente que elige y abre la cadena que más tarde recorre Deep Blue, AlphaGo y los sistemas de información imperfecta.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Deep Blue (1997) · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a>, <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a></div>
+    </div>
+    <div class="chain-item" id="1949-aprendizaje-hebbiano">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">D</span>
+        <span class="chain-year">1949</span>
+        <h3 class="chain-title">Aprendizaje hebbiano&nbsp;<span class="chain-person">— Donald O. Hebb</span></h3>
+      </div>
+      <div class="chain-body"><p>El neuropsicólogo <strong>Donald O. Hebb</strong> publica <em>The Organization of Behavior</em>. Propone que cuando una neurona participa repetidamente en la activación de otra, la conexión entre ambas se fortalece. La formulación popular “neuronas que se activan juntas se conectan juntas” no es una cita literal del libro, pero resume su principio de plasticidad asociativa.</p><p>Hebb no ofrece todavía un algoritmo de entrenamiento para ordenadores. Aporta algo anterior: una hipótesis sobre cómo la experiencia podría modificar una red. Ese puente entre neurociencia y cálculo reaparece en reglas de aprendizaje local, memorias asociativas y redes neuronales.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón (1958) · <strong>Depende de:</strong> Neurona artificial de McCulloch-Pitts (1943) como antecedente formal</div>
+    </div>
+    <div class="chain-item" id="1950-test-de-turing">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">1950</span>
         <h3 class="chain-title">Test de Turing&nbsp;<span class="chain-person">— Alan Turing</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Alan Turing</strong> publica <em>Computing Machinery and Intelligence</em> en Mind. Propone el "juego de imitación": si un evaluador humano no puede distinguir la respuesta de una máquina de la de un humano, la máquina puede considerarse inteligente. El paper dedica más espacio a anticipar objeciones que a defender la idea.</p><p>Turing no pretende dar una definición de inteligencia. Propone un criterio operativo. La pregunta "¿pueden pensar las máquinas?" se convierte en "¿pueden engañar a los humanos?".</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Conferencia Dartmouth (1956)</div>
+      <div class="chain-body"><p><strong>Alan Turing</strong> publica <em>Computing Machinery and Intelligence</em> en Mind. Propone el "juego de imitación": si un evaluador humano no puede distinguir la respuesta de una máquina de la de un humano, la máquina puede considerarse inteligente. El paper dedica más espacio a anticipar objeciones que a defender la idea.</p><p>Turing no pretende cerrar una definición de inteligencia. Sustituye la pregunta abstracta “¿pueden pensar las máquinas?” por un juego conversacional con condiciones y roles definidos. El criterio observa conducta lingüística bajo ese protocolo; no demuestra por sí solo comprensión, conciencia ni inteligencia general.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Logic Theorist (1955–56), Conferencia Dartmouth (1956)</div>
     </div>
-    <div class="chain-item" id="1956-conferencia-dartmouth-mccarthy-minsky-shannon-rochester">
+    <div class="chain-item" id="1956-logic-theorist-1955-56">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">C</span>
+        <span class="badge" aria-hidden="true">F</span>
+        <span class="chain-year">1956</span>
+        <h3 class="chain-title">Logic Theorist (1955–56)&nbsp;<span class="chain-person">— Newell, Simon y Shaw</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Allen Newell</strong>, <strong>Herbert A. Simon</strong> y <strong>Cliff Shaw</strong> conciben en 1955 y presentan en 1956 Logic Theorist. El programa demuestra teoremas de <em>Principia Mathematica</em> usando búsqueda heurística; en algunos casos encuentra pruebas más cortas que las publicadas.</p><p>No fue “el primer programa” en un sentido absoluto —ya existían juegos y otras automatizaciones—, pero sí uno de los primeros sistemas reconocibles como IA simbólica operativa. Su lenguaje IPL y su estrategia de resolución de problemas influyen directamente en la agenda que toma forma en Dartmouth.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Dartmouth (1956), DENDRAL (1965) · <strong>Depende de:</strong> Test de Turing (1950) como marco y de la lógica formal</div>
+    </div>
+    <div class="chain-item" id="1956-conferencia-dartmouth">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">1956</span>
         <h3 class="chain-title">Conferencia Dartmouth&nbsp;<span class="chain-person">— McCarthy, Minsky, Shannon, Rochester</span></h3>
       </div>
       <div class="chain-body"><p><strong>John McCarthy</strong> (Dartmouth), <strong>Marvin Minsky</strong> (Harvard), <strong>Claude Shannon</strong> (Bell Labs) y <strong>Nathaniel Rochester</strong> (IBM) organizan un workshop de 6 semanas en Hanover, New Hampshire. McCarthy acuña el término "Artificial Intelligence" para evitar la carga del término "cibernética" de Wiener. Asisten 10 investigadores en total.</p><p>El workshop no produce resultados técnicos directos. Produce un campo: nombre, agenda, y una red de personas que dominarán la disciplina durante 30 años.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón, ELIZA, sistemas expertos · <strong>Depende de:</strong> Test de Turing (1950)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón, DENDRAL, ELIZA, sistemas expertos · <strong>Depende de:</strong> Test de Turing (1950), Logic Theorist (1955–56) como demostración contemporánea</div>
     </div>
-    <div class="chain-item" id="1958-perceptron-frank-rosenblatt">
+    <div class="chain-item" id="1958-perceptron">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">1958</span>
         <h3 class="chain-title">Perceptrón&nbsp;<span class="chain-person">— Frank Rosenblatt</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Frank Rosenblatt</strong> (Cornell Aeronautical Laboratory) construye el Perceptrón Mark I: hardware dedicado que aprende a clasificar imágenes mediante ajuste de pesos. El New York Times lo describe como "el embrión de un ordenador electrónico que se espera sea capaz de caminar, hablar, ver, escribir, reproducirse y ser consciente de su existencia."</p><p>Rosenblatt demuestra el teorema de convergencia: si los datos son linealmente separables, el perceptrón aprende en tiempo finito.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Invierno IA (1969) · <strong>Depende de:</strong> Neurona artificial (1943), Conferencia Dartmouth (1956)</div>
+      <div class="chain-body"><p><strong>Frank Rosenblatt</strong> (Cornell Aeronautical Laboratory) desarrolla el Perceptrón Mark I entre 1957 y 1958 y lo presenta públicamente en 1958: hardware dedicado que aprende a clasificar patrones mediante ajuste de pesos. La cobertura periodística extrapola capacidades muy por encima de la demostración real.</p><p>Rosenblatt demuestra el teorema de convergencia: si los datos son linealmente separables, el perceptrón aprende en tiempo finito.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <em>Perceptrons</em> (1969), Backpropagation (1986) · <strong>Depende de:</strong> Neurona artificial (1943), Conferencia Dartmouth (1956)</div>
     </div>
-    <div class="chain-item" id="1965-eliza-joseph-weizenbaum">
+    <div class="chain-item" id="1959-samuel-checkers-machine-learning">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
-        <span class="chain-year">1965</span>
-        <h3 class="chain-title">ELIZA&nbsp;<span class="chain-person">— Joseph Weizenbaum</span></h3>
+        <span class="badge" aria-hidden="true">I</span>
+        <span class="chain-year">1959</span>
+        <h3 class="chain-title">Samuel Checkers · machine learning&nbsp;<span class="chain-person">— Arthur Samuel</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Joseph Weizenbaum</strong> (MIT) crea ELIZA: simula a un psicoterapeuta rogeriano mediante pattern-matching y sustitución de palabras clave. La secuencia "Estoy triste" se convierte en "¿Por qué estás triste?". Sin comprensión. Sin estado. Sin memoria.</p><p>Weizenbaum queda perturbado por la reacción: su secretaria le pide privacidad para hablar con el programa. Su propia hija desarrolla apego emocional. El "efecto ELIZA" — antropomorfizar cualquier sistema que responde en lenguaje natural — tiene 60 años de antigüedad.</p></div>
+      <div class="chain-body"><p><strong>Arthur L. Samuel</strong>, en IBM, publica <em>Some Studies in Machine Learning Using the Game of Checkers</em>. El programa combina búsqueda, una función que evalúa posiciones y procedimientos que ajustan esa evaluación a partir de partidas previas y autojuego. Con recursos modestos, mejora sin que el autor tenga que especificar el valor exacto de cada posición.</p><p>Samuel ayuda a fijar la expresión <strong>machine learning</strong> para distinguir sistemas que mejoran con experiencia de aquellos programados regla por regla. Su sistema no equivale al aprendizaje por refuerzo moderno, pero establece el laboratorio: juego, señal de resultado, autojuego y mejora acumulativa.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Deep Blue (1997), AlphaGo (2016) · <strong>Depende de:</strong> Turochamp (1948), <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a></div>
+    </div>
+    <div class="chain-item" id="1965-dendral">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">J</span>
+        <span class="chain-year">1965</span>
+        <h3 class="chain-title">DENDRAL&nbsp;<span class="chain-person">— Feigenbaum, Lederberg, Buchanan y equipo</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Edward Feigenbaum</strong>, <strong>Joshua Lederberg</strong>, <strong>Bruce Buchanan</strong> y colaboradores inician en Stanford Heuristic DENDRAL en 1965. El sistema infiere estructuras moleculares compatibles con datos de espectrometría de masas, combinando generación de hipótesis, restricciones químicas y conocimiento experto.</p><p>DENDRAL cambia la pregunta de la IA simbólica: no busca una inteligencia universal, sino rendimiento de especialista en un dominio estrecho y verificable. La lección —el conocimiento del dominio puede importar más que un buscador general— da origen a la ingeniería del conocimiento y a la siguiente ola de sistemas expertos.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Sistemas expertos (1980) · <strong>Depende de:</strong> Logic Theorist (1955–56), Dartmouth (1956), <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a></div>
+    </div>
+    <div class="chain-item" id="1966-eliza-1964-66">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">K</span>
+        <span class="chain-year">1966</span>
+        <h3 class="chain-title">ELIZA (1964–66)&nbsp;<span class="chain-person">— Joseph Weizenbaum</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Joseph Weizenbaum</strong> desarrolla ELIZA en el MIT entre 1964 y 1966 y publica el sistema en <em>Communications of the ACM</em> en 1966. Su guion DOCTOR simula a un psicoterapeuta rogeriano mediante correspondencia de patrones y sustitución de palabras clave. La secuencia "Estoy triste" puede convertirse en "¿Por qué estás triste?" sin un modelo semántico de la conversación.</p><p>Weizenbaum queda preocupado por la facilidad con que algunos usuarios atribuyen comprensión al programa; su relato posterior sobre una secretaria que pidió privacidad se convirtió en la escena más citada. El “efecto ELIZA” designa esa tendencia a proyectar intención y comprensión sobre respuestas generadas mediante reglas.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Sistemas expertos (1980) · <strong>Depende de:</strong> Conferencia Dartmouth (1956)</div>
     </div>
-    <div class="chain-item" id="1969-invierno-ia-minsky-y-papert">
+    <div class="chain-item" id="1969-perceptrons-reves-conexionista">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">1969</span>
-        <h3 class="chain-title">Invierno IA&nbsp;<span class="chain-person">— Minsky y Papert</span></h3>
+        <h3 class="chain-title">Perceptrons · revés conexionista&nbsp;<span class="chain-person">— Minsky y Papert</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Marvin Minsky</strong> y <strong>Seymour Papert</strong> publican <em>Perceptrons</em>: análisis matemático riguroso de las limitaciones del perceptrón simple. El resultado clave: el perceptrón de una capa no puede aprender XOR. El DARPA recorta financiación. El conexionismo entra en hibernación.</p><p>El libro era técnicamente correcto sobre el perceptrón de una capa. No demostraba que múltiples capas tuvieran la misma limitación — pero la industria no distinguió.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Backpropagation (1986) · <strong>Depende de:</strong> Perceptrón (1958)</div>
+      <div class="chain-body"><p><strong>Marvin Minsky</strong> y <strong>Seymour Papert</strong> publican <em>Perceptrons</em>: análisis matemático riguroso de las limitaciones del perceptrón simple. El resultado más citado es que una sola capa no puede representar XOR. La publicación contribuye a enfriar el interés por el conexionismo, junto con expectativas incumplidas y prioridades de financiación cambiantes.</p><p>El libro era técnicamente correcto sobre el perceptrón de una capa. No demostraba que múltiples capas tuvieran la misma limitación — pero la industria no distinguió.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Informe Lighthill y primer invierno (1973) como parte de un ciclo más amplio · <strong>Depende de:</strong> Perceptrón (1958)</div>
     </div>
-    <div class="chain-item" id="1980-sistemas-expertos-xcon-mycin-prolog">
+    <div class="chain-item" id="1973-informe-lighthill-primer-invierno">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">M</span>
+        <span class="chain-year">1973</span>
+        <h3 class="chain-title">Informe Lighthill · primer invierno&nbsp;<span class="chain-person">— James Lighthill</span></h3>
+      </div>
+      <div class="chain-body"><p>El <strong>Science Research Council</strong> británico encarga a <strong>James Lighthill</strong> una evaluación de la investigación en IA. Su informe de 1973 reconoce avances en automatización y modelado neuropsicológico, pero es muy crítico con los proyectos generales y con su dificultad para escalar fuera de entornos controlados.</p><p>El informe acelera la contracción del apoyo británico y se convierte en símbolo del primer invierno. No conviene presentarlo como causa única: en Estados Unidos también caen el entusiasmo y parte de la financiación por trayectorias propias. El invierno describe un ciclo internacional, no un día concreto.</p><p><strong>Recuadro — predicciones, no hechos.</strong> La cronología de Toby Walsh atribuye a Arthur C. Clarke (1968) la predicción de máquinas al nivel humano para 2001; el propio 2001 funciona como falsación. Walsh propone 2062 como otro horizonte deliberadamente comprobable. Este proyecto conserva ambas fechas en el discurso editorial, separadas de los hitos verificados.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Sistemas expertos (1980) como nueva promesa focalizada · <strong>Depende de:</strong> límites expuestos en <em>Perceptrons</em> (1969) y otros programas tempranos</div>
+    </div>
+    <div class="chain-item" id="1980-sistemas-expertos">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">1980</span>
         <h3 class="chain-title">Sistemas expertos&nbsp;<span class="chain-person">— XCON, MYCIN, Prolog</span></h3>
       </div>
       <div class="chain-body"><p>Pico comercial de la IA simbólica. <strong>R1/XCON</strong> (Digital Equipment Corporation) configura pedidos de minicomputadoras VAX: ahorra 40M USD/año a DEC. <strong>MYCIN</strong> (Stanford, <strong>Edward Shortliffe</strong> y <strong>Bruce Buchanan</strong>) diagnostica infecciones bacterianas con precisión superior a médicos junior. El proyecto japonés Fifth Generation Computer Systems (1982) inyecta 500M USD en Prolog.</p><p>El paradigma: si codificas el conocimiento experto en reglas, la máquina razona. Funciona en dominios cerrados. Fracasa en el mundo real: las reglas no escalan, el mantenimiento es insostenible. El mercado colapsa entre 1987 y 1993.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Backpropagation (1986) como alternativa · <strong>Depende de:</strong> LISP (1958) para implementación</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Backpropagation (1986) como alternativa y segundo invierno (1987) · <strong>Depende de:</strong> DENDRAL (1965), <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a> para implementación</div>
     </div>
-    <div class="chain-item" id="1986-backpropagation-rumelhart-hinton-williams">
+    <div class="chain-item" id="1980-neocognitron">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">O</span>
+        <span class="chain-year">1980</span>
+        <h3 class="chain-title">Neocognitron&nbsp;<span class="chain-person">— Kunihiko Fukushima</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Kunihiko Fukushima</strong> publica el <strong>Neocognitron</strong>, una red jerárquica inspirada en los campos receptivos de la corteza visual. Alterna capas que detectan rasgos locales con capas que toleran pequeños desplazamientos. Puede aprender a reconocer patrones aunque cambien de posición.</p><p>No contiene todavía todos los elementos de una CNN moderna ni se entrena con la retropropagación que después dominará el campo. Su importancia es arquitectónica: introduce la jerarquía espacial y la invariancia que LeNet convertirá en ingeniería práctica.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> LeNet-5 (1998) · <strong>Depende de:</strong> Perceptrón (1958) y trabajos neurofisiológicos sobre visión</div>
+    </div>
+    <div class="chain-item" id="1986-redes-bayesianas">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">P</span>
+        <span class="chain-year">1986</span>
+        <h3 class="chain-title">Redes bayesianas&nbsp;<span class="chain-person">— Judea Pearl</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Judea Pearl</strong> formaliza redes de creencias donde los nodos representan variables y las aristas dependencias probabilísticas. Su trabajo sobre fusión y propagación de evidencia muestra cuándo las probabilidades pueden actualizarse localmente en una red, en lugar de enumerar todas las combinaciones posibles.</p><p>La aportación editorial es decisiva: la IA no solo debe deducir verdadero o falso; debe revisar grados de creencia cuando llegan datos incompletos o ruidosos. Esta vía probabilística crece en diagnóstico, reconocimiento del habla, visión y robótica, y más tarde alimenta el trabajo de Pearl sobre causalidad.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> razonamiento probabilístico y causal · <strong>Depende de:</strong> Sistemas expertos (1980) como problema que amplía; ocurre en paralelo a <a href="08_ROBOTICA.html#1986-slam-mapa-estocastico">08_ROBOTICA#1986 · SLAM · mapa estocástico</a></div>
+    </div>
+    <div class="chain-item" id="1986-backpropagation">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">Q</span>
         <span class="chain-year">1986</span>
         <h3 class="chain-title">Backpropagation&nbsp;<span class="chain-person">— Rumelhart, Hinton, Williams</span></h3>
       </div>
       <div class="chain-body"><p><strong>David Rumelhart</strong>, <strong>Geoffrey Hinton</strong> y <strong>Ronald Williams</strong> popularizan el algoritmo de retropropagación del error en <em>Learning Representations by Back-propagating Errors</em> (Nature, 1986). <strong>Paul Werbos</strong> lo había formulado en su tesis doctoral de 1974, ignorada durante 12 años.</p><p>La clave matemática: la regla de la cadena aplicada recursivamente permite calcular gradientes en redes multicapa. La red puede ahora aprender representaciones intermedias, no solo clasificar.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Deep Belief Nets (2006), LeNet-5 (1998) · <strong>Depende de:</strong> Invierno IA (1969)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Deep Belief Nets (2006), LeNet-5 (1998) · <strong>Depende de:</strong> el problema de entrenar redes multicapa tras el revés conexionista de 1969</div>
     </div>
-    <div class="chain-item" id="1997-deep-blue-ibm">
+    <div class="chain-item" id="1987-segundo-invierno-de-la-ia">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">R</span>
+        <span class="chain-year">1987</span>
+        <h3 class="chain-title">Segundo invierno de la IA&nbsp;<span class="chain-person">— colapso del mercado experto</span></h3>
+      </div>
+      <div class="chain-body"><p>Desde 1987 se contraen el mercado de sistemas expertos, los fabricantes de máquinas Lisp y parte de la financiación pública. Las reglas resultan costosas de adquirir y mantener; los sistemas son frágiles cuando cambia el dominio; las estaciones de trabajo convencionales erosionan la ventaja del hardware especializado.</p><p>El segundo invierno se prolonga hasta mediados de los noventa, pero no congela todo el campo. Mientras cae la IA comercial simbólica, continúan la robótica probabilística, las redes entrenadas con backprop y métodos estadísticos que reaparecerán bajo otros nombres.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Deep Belief Nets (2006) como recuperación conexionista · <strong>Depende de:</strong> auge y límites de Sistemas expertos (1980); ocurre en paralelo a Backpropagation (1986)</div>
+    </div>
+    <div class="chain-item" id="1992-q-learning">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">S</span>
+        <span class="chain-year">1992</span>
+        <h3 class="chain-title">Q-learning&nbsp;<span class="chain-person">— Christopher Watkins y Peter Dayan</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Christopher Watkins</strong> y <strong>Peter Dayan</strong> publican una prueba de convergencia para Q-learning. El agente actualiza el valor esperado de realizar una acción en un estado a partir de la recompensa observada y del mejor valor futuro estimado. No necesita conocer de antemano las probabilidades de transición del entorno.</p><p>Q-learning convierte la teoría de decisión secuencial en un procedimiento de aprendizaje sin modelo. AlphaGo no es una aplicación directa de Q-learning —utiliza otras técnicas de aprendizaje por refuerzo—, pero ambos pertenecen a la genealogía que une valor, política, recompensa y experiencia.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> aprendizaje por refuerzo profundo y AlphaGo (2016) como puente histórico · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1957-bellman-decision-de-markov">02_ALGORITMOS#1957 · Bellman · decisión de Markov</a></div>
+    </div>
+    <div class="chain-item" id="1995-support-vector-machines">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">T</span>
+        <span class="chain-year">1995</span>
+        <h3 class="chain-title">Support Vector Machines&nbsp;<span class="chain-person">— Corinna Cortes y Vladimir Vapnik</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Corinna Cortes</strong> y <strong>Vladimir Vapnik</strong> publican las Support Vector Machines. El clasificador busca el hiperplano que separa clases con el margen máximo; mediante kernels puede construir fronteras no lineales sin representar explícitamente todas las dimensiones transformadas.</p><p>Durante los años noventa y buena parte de los dos mil, las SVM son una referencia en clasificación de texto, visión y bioinformática. Incluirlas evita una historia falsa en la que la IA salta directamente del segundo invierno al deep learning: el renacimiento inmediato fue, sobre todo, estadístico.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> consolidación del aprendizaje estadístico · <strong>Depende de:</strong> teoría del aprendizaje; sirve de contraste con Deep Belief Nets (2006)</div>
+    </div>
+    <div class="chain-item" id="1997-lstm">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">U</span>
+        <span class="chain-year">1997</span>
+        <h3 class="chain-title">LSTM&nbsp;<span class="chain-person">— Sepp Hochreiter y Jürgen Schmidhuber</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Sepp Hochreiter</strong> y <strong>Jürgen Schmidhuber</strong> presentan Long Short-Term Memory. Sus celdas incorporan compuertas que regulan qué información entra, permanece o se olvida, mitigando la dificultad de conservar gradientes a lo largo de secuencias extensas.</p><p>Las LSTM sostienen avances en reconocimiento de voz, escritura manuscrita, traducción y modelado del lenguaje. En 2017 el Transformer propone eliminar la recurrencia para paralelizar el entrenamiento; esa ruptura solo se entiende si se explica primero el paradigma secuencial que reemplaza.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Transformer (2017) como ruptura y continuidad del modelado secuencial · <strong>Depende de:</strong> Backpropagation (1986)</div>
+    </div>
+    <div class="chain-item" id="1997-deep-blue">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">V</span>
         <span class="chain-year">1997</span>
         <h3 class="chain-title">Deep Blue&nbsp;<span class="chain-person">— IBM</span></h3>
       </div>
-      <div class="chain-body"><p><strong>IBM Deep Blue</strong> vence a <strong>Garry Kasparov</strong> en un match de 6 partidas (Filadelfia, mayo 1997): 3.5–2.5. El equipo lo componen <strong>Feng-hsiung Hsu</strong>, <strong>Murray Campbell</strong> y <strong>Joe Hoane</strong>, entre otros. Deep Blue evalúa 200 millones de posiciones por segundo con hardware dedicado.</p><p>No aprende. Busca con fuerza bruta + función de evaluación heurística ajustada por gran maestros. Es IA simbólica llevada al límite. Kasparov acusa a IBM de trampa; IBM rechaza su petición de revisar los logs. La polémica dura décadas.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> AlphaGo (2016) como comparación · <strong>Depende de:</strong> <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
+      <div class="chain-body"><p><strong>IBM Deep Blue</strong> vence a <strong>Garry Kasparov</strong> en un match de 6 partidas (Filadelfia, mayo 1997): 3.5–2.5. El equipo lo componen <strong>Feng-hsiung Hsu</strong>, <strong>Murray Campbell</strong> y <strong>Joe Hoane</strong>, entre otros. Deep Blue evalúa 200 millones de posiciones por segundo con hardware dedicado.</p><p>No aprende. Busca con fuerza bruta + función de evaluación heurística ajustada por gran maestros. Es IA simbólica llevada al límite. Kasparov acusa a IBM de trampa; IBM rechaza su petición de revisar los logs. La polémica dura décadas.</p><p><strong>Recuadro — los juegos como laboratorio.</strong> Nimatron (1940) juega a Nim con relés, sin aprender; Turochamp (1948) formaliza ajedrez; MENACE (c. 1960–61) aprende tres en raya con cajas de cerillas; BKG 9.8 (1979) derrota al campeón mundial de backgammon Luigi Villa; Deep Blue (1997) vence a Kasparov; Chinook, campeón máquina-humano en 1994, contribuye a demostrar en 2007 que las damas terminan en tablas con juego perfecto; AlphaGo (2016) domina información perfecta con aprendizaje; Libratus (2017) derrota a profesionales de póquer heads-up no-limit, donde hay información oculta. No todos merecen un nodo: juntos explican cómo cada juego aísla una dificultad distinta —búsqueda, aprendizaje, incertidumbre o farol—.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> AlphaGo (2016) como comparación · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a></div>
     </div>
-    <div class="chain-item" id="1998-lenet-5-yann-lecun">
+    <div class="chain-item" id="1998-lenet-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">J</span>
+        <span class="badge" aria-hidden="true">W</span>
         <span class="chain-year">1998</span>
         <h3 class="chain-title">LeNet-5&nbsp;<span class="chain-person">— Yann LeCun</span></h3>
       </div>
       <div class="chain-body"><p><strong>Yann LeCun</strong> (AT&amp;T Bell Labs) publica LeNet-5: red convolucional entrenada con backprop para reconocimiento de dígitos manuscritos. Los bancos la usan para leer cheques. La arquitectura: convolución → pooling → convolución → pooling → fully connected.</p><p>LeCun lleva 15 años insistiendo en que las redes profundas funcionan. Los patrocinadores no creen en el escenario más allá de este nicho específico.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> AlexNet (2012) · <strong>Depende de:</strong> Backpropagation (1986)</div>
     </div>
-    <div class="chain-item" id="2006-deep-belief-nets-geoffrey-hinton">
+    <div class="chain-item" id="2006-deep-belief-nets">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">X</span>
         <span class="chain-year">2006</span>
         <h3 class="chain-title">Deep Belief Nets&nbsp;<span class="chain-person">— Geoffrey Hinton</span></h3>
       </div>
       <div class="chain-body"><p><strong>Geoffrey Hinton</strong> (University of Toronto) publica <em>A Fast Learning Algorithm for Deep Belief Nets</em> en Science. La idea: pre-entrenar capa a capa con máquinas de Boltzmann restringidas (RBM) antes del fine-tuning supervisado. Resuelve el problema del gradiente evanescente en redes profundas.</p><p>El paper se publica en el desierto: la mayoría de la comunidad sigue apostando por SVM. Hinton convierte a un pequeño grupo de estudiantes — entre ellos <strong>Ruslan Salakhutdinov</strong> — en el núcleo de lo que será el deep learning moderno.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> AlexNet (2012) · <strong>Depende de:</strong> Backpropagation (1986)</div>
     </div>
-    <div class="chain-item" id="2009-imagenet-fei-fei-li">
+    <div class="chain-item" id="2009-imagenet">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">L</span>
+        <span class="badge" aria-hidden="true">Y</span>
         <span class="chain-year">2009</span>
         <h3 class="chain-title">ImageNet&nbsp;<span class="chain-person">— Fei-Fei Li</span></h3>
       </div>
       <div class="chain-body"><p><strong>Fei-Fei Li</strong> (Princeton, luego Stanford) lidera la creación de ImageNet: 14 millones de imágenes etiquetadas en 22.000 categorías, usando Amazon Mechanical Turk y 50.000 trabajadores. La competición ILSVRC (ImageNet Large Scale Visual Recognition Challenge) arranca en 2010.</p><p>La tesis de Li: los algoritmos son secundarios. El problema de la visión por ordenador es un problema de datos. ImageNet demuestra que tiene razón.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> AlexNet (2012) · <strong>Depende de:</strong> ningún nodo previo en cadena directa — punto de inflexión autónomo de datos</div>
     </div>
-    <div class="chain-item" id="2012-alexnet-krizhevsky-sutskever-hinton">
+    <div class="chain-item" id="2011-ibm-watson-jeopardy">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">M</span>
+        <span class="badge" aria-hidden="true">Z</span>
+        <span class="chain-year">2011</span>
+        <h3 class="chain-title">IBM Watson · Jeopardy!&nbsp;<span class="chain-person">— IBM Research</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>IBM Watson</strong> derrota en 2011 a <strong>Ken Jennings</strong> y <strong>Brad Rutter</strong>, dos de los mejores concursantes de <em>Jeopardy!</em>. El sistema debe interpretar pistas con juegos de palabras, buscar evidencia en grandes colecciones de texto, generar candidatos y decidir si su nivel de confianza justifica pulsar el botón.</p><p>Watson no es un LLM ni “comprende” como una persona. Su relevancia está en combinar muchas señales débiles bajo restricciones de tiempo y lenguaje abierto. Tras Deep Blue, el reto deja el tablero de reglas visibles y entra en preguntas formuladas por humanos.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> sistemas conversacionales y ChatGPT (2022) como puente histórico · <strong>Depende de:</strong> Sistemas expertos (1980), Deep Blue (1997), recuperación de información</div>
+    </div>
+    <div class="chain-item" id="2012-alexnet">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">A</span>
         <span class="chain-year">2012</span>
         <h3 class="chain-title">AlexNet&nbsp;<span class="chain-person">— Krizhevsky, Sutskever, Hinton</span></h3>
       </div>
       <div class="chain-body"><p><strong>Alex Krizhevsky</strong>, <strong>Ilya Sutskever</strong> y <strong>Geoffrey Hinton</strong> (University of Toronto) ganan ILSVRC 2012 con error top-5 del 15.3%, frente al 26.2% del segundo clasificado. El margen de 10 puntos porcentuales es tan grande que el comité piensa en un error.</p><p>Entrenado en 2× GTX 580 (3 GB VRAM cada una) durante 5–6 días. 60 millones de parámetros. La clave: dropout para regularización, ReLU en lugar de tanh/sigmoid, y data augmentation masiva.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> AlphaGo (2016), Transformer (2017), AlphaFold 1 (2018), GANs (2014) · <strong>Depende de:</strong> Deep Belief Nets (2006), ImageNet (2009), <a href="12_PARALELISMO.html#2006-cuda">12_PARALELISMO#2006 · CUDA</a></div>
     </div>
-    <div class="chain-item" id="2013-word2vec-tomas-mikolov">
+    <div class="chain-item" id="2013-word2vec">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">N</span>
+        <span class="badge" aria-hidden="true">B</span>
         <span class="chain-year">2013</span>
         <h3 class="chain-title">Word2Vec&nbsp;<span class="chain-person">— Tomas Mikolov</span></h3>
       </div>
       <div class="chain-body"><p><strong>Tomas Mikolov</strong> y equipo en Google (inc. <strong>Kai Chen</strong>, <strong>Greg Corrado</strong>, <strong>Jeff Dean</strong>) publican Word2Vec: vectores densos de palabras entrenados con redes neuronales superficiales. La demo: <code>rey - hombre + mujer ≈ reina</code>. La analogía vectorial revela estructura semántica latente.</p><p>El paper clave es el segundo de septiembre 2013. El primero (enero) describe la arquitectura; el segundo explica los trucos que lo hacen práctico (negative sampling, subsampling de palabras frecuentes).</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Transformer (2017) · <strong>Depende de:</strong> Backpropagation (1986), LISP como raíz conceptual del simbolismo que Word2Vec supera</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Transformer (2017) · <strong>Depende de:</strong> Backpropagation (1986) y grandes corpus de texto. Word2Vec contrasta con la representación simbólica dominante en la IA anterior, pero no depende técnicamente de LISP.</div>
     </div>
-    <div class="chain-item" id="2014-gans-ian-goodfellow">
+    <div class="chain-item" id="2014-gans">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">O</span>
+        <span class="badge" aria-hidden="true">C</span>
         <span class="chain-year">2014</span>
         <h3 class="chain-title">GANs&nbsp;<span class="chain-person">— Ian Goodfellow</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Ian Goodfellow</strong> (Université de Montréal) propone las Generative Adversarial Networks en un paper de junio 2014. La arquitectura: un generador crea datos sintéticos; un discriminador los evalúa. Los dos se entrenan en oposición. La idea surge en una discusión en un bar después de la defensa de tesis de un amigo.</p><p>El paper original genera imágenes de 28×28 píxeles borrosas. En 10 años, el principio escala a DALL-E, Midjourney y Stable Diffusion.</p></div>
+      <div class="chain-body"><p><strong>Ian Goodfellow</strong> (Université de Montréal) propone las Generative Adversarial Networks en un paper de junio 2014. La arquitectura: un generador crea datos sintéticos; un discriminador los evalúa. Los dos se entrenan en oposición. La idea surge en una discusión en un bar después de la defensa de tesis de un amigo.</p><p>El paper original genera imágenes de 28×28 píxeles borrosas. En 10 años, el principio escala a DALL-E, Midjourney y Stable Diffusion.</p><p><strong>Institución, 2015 — OpenAI.</strong> OpenAI se anuncia el 11 de diciembre de 2015 como empresa de investigación sin ánimo de lucro. Sam Altman y Elon Musk figuran como copresidentes; Ilya Sutskever como director de investigación, Greg Brockman como CTO y un equipo fundador más amplio como núcleo científico. Se incluye como contexto institucional —crucial para GPT y ChatGPT—, no como nodo técnico independiente.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Diffusion (2022) · <strong>Depende de:</strong> AlexNet (2012)</div>
     </div>
-    <div class="chain-item" id="2016-alphago-deepmind">
+    <div class="chain-item" id="2016-alphago">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">P</span>
+        <span class="badge" aria-hidden="true">D</span>
         <span class="chain-year">2016</span>
         <h3 class="chain-title">AlphaGo&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
       <div class="chain-body"><p><strong>DeepMind</strong> (Demis Hassabis, David Silver y equipo) vence a <strong>Lee Sedol</strong> en Go: 4–1 (Seúl, marzo 2016). Go tiene más posiciones que átomos en el universo observable. La fuerza bruta no alcanza.</p><p>AlphaGo combina redes de política (qué jugada hacer), redes de valor (qué tan buena es una posición) y MCTS (Monte Carlo Tree Search). El entrenamiento: primero aprendizaje supervisado con 160.000 partidas humanas, luego reinforcement learning contra sí mismo.</p><p>La jugada 37 del partido 2 — un movimiento que ningún humano habría jugado, que resultó ganador — es el momento en que el mundo comprende que el sistema no imita humanos; los supera.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Algoritmos agénticos (2024) · <strong>Depende de:</strong> AlexNet (2012), <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Algoritmos agénticos (2024) · <strong>Depende de:</strong> AlexNet (2012), <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a></div>
     </div>
-    <div class="chain-item" id="2017-transformer-vaswani-et-al">
+    <div class="chain-item" id="2017-transformer">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Q</span>
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">2017</span>
         <h3 class="chain-title">Transformer&nbsp;<span class="chain-person">— Vaswani et al.</span></h3>
       </div>
       <div class="chain-body"><p><strong>Ashish Vaswani</strong> y 7 coautores en Google Brain publican <em>Attention Is All You Need</em> en NeurIPS 2017. La idea: descartar las RNN/LSTM y dejar que cada token atienda a todos los demás simultáneamente. Self-attention paraleliza lo que antes era secuencial.</p><p>El paper sale de un proyecto interno de traducción automática EN→DE. <strong>Jakob Uszkoreit</strong> propone la idea inicial de usar solo atención. <strong>Noam Shazeer</strong> reescribe el código. <strong>Llion Jones</strong> lo implementa en el framework Tensor2Tensor. Nadie predice que en 5 años cambiará todo.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> GPT-1 (2018), BERT (2018), ChatGPT (2022), Claude, Gemini · <strong>Depende de:</strong> Word2Vec (2013), AlexNet (2012), <a href="12_PARALELISMO.html#2017-tensor-cores">12_PARALELISMO#2017 · Tensor Cores</a></div>
     </div>
-    <div class="chain-item" id="2018-alphafold-1-deepmind">
+    <div class="chain-item" id="2018-alphafold-1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">R</span>
+        <span class="badge" aria-hidden="true">F</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">AlphaFold 1&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
       <div class="chain-body"><p><strong>DeepMind</strong> gana CASP13 (dic 2018): primer salto cualitativo de IA en predicción de plegamiento de proteínas. El equipo lo lidera <strong>Andrew Senior</strong> y <strong>John Jumper</strong>. AlphaFold 1 usa redes residuales profundas para predecir mapas de distancias entre residuos de aminoácidos.</p><p>El récord anterior requería años de trabajo experimental por proteína (cristalografía de rayos X, cryo-EM). AlphaFold 1 no resuelve el problema — pero demuestra que el deep learning puede atacarlo.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> AlphaFold 2 (2021) · <strong>Depende de:</strong> AlexNet (2012), Transformer (como arquitectura paralela)</div>
+      <div class="chain-rel"><strong>Conduce a:</strong> AlphaFold 2 (2021) · <strong>Depende de:</strong> AlexNet (2012) como maduración del deep learning y <a href="10_DATA.html#1990-blast-bioinformatica">10_DATA#1990 · BLAST · bioinformática</a> como infraestructura científica</div>
     </div>
-    <div class="chain-item" id="2018-gpt-1-openai">
+    <div class="chain-item" id="2018-gpt-1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">S</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">GPT-1&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
       <div class="chain-body"><p><strong>OpenAI</strong> publica GPT-1 (jun 2018): transformer decoder-only preentrenado en 117M parámetros sobre BookCorpus (~4.5 GB de texto). El diseño es de <strong>Alec Radford</strong>, <strong>Karthik Narasimhan</strong>, <strong>Tim Salimans</strong> e <strong>Ilya Sutskever</strong>.</p><p>La apuesta: pretraining + fine-tuning escala mejor que entrenar desde cero para cada tarea. La demostración es modesta. La dirección es clara.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> GPT-3 (2020) · <strong>Depende de:</strong> Transformer (2017)</div>
     </div>
-    <div class="chain-item" id="2018-bert-google">
+    <div class="chain-item" id="2018-bert">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">T</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">BERT&nbsp;<span class="chain-person">— Google</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Google</strong> libera BERT (oct 2018): <strong>Jacob Devlin</strong>, <strong>Ming-Wei Chang</strong>, <strong>Kenton Lee</strong> y <strong>Kristina Toutanova</strong>. Transformer bidireccional encoder-only, preentrenado con masked language modeling y next sentence prediction. 110M/340M parámetros.</p><p>BERT supera a humanos en 11 benchmarks de NLP el día de su publicación. En semanas, Google lo integra en su motor de búsqueda — el mayor cambio en el ranking de búsqueda en 5 años.</p></div>
+      <div class="chain-body"><p><strong>Google</strong> libera BERT (oct 2018): <strong>Jacob Devlin</strong>, <strong>Ming-Wei Chang</strong>, <strong>Kenton Lee</strong> y <strong>Kristina Toutanova</strong>. Transformer bidireccional encoder-only, preentrenado con masked language modeling y next sentence prediction. 110M/340M parámetros.</p><p>BERT establece nuevos resultados en 11 tareas de NLP en su publicación. Google anuncia en 2019 su uso para comprender mejor consultas de búsqueda en inglés.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> GPT-3 (2020) · <strong>Depende de:</strong> Transformer (2017)</div>
     </div>
-    <div class="chain-item" id="2020-gpt-3-scaling-openai">
+    <div class="chain-item" id="2020-gpt-3-scaling">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">U</span>
+        <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">2020</span>
         <h3 class="chain-title">GPT-3 · scaling&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
       <div class="chain-body"><p><strong>OpenAI</strong> publica GPT-3 (175B parámetros, jun 2020). El paper clave: <strong>Kaplan et al.</strong> (ene 2020) había publicado las "scaling laws" — el rendimiento mejora predeciblemente con tamaño + datos + cómputo. GPT-3 es la primera demostración a escala de few-shot learning sin fine-tuning.</p><p><strong>Tom Brown</strong> lidera el equipo de GPT-3. El coste de entrenamiento estimado: 4.6M USD. El mensaje a la industria: si tienes cómputo y datos, escala.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> ChatGPT (2022), LLaMA (2023) · <strong>Depende de:</strong> GPT-1 (2018), BERT (2018)</div>
     </div>
-    <div class="chain-item" id="2021-alphafold-2-deepmind">
+    <div class="chain-item" id="2021-alphafold-2">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">V</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">2021</span>
         <h3 class="chain-title">AlphaFold 2&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
-      <div class="chain-body"><p><strong>DeepMind</strong> resuelve el plegamiento de proteínas con precisión cristalográfica. CASP14 (dic 2020): puntuación media GDT 92.4 — comparable a los mejores resultados experimentales. El equipo: <strong>John Jumper</strong> (PI), <strong>Demis Hassabis</strong> (CEO), <strong>Richard Evans</strong>, y decenas de investigadores.</p><p>En julio 2022 liberan la base de datos completa: 214 millones de estructuras predichas — prácticamente todas las proteínas conocidas. El acceso es gratuito.</p><p>Premio Nobel de Química 2024 a <strong>Hassabis</strong> y <strong>Jumper</strong> junto a <strong>David Baker</strong> por diseño de proteínas.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Foundation simulation (2027) · <strong>Depende de:</strong> AlphaFold 1 (2018), GPT-3 (como contexto de escala)</div>
+      <div class="chain-body"><p><strong>DeepMind</strong> resuelve el plegamiento de proteínas con precisión cristalográfica. CASP14 (dic 2020): puntuación media GDT 92.4 — comparable a los mejores resultados experimentales. El equipo: <strong>John Jumper</strong> (PI), <strong>Demis Hassabis</strong> (CEO), <strong>Richard Evans</strong>, y decenas de investigadores.</p><p>En julio de 2022 amplían la base de datos a más de 200 millones de estructuras predichas —prácticamente todas las proteínas catalogadas entonces—. El acceso es gratuito.</p><p>Premio Nobel de Química 2024 a <strong>Hassabis</strong> y <strong>Jumper</strong> junto a <strong>David Baker</strong> por diseño de proteínas.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Foundation simulation (2027), Nobel de Química (2024) · <strong>Depende de:</strong> AlphaFold 1 (2018), atención y bases de datos biológicas</div>
     </div>
-    <div class="chain-item" id="2022-chatgpt-openai">
+    <div class="chain-item" id="2022-chatgpt">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">W</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">2022</span>
         <h3 class="chain-title">ChatGPT&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
-      <div class="chain-body"><p><strong>OpenAI</strong> lanza ChatGPT (30 nov 2022). 100 millones de usuarios en 2 meses — el producto de mayor adopción en la historia del software. El modelo subyacente es GPT-3.5 ajustado con RLHF (Reinforcement Learning from Human Feedback). <strong>Sam Altman</strong> (CEO), <strong>Greg Brockman</strong> (CTO), equipo de seguridad y RLHF.</p><p>La diferencia técnica con GPT-3 puro es modesta. La diferencia de producto es enorme: interfaz conversacional, safety filtering, respuestas útiles y no solo coherentes.</p></div>
+      <div class="chain-body"><p><strong>OpenAI</strong> lanza ChatGPT el 30 de noviembre de 2022. Estimaciones externas situaron su audiencia en torno a 100 millones de usuarios mensuales en enero de 2023. El modelo inicial se basaba en la familia GPT-3.5, ajustada para diálogo con aprendizaje por refuerzo a partir de feedback humano (RLHF).</p><p>La diferencia técnica con GPT-3 puro es modesta. La diferencia de producto es enorme: interfaz conversacional, safety filtering, respuestas útiles y no solo coherentes.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> GPT-4 (2023), LLaMA (2023), MCP (2024) · <strong>Depende de:</strong> GPT-3 (2020), Transformer (2017)</div>
     </div>
-    <div class="chain-item" id="2022-diffusion-stability-ai-openai-midjourney">
+    <div class="chain-item" id="2022-diffusion">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">X</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2022</span>
         <h3 class="chain-title">Diffusion&nbsp;<span class="chain-person">— Stability AI, OpenAI, Midjourney</span></h3>
       </div>
       <div class="chain-body"><p><strong>Stable Diffusion</strong> (Stability AI, ago 2022) · <strong>DALL-E 2</strong> (OpenAI, abr 2022) · <strong>Midjourney</strong> (mar 2022). Los modelos de difusión latente (basados en trabajo de <strong>Jonathan Ho</strong>, <strong>Chitwan Saharia</strong> y otros) democratizan la generación de imágenes.</p><p>Stable Diffusion se libera con pesos abiertos. En 72 horas hay versiones locales en ordenadores domésticos. En un mes, el mercado del stock de imágenes siente el impacto.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> GPT-4 multimodal (2023) · <strong>Depende de:</strong> GANs (2014) como antecesor conceptual</div>
     </div>
-    <div class="chain-item" id="2023-gpt-4-openai">
+    <div class="chain-item" id="2023-gpt-4">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Y</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">GPT-4&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
-      <div class="chain-body"><p><strong>OpenAI</strong> lanza GPT-4 (mar 2023): primer modelo multimodal masivo (texto + imagen como entrada). Puntuación en el bar exam: percentil 90. En USMLE Medical Licensing: aprueba. En GRE Verbal: percentil 99.</p><p>La arquitectura es un secreto. OpenAI no publica el número de parámetros. <strong>Sam Altman</strong> dice que las "scaling laws" ya no funcionan igual — la eficiencia importa más que la escala bruta.</p></div>
+      <div class="chain-body"><p><strong>OpenAI</strong> lanza GPT-4 en marzo de 2023: modelo frontier ampliamente desplegado con entrada de texto e imagen. El informe técnico comunica resultados altos en exámenes estandarizados, aunque estos benchmarks no equivalen a desempeño profesional fiable.</p><p>OpenAI no publica arquitectura, tamaño ni datos de entrenamiento. Esa opacidad limita la reproducibilidad y marca una ruptura con la tradición de papers más abiertos de GPT-1 y GPT-2.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> o1 (2024), Gemini (2023), DeepSeek-R1 (2025) · <strong>Depende de:</strong> ChatGPT (2022), Diffusion (2022)</div>
     </div>
-    <div class="chain-item" id="2023-llama-meta">
+    <div class="chain-item" id="2023-llama">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Z</span>
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">LLaMA&nbsp;<span class="chain-person">— Meta</span></h3>
       </div>
       <div class="chain-body"><p><strong>Meta</strong> libera LLaMA (feb 2023): primer LLM competitivo con pesos abiertos. El equipo lo lidera <strong>Hugo Touvron</strong> y <strong>Thibaut Lavril</strong> entre otros. LLaMA 2 (jul 2023), LLaMA 3 (abr 2024), LLaMA 4 (2025). Hugging Face explota en tráfico.</p><p>La filtración de los pesos de LLaMA 1 (3 días después de la publicación restringida) acelera todo: en semanas hay versiones fine-tuneadas para instrucciones que compiten con ChatGPT.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Mistral (2023), DeepSeek-R1 (2025) · <strong>Depende de:</strong> ChatGPT (2022), GPT-4 (2023)</div>
     </div>
-    <div class="chain-item" id="2023-mistral-open-eu-mistral-ai">
+    <div class="chain-item" id="2023-mistral-open-eu">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">A</span>
+        <span class="badge" aria-hidden="true">O</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">Mistral · open EU&nbsp;<span class="chain-person">— Mistral AI</span></h3>
       </div>
       <div class="chain-body"><p><strong>Mistral AI</strong> (París, fundada jun 2023 por <strong>Arthur Mensch</strong>, <strong>Guillaume Lample</strong> y <strong>Timothée Lacroix</strong>, ex-DeepMind y ex-Meta): Mistral 7B (sep 2023) · Mixtral 8x7B (dic 2023, Mixture of Experts) · Mistral Large (feb 2024).</p><p>Mistral 7B supera a LLaMA 2 13B en todos los benchmarks a la mitad de parámetros. La estrategia: eficiencia + pesos abiertos + Europa. Mixtral introduce MoE: solo 2 de 8 expertos activos por token — velocidad de 12.9B con capacidad de 45B.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> DeepSeek-R1 (2025) · <strong>Depende de:</strong> LLaMA (2023)</div>
     </div>
-    <div class="chain-item" id="2023-gemini-ultra-2-5-google-deepmind">
+    <div class="chain-item" id="2023-gemini-ultra-2-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">B</span>
+        <span class="badge" aria-hidden="true">P</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">Gemini Ultra → 2.5&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
       </div>
       <div class="chain-body"><p><strong>Google DeepMind</strong> lanza Gemini Ultra (dic 2023): multimodal nativo desde el pretraining (texto + imagen + audio + vídeo en el mismo modelo). Primer modelo que supera a humanos en MMLU. El proyecto unifica DeepMind y Google Brain bajo <strong>Demis Hassabis</strong>.</p><p>Gemini 2.5 (2025) añade extended thinking. Se ejecuta sobre TPUs propios — la única arquitectura frontier que no depende de NVIDIA.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 (2026) como contexto competitivo · <strong>Depende de:</strong> Transformer (2017), <a href="12_PARALELISMO.html#tpu-v5p">12_PARALELISMO#TPU v5p</a></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 (2026) como contexto competitivo · <strong>Depende de:</strong> Transformer (2017), <a href="12_PARALELISMO.html#2023-tpu-v5p">12_PARALELISMO#2023 · TPU v5p</a></div>
     </div>
-    <div class="chain-item" id="2024-o1-reasoning-openai">
+    <div class="chain-item" id="2024-o1-reasoning">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">C</span>
+        <span class="badge" aria-hidden="true">Q</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">o1 · reasoning&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
       <div class="chain-body"><p><strong>OpenAI</strong> lanza o1 (sep 2024): el modelo genera cadenas de razonamiento internas largas (chain-of-thought) antes de responder, entrenadas con reinforcement learning. En matemáticas de competición (AIME 2024): 83% frente al 13% de GPT-4o. En física (GPQA Diamond): 78% frente al 56% de GPT-4o.</p><p>El paradigma cambia: en lugar de hacer el modelo más grande, se le da más tiempo de cómputo en inferencia.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 (2026), GPT-5 (2025), DeepSeek-R1 (2025) · <strong>Depende de:</strong> GPT-4 (2023)</div>
     </div>
-    <div class="chain-item" id="2024-nobel-hopfield-hinton-premio-nobel-de-fisica">
+    <div class="chain-item" id="2024-nobel-ia-fisica-quimica">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">R</span>
         <span class="chain-year">2024</span>
-        <h3 class="chain-title">Nobel Hopfield+Hinton&nbsp;<span class="chain-person">— Premio Nobel de Física</span></h3>
+        <h3 class="chain-title">Nobel IA · Física + Química&nbsp;<span class="chain-person">— Hopfield, Hinton, Baker, Hassabis y Jumper</span></h3>
       </div>
-      <div class="chain-body"><p><strong>John Hopfield</strong> (Princeton) y <strong>Geoffrey Hinton</strong> (University of Toronto / Google) reciben el Nobel de Física 2024 "por descubrimientos fundamentales que permiten el aprendizaje automático con redes neuronales artificiales" (oct 2024). Hopfield: las redes asociativas (1982). Hinton: la máquina de Boltzmann y backprop (1986).</p><p>El comité del Nobel da el premio de física a dos científicos que no trabajan en física de partículas ni cosmología. La señal es inequívoca.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Reconocimiento de toda la cadena perceptrón → backprop → deep learning · <strong>Depende de:</strong> Backpropagation (1986)</div>
+      <div class="chain-body"><p><strong>John Hopfield</strong> y <strong>Geoffrey Hinton</strong> reciben el Nobel de Física 2024 por descubrimientos e invenciones fundamentales que permiten el aprendizaje automático con redes neuronales. Hopfield aporta las memorias asociativas; Hinton, las máquinas de Boltzmann y una larga trayectoria en aprendizaje de representaciones.</p><p>Al día siguiente, el Nobel de Química concede la mitad a <strong>David Baker</strong> por diseño computacional de proteínas y la otra mitad a <strong>Demis Hassabis</strong> y <strong>John Jumper</strong> por predicción de estructuras proteicas. Contar solo el premio de Física deja incompleta la señal editorial: 2024 reconoce tanto los fundamentos del aprendizaje como su aplicación científica, y Baker forma parte imprescindible del premio completo de Química.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> legitimación de la IA como herramienta científica · <strong>Depende de:</strong> Backpropagation (1986), AlphaFold 2 (2021)</div>
     </div>
-    <div class="chain-item" id="2024-phi-3-small-models-microsoft">
+    <div class="chain-item" id="2024-phi-3-small-models">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">S</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Phi-3 · small models&nbsp;<span class="chain-person">— Microsoft</span></h3>
       </div>
       <div class="chain-body"><p><strong>Microsoft Research</strong> lanza Phi-3 (mayo 2024): 3.8B parámetros competitivo con modelos de 30B. El equipo lo lidera <strong>Sebastien Bubeck</strong>. La tesis: la calidad de los datos de entrenamiento importa más que la escala. Phi-3 se entrena con datos cuidadosamente filtrados y sintéticos.</p><p>El resultado práctico: un modelo que cabe en un teléfono y responde como un modelo de datacenter de hace dos años.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> NPU mainstream (2024) via on-device AI · <strong>Depende de:</strong> GPT-3 (2020) como referencia de escala a superar con menos parámetros</div>
     </div>
-    <div class="chain-item" id="2025-deepseek-r1-deepseek-china">
+    <div class="chain-item" id="2025-deepseek-r1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">T</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">DeepSeek-R1&nbsp;<span class="chain-person">— DeepSeek (China)</span></h3>
       </div>
-      <div class="chain-body"><p><strong>DeepSeek</strong> (Hangzhou, China — filial de High-Flyer Capital) libera R1 (ene 2025): primer reasoning model open-weights competitivo con OpenAI o1. El equipo de entrenamiento está liderado por <strong>Liang Wenfeng</strong>. Coste de entrenamiento declarado: ~6M USD frente a cientos de millones para modelos equivalentes.</p><p>El lanzamiento provoca una caída del 17% en la cotización de NVIDIA en un día (585.000M USD de capitalización evaporados). La hipótesis del mercado: si se puede entrenar tan barato, la demanda de GPUs cae.</p></div>
+      <div class="chain-body"><p><strong>DeepSeek</strong> (Hangzhou, China, vinculada a High-Flyer) libera R1 en enero de 2025: un modelo de razonamiento con pesos abiertos que obtiene resultados competitivos en varias evaluaciones. El lanzamiento muestra que la frontera de capacidades no pertenece solo a laboratorios estadounidenses ni exige distribuir el modelo exclusivamente mediante una API cerrada.</p><p>La cifra de unos 5,6 millones de dólares que dominó el debate público corresponde al cómputo estimado por DeepSeek para la fase final de entrenamiento de <strong>V3</strong>, su modelo base, bajo los precios y supuestos del informe. No es el coste total de investigar, adquirir infraestructura y desarrollar R1, ni permite una comparación directa con el presupuesto completo de otros laboratorios. El hito es técnico y geopolítico; la cifra necesita ese denominador.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 (2026), GPT-5 (2025) · <strong>Depende de:</strong> o1 (2024), LLaMA (2023), Mistral (2023)</div>
     </div>
-    <div class="chain-item" id="2025-gpt-5-openai">
+    <div class="chain-item" id="2025-gpt-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">U</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">GPT-5&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
       <div class="chain-body"><p><strong>OpenAI</strong> lanza GPT-5 (ago 2025): unifica el linaje 4o (multimodal) y el o-series (reasoning) en un solo modelo. Razonamiento adaptativo: el modelo decide cuánto tiempo de pensamiento dedicar según la dificultad de la pregunta.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> cierre del primer ciclo LLM moderno; próxima frontera: agentes autónomos persistentes · <strong>Depende de:</strong> o1 (2024), GPT-4 (2023)</div>
     </div>
-    <div class="chain-item" id="2026-claude-opus-4-7-1m-anthropic">
+    <div class="chain-item" id="2026-alphagenome">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">V</span>
         <span class="chain-year">2026</span>
-        <h3 class="chain-title">Claude Opus 4.7 · 1M&nbsp;<span class="chain-person">— Anthropic</span></h3>
+        <h3 class="chain-title">AlphaGenome&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Anthropic</strong> lanza Claude Opus 4.7 con ventana de contexto de 1 millón de tokens y razonamiento extendido por defecto. La transición de "chat" a "agente": ciclos de pensamiento encadenados, uso de herramientas, memoria persistente entre sesiones.</p></div>
-      <div class="chain-rel"><strong>Conduce a:</strong> Memoria agéntica (2027) · <strong>Depende de:</strong> o1 (2024), DeepSeek-R1 (2025), Gemini 2.5 (2025)</div>
+      <div class="chain-body"><p><strong>AlphaGenome</strong>, presentado públicamente en 2025 y publicado en <em>Nature</em> en enero de 2026, recibe hasta un millón de pares de bases de ADN y predice miles de señales funcionales: expresión génica, accesibilidad de cromatina, unión de factores de transcripción, contactos y empalme, entre otras.</p><p>El modelo iguala o supera a los mejores sistemas externos en 25 de 26 evaluaciones de efectos de variantes descritas en el artículo. Eso no convierte una predicción en diagnóstico ni reemplaza los experimentos: ordena hipótesis y extiende la IA científica desde la estructura de proteínas hacia el código regulador del genoma.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> modelos de secuencia para biología y priorización experimental · <strong>Depende de:</strong> <a href="10_DATA.html#1990-blast-bioinformatica">10_DATA#1990 · BLAST · bioinformática</a>, AlphaFold 2 (2021) como puente editorial y Transformer (2017) como infraestructura de modelado</div>
+    </div>
+    <div class="chain-item" id="2026-claude-opus-4-7-agentes">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">W</span>
+        <span class="chain-year">2026</span>
+        <h3 class="chain-title">Claude Opus 4.7 · agentes&nbsp;<span class="chain-person">— Anthropic</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Anthropic</strong> publica Claude Opus 4.7 el 16 de abril de 2026. El modelo mejora la ingeniería de software, la visión de alta resolución y la ejecución coherente de tareas largas; añade controles de esfuerzo y se integra en flujos con herramientas y memoria basada en archivos.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Memoria agéntica (2027) · <strong>Depende de:</strong> o1 (2024), DeepSeek-R1 (2025), Gemini 2.5 (2025) como contexto competitivo</div>
     </div>
   </section>
 
@@ -880,10 +1015,46 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>MIT (autodidacta, Chicago)</td>
         </tr>
         <tr>
+          <td>1948</td>
+          <td>Norbert Wiener</td>
+          <td>Cibernética; control, comunicación y realimentación</td>
+          <td>MIT</td>
+        </tr>
+        <tr>
+          <td>1948</td>
+          <td>David Champernowne</td>
+          <td>Codiseño de Turochamp</td>
+          <td>Reino Unido / Cambridge</td>
+        </tr>
+        <tr>
+          <td>1949</td>
+          <td>Donald O. Hebb</td>
+          <td>Plasticidad y aprendizaje asociativo</td>
+          <td>McGill University</td>
+        </tr>
+        <tr>
           <td>1950</td>
           <td>Alan Turing</td>
           <td>Test de Turing, marco filosófico IA</td>
           <td>UK / Manchester</td>
+        </tr>
+        <tr>
+          <td>1956</td>
+          <td>Allen Newell</td>
+          <td>Logic Theorist; búsqueda heurística</td>
+          <td>RAND / Carnegie Tech</td>
+        </tr>
+        <tr>
+          <td>1956</td>
+          <td>Herbert A. Simon</td>
+          <td>Logic Theorist; resolución de problemas</td>
+          <td>Carnegie Tech</td>
+        </tr>
+        <tr>
+          <td>1956</td>
+          <td>Cliff Shaw</td>
+          <td>Implementación de Logic Theorist e IPL</td>
+          <td>RAND</td>
         </tr>
         <tr>
           <td>1956</td>
@@ -916,9 +1087,33 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Cornell Aeronautical Lab</td>
         </tr>
         <tr>
+          <td>1959</td>
+          <td>Arthur L. Samuel</td>
+          <td>Damas, autojuego y machine learning</td>
+          <td>IBM</td>
+        </tr>
+        <tr>
           <td>1965</td>
+          <td>Edward Feigenbaum</td>
+          <td>DENDRAL; ingeniería del conocimiento</td>
+          <td>Stanford</td>
+        </tr>
+        <tr>
+          <td>1965</td>
+          <td>Joshua Lederberg</td>
+          <td>DENDRAL; conocimiento químico y científico</td>
+          <td>Stanford</td>
+        </tr>
+        <tr>
+          <td>1965</td>
+          <td>Bruce Buchanan</td>
+          <td>DENDRAL y sistemas expertos</td>
+          <td>Stanford</td>
+        </tr>
+        <tr>
+          <td>1966</td>
           <td>Joseph Weizenbaum</td>
-          <td>ELIZA, primer chatbot</td>
+          <td>ELIZA; efecto de antropomorfización</td>
           <td>MIT</td>
         </tr>
         <tr>
@@ -932,6 +1127,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Seymour Papert</td>
           <td>Co-autor Perceptrons</td>
           <td>MIT</td>
+        </tr>
+        <tr>
+          <td>1973</td>
+          <td>James Lighthill</td>
+          <td>Evaluación crítica de la IA británica</td>
+          <td>Science Research Council, Reino Unido</td>
         </tr>
         <tr>
           <td>1974</td>
@@ -952,6 +1153,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Stanford</td>
         </tr>
         <tr>
+          <td>1980</td>
+          <td>Kunihiko Fukushima</td>
+          <td>Neocognitron; precursor de las CNN</td>
+          <td>NHK Science &amp; Technology Research Laboratories</td>
+        </tr>
+        <tr>
           <td>1986</td>
           <td>David Rumelhart</td>
           <td>Popularización de backpropagation</td>
@@ -968,6 +1175,48 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Ronald Williams</td>
           <td>Co-autor backpropagation</td>
           <td>Northeastern</td>
+        </tr>
+        <tr>
+          <td>1986</td>
+          <td>Judea Pearl</td>
+          <td>Redes bayesianas y propagación de creencias</td>
+          <td>UCLA</td>
+        </tr>
+        <tr>
+          <td>1992</td>
+          <td>Christopher Watkins</td>
+          <td>Q-learning</td>
+          <td>University of Cambridge</td>
+        </tr>
+        <tr>
+          <td>1992</td>
+          <td>Peter Dayan</td>
+          <td>Convergencia de Q-learning</td>
+          <td>University of Edinburgh</td>
+        </tr>
+        <tr>
+          <td>1995</td>
+          <td>Corinna Cortes</td>
+          <td>Support Vector Machines</td>
+          <td>AT&amp;T Bell Labs</td>
+        </tr>
+        <tr>
+          <td>1995</td>
+          <td>Vladimir Vapnik</td>
+          <td>Teoría estadística del aprendizaje y SVM</td>
+          <td>AT&amp;T Bell Labs</td>
+        </tr>
+        <tr>
+          <td>1997</td>
+          <td>Sepp Hochreiter</td>
+          <td>Long Short-Term Memory</td>
+          <td>TU München</td>
+        </tr>
+        <tr>
+          <td>1997</td>
+          <td>Jürgen Schmidhuber</td>
+          <td>Long Short-Term Memory</td>
+          <td>IDSIA</td>
         </tr>
         <tr>
           <td>1997</td>
@@ -1010,6 +1259,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Fei-Fei Li</td>
           <td>ImageNet</td>
           <td>Princeton / Stanford</td>
+        </tr>
+        <tr>
+          <td>2011</td>
+          <td>David Ferrucci</td>
+          <td>Dirección del equipo IBM Watson</td>
+          <td>IBM Research</td>
         </tr>
         <tr>
           <td>2012</td>
@@ -1169,6 +1424,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         </tr>
         <tr>
           <td>2024</td>
+          <td>David Baker</td>
+          <td>Diseño computacional de proteínas, Nobel de Química</td>
+          <td>University of Washington</td>
+        </tr>
+        <tr>
+          <td>2024</td>
           <td>Sebastien Bubeck</td>
           <td>Phi-3 lead</td>
           <td>Microsoft Research</td>
@@ -1178,6 +1439,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Liang Wenfeng</td>
           <td>DeepSeek R1</td>
           <td>DeepSeek / High-Flyer</td>
+        </tr>
+        <tr>
+          <td>2026</td>
+          <td>Žiga Avsec y Natasha Latysheva</td>
+          <td>AlphaGenome, coordinación científica</td>
+          <td>Google DeepMind</td>
         </tr>
       </tbody>
     </table>
@@ -1191,26 +1458,30 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <p>Lo que esta columna <strong>recibe</strong> de otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1948-aut-matas-autoreplicantes">03_ARQUITECTURA#1948 · Autómatas autoreplicantes</a> → habilita Perceptrón (neurona como unidad computable)</li>
-      <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1847-lgebra-booleana">01_LOGICA#1847 · Álgebra booleana</a> → sustrato lógico de la neurona artificial</li>
+      <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a> → Turochamp convierte el modelo universal en un agente de juego</li>
+      <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1847-algebra-booleana">01_LOGICA#1847 · Álgebra booleana</a> → sustrato lógico de la neurona artificial</li>
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2006-cuda">12_PARALELISMO#2006 · CUDA</a> → hace viable entrenar AlexNet en 2012</li>
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2017-tensor-cores">12_PARALELISMO#2017 · Tensor Cores</a> → hardware para entrenar Transformers</li>
-      <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#tpu-v1">12_PARALELISMO#TPU v1</a> → habilita escalar modelos de Google a partir de 2016</li>
-      <li><span class="arrow">↗</span>De <a href="07_SOFTWARE.html#1958-lisp">07_SOFTWARE#1958 · LISP</a> → lengua franca de la IA simbólica, sustrato de sistemas expertos</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#1928-minimax">15_ALGORITMOS#1928 · Minimax</a> → lógica de búsqueda en árbol usada por Deep Blue y AlphaGo</li>
-      <li><span class="arrow">↗</span>De <a href="15_ALGORITMOS.html#2017-attention">15_ALGORITMOS#2017 · Attention</a> → algoritmo base del Transformer</li>
+      <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2015-tpu-v1">12_PARALELISMO#2015 · TPU v1</a> → habilita escalar modelos de Google a partir de 2016</li>
+      <li><span class="arrow">↗</span>De <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a> → lengua franca de la IA simbólica, sustrato de DENDRAL y sistemas expertos</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a> → lógica de búsqueda en árbol usada por Deep Blue y AlphaGo</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1957-bellman-decision-de-markov">02_ALGORITMOS#1957 · Bellman · decisión de Markov</a> → base de valor y política para Q-learning y aprendizaje por refuerzo</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1968-a-busqueda-heuristica">02_ALGORITMOS#1968 · A* · búsqueda heurística</a> y <a href="02_ALGORITMOS.html#1971-strips-planificacion">02_ALGORITMOS#1971 · STRIPS · planificación</a> → navegación y planificación de Shakey</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#2017-attention">02_ALGORITMOS#2017 · Attention</a> → algoritmo base del Transformer</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#tpu-v5p">12_PARALELISMO#TPU v5p</a> (diseño de hardware específico)</li>
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#etched-sohu">12_PARALELISMO#Etched Sohu</a> (ASIC dedicado a Transformers)</li>
-      <li><span class="arrow">↘</span>De ChatGPT (2022) → habilita <a href="09_DATOS.html#mcp-protocol">09_DATOS#MCP Protocol</a> (estándar agente↔datos)</li>
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="14_SIMULACION.html#world-models-sora">14_SIMULACION#World Models/Sora</a> (modelos generativos físicos)</li>
-      <li><span class="arrow">↘</span>De AlphaFold 2 (2021) → habilita <a href="14_SIMULACION.html#foundation-simulation">14_SIMULACION#Foundation Simulation</a></li>
-      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="10_ROBOTICA.html#humanoides-comerciales">10_ROBOTICA#Humanoides comerciales</a></li>
-      <li><span class="arrow">↘</span>De Claude Opus 4.7 (2026) → habilita <a href="09_DATOS.html#agentic-memory">09_DATOS#Agentic Memory</a></li>
-      <li><span class="arrow">↘</span>De Backpropagation (1986) → Nobel 2024 como reconocimiento institucional</li>
-      <li><span class="arrow">↘</span>De AlexNet (2012) → habilita <a href="14_SIMULACION.html#alphafold-1">14_SIMULACION#AlphaFold 1</a> como primer demo científica</li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#2023-tpu-v5p">12_PARALELISMO#2023 · TPU v5p</a> (diseño de hardware específico)</li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="12_PARALELISMO.html#2024-etched-sohu">12_PARALELISMO#2024 · Etched Sohu</a> (ASIC dedicado a Transformers)</li>
+      <li><span class="arrow">↘</span>De ChatGPT (2022) → habilita <a href="10_DATA.html#2024-mcp-anthropic">10_DATA#2024 · MCP (Anthropic)</a> (estándar agente↔datos)</li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="15_SIMULACION.html#2024-world-models-sora">15_SIMULACION#2024 · World Models · Sora</a> (modelos generativos físicos)</li>
+      <li><span class="arrow">↘</span>De AlphaFold 2 (2021) → habilita <a href="15_SIMULACION.html#2027-foundation-simulation-esp">15_SIMULACION#2027 · Foundation simulation (esp.)</a></li>
+      <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="08_ROBOTICA.html#2024-humanoides-comerciales">08_ROBOTICA#2024 · Humanoides comerciales</a></li>
+      <li><span class="arrow">↘</span>De Cibernética (1948) → habilita <a href="08_ROBOTICA.html#1949-elmer-y-elsie-1948-49">08_ROBOTICA#1949 · ELMER y ELSIE (1948–49)</a> mediante sensores y realimentación</li>
+      <li><span class="arrow">↘</span>De Redes bayesianas (1986) → ocurre en paralelo al giro probabilístico de <a href="08_ROBOTICA.html#1986-slam-mapa-estocastico">08_ROBOTICA#1986 · SLAM · mapa estocástico</a></li>
+      <li><span class="arrow">↘</span>De Claude Opus 4.7 (2026) → habilita <a href="10_DATA.html#2027-agentic-memory-esp">10_DATA#2027 · Agentic memory (esp.)</a></li>
+      <li><span class="arrow">↘</span>De Backpropagation (1986) y AlphaFold 2 (2021) → Nobel de Física y Química 2024 como doble reconocimiento institucional</li>
+      <li><span class="arrow">↘</span>De AlexNet (2012) → habilita <a href="#2018-alphafold-1">#2018 · AlphaFold 1</a> como primera demostración científica</li>
     </ul>
   </section>
 
@@ -1222,7 +1493,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <hr class="section-rule">
     <ul class="next-list">
       <li>Si te interesa cómo el hardware aceleró el deep learning → <a href="12_PARALELISMO.html">12_PARALELISMO</a></li>
-      <li>Si quieres seguir la rama robótica y física → <a href="14_SIMULACION.html">14_SIMULACION</a></li>
+      <li>Si quieres seguir la rama robótica y física → <a href="15_SIMULACION.html">15_SIMULACION</a></li>
       <li>Si te interesa el límite cuántico de lo que computan las máquinas → <a href="13_CUANTICA.html">13_CUANTICA</a></li>
     </ul>
   </section>
@@ -1233,7 +1504,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">Fuente</h2>
     </div>
     <hr class="section-rule">
-    <p>Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html</p>
+    <p>Datos del grafo interactivo y auditorías documentales de 2026. Las decisiones de la cronología recibida quedan en <a href="../data/research/ia-timeline-20260718.md">ia-timeline-20260718.md</a>; el contraste histórico e interdisciplinar posterior, en <a href="../data/research/ai-history-crosscheck-20260719.md">ai-history-crosscheck-20260719.md</a>.</p>
   </section>
 
   <footer class="page-footer">

@@ -109,7 +109,7 @@ Cuando una ilustración lleva texto (caption, fecha, nombre):
 | Estilo | Acuarela narrativa · captura **un momento** del capítulo |
 | Composición | Cinematográfica · "una toma" · puede incluir 1-3 personas |
 | Atmósfera | Luz natural, hora del día significativa (madrugada, ocaso, mediodía) |
-| Lugar | Reconocible pero no fotorrealista (cocina de Chicago, café de Bell Labs, demo de Engelbart) |
+| Lugar | Reconocible pero no fotorrealista y siempre documentable (archivo de Chicago, Bell Labs, demo de Engelbart) |
 
 ### D · Diagramas conceptuales (8 piezas)
 
@@ -126,7 +126,7 @@ Cuando una ilustración lleva texto (caption, fecha, nombre):
 | Atributo | Especificación |
 |----------|----------------|
 | Formato | A2 plegado en interior del libro (594×420mm) |
-| Contenido | Mapa visual del Hilo Invisible · 270 personas · 322 conexiones · cronología 1642-2026 |
+| Contenido | Mapa visual del Hilo Invisible · 239 hitos · 380 relaciones · cronología 1642–2027 |
 | Estilo aspiracional | "Joan Miró se cruza con Edward Tufte se cruza con Stefan Sagmeister" |
 | Color | Paleta de 4 colores máximo (sepia + azul tinta + dorado + crema) |
 | Producción | Encargo a ilustrador profesional · presupuesto 2.500-4.000€ |

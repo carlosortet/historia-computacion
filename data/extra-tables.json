@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "description": "Tablas editoriales complementarias que no forman parte del grafo.",
+  "tables": [
+    {
+      "id": "storage",
+      "sectionId": "sec-storage",
+      "order": 16,
+      "summary": "16 · STORAGE (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1956",
+          "milestone": "IBM RAMAC 305",
+          "contribution": "Primer disco duro · 5 MB · 50 platos de 24\"",
+          "relationship": "Funda el almacenamiento aleatorio en máquinas comerciales"
+        },
+        {
+          "year": "1971",
+          "milestone": "Floppy de 8\" (IBM)",
+          "contribution": "Disco extraíble · 79 KB",
+          "relationship": "Distribución de software portable"
+        },
+        {
+          "year": "1980",
+          "milestone": "Sony 3.5\" floppy",
+          "contribution": "1.44 MB · estándar mundial durante 25 años",
+          "relationship": "Sustrato de la era PC personal"
+        },
+        {
+          "year": "1982",
+          "milestone": "CD-ROM (Sony+Philips)",
+          "contribution": "650 MB ópticos en disco de 12 cm",
+          "relationship": "Distribución de software/multimedia masiva"
+        },
+        {
+          "year": "1995",
+          "milestone": "DVD spec",
+          "contribution": "4.7 GB · vídeo digital de consumo",
+          "relationship": "Funda la era multimedia masiva"
+        },
+        {
+          "year": "2000",
+          "milestone": "USB flash drive (Trek/IBM)",
+          "contribution": "Almacenamiento sólido extraíble",
+          "relationship": "Reemplaza floppies y CDs en pocos años"
+        },
+        {
+          "year": "2007",
+          "milestone": "SATA SSDs",
+          "contribution": "SSDs como producto consumer · NAND flash",
+          "relationship": "Inicio del fin de los HDDs en consumer"
+        },
+        {
+          "year": "2011",
+          "milestone": "NVMe spec",
+          "contribution": "NVMe 1.0 (mar 2011) · SSDs directos sobre PCIe · sin cuellos de botella SATA",
+          "relationship": "SSDs alcanzan 7 GB/s · sustrato de servidores y workstations"
+        },
+        {
+          "year": "2019",
+          "milestone": "Project Silica (Microsoft)",
+          "contribution": "Cristal de cuarzo · femtosegundo láser",
+          "relationship": "Cold storage durable miles de años"
+        },
+        {
+          "year": "2024",
+          "milestone": "Petabit optical disk",
+          "contribution": "Investigación: 1.6 PB en disco de tamaño Blu-ray",
+          "relationship": "Próxima generación de archivo masivo"
+        },
+        {
+          "year": "2024",
+          "milestone": "DNA storage commercial",
+          "contribution": "Twist Bioscience · Catalog · escritura/lectura ADN como datos",
+          "relationship": "Densidad teórica 1 EB por gramo · cold storage del futuro"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "sectionId": "sec-opensource",
+      "order": 17,
+      "summary": "17 · OPEN SOURCE (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1983",
+          "milestone": "GNU Project",
+          "contribution": "Stallman anuncia el proyecto · manifesto",
+          "relationship": "Funda el movimiento del software libre"
+        },
+        {
+          "year": "1989",
+          "milestone": "GNU GPL v1",
+          "contribution": "Licencia copyleft · obliga a redistribuir el código",
+          "relationship": "Define el modelo legal del software libre"
+        },
+        {
+          "year": "1991",
+          "milestone": "Linux kernel",
+          "contribution": "Linus Torvalds publica el primer Linux",
+          "relationship": "Junto con GNU = SO libre completo"
+        },
+        {
+          "year": "1995",
+          "milestone": "Apache HTTP Server",
+          "contribution": "NCSA HTTPd fork · domina la web durante 20 años",
+          "relationship": "Sustrato de la web abierta"
+        },
+        {
+          "year": "1998",
+          "milestone": "\"Open Source\" + Mozilla",
+          "contribution": "Christine Peterson acuña término · Netscape libera Mozilla",
+          "relationship": "Open Source Initiative se funda · marca rebrand del software libre"
+        },
+        {
+          "year": "2001",
+          "milestone": "Wikipedia",
+          "contribution": "Knowledge open · CC-BY-SA",
+          "relationship": "Demuestra que el modelo open puede crear contenido a escala global"
+        },
+        {
+          "year": "2005",
+          "milestone": "Git",
+          "contribution": "Linus Torvalds · VCS distribuido",
+          "relationship": "Habilita la colaboración masiva descentralizada"
+        },
+        {
+          "year": "2008",
+          "milestone": "GitHub",
+          "contribution": "Plataforma social sobre Git",
+          "relationship": "Hace el open source mainstream y \"fun\""
+        },
+        {
+          "year": "2014",
+          "milestone": "Kubernetes (Google)",
+          "contribution": "Orquestador de contenedores liberado",
+          "relationship": "Estándar cloud-native open source"
+        },
+        {
+          "year": "2017",
+          "milestone": "PyTorch + TensorFlow open",
+          "contribution": "Frameworks ML open source dominantes",
+          "relationship": "Sin esto no hay AlexNet → Transformer → LLMs"
+        },
+        {
+          "year": "2023",
+          "milestone": "LLaMA open weights",
+          "contribution": "Meta libera pesos de LLaMA · luego LLaMA 2/3",
+          "relationship": "Bifurca la era LLM en cerrado vs abierto"
+        },
+        {
+          "year": "2024",
+          "milestone": "Hugging Face ecosystem",
+          "contribution": "1M+ modelos open · datasets · spaces",
+          "relationship": "Hub central del open source AI"
+        },
+        {
+          "year": "2025",
+          "milestone": "DeepSeek-R1 open",
+          "contribution": "Reasoning model open-weights competitivo",
+          "relationship": "Open source ya no queda atrás · presiona a OpenAI/Anthropic"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "sectionId": "sec-security",
+      "order": 18,
+      "summary": "18 · CIBERSEGURIDAD (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1971–72",
+          "milestone": "Creeper + Reaper",
+          "contribution": "Bob Thomas (BBN) crea Creeper en 1971 · Ray Tomlinson escribe Reaper en 1972 · primer \"virus\" + primer \"antivirus\" en ARPANET",
+          "relationship": "Inicio formal del juego del gato y el ratón"
+        },
+        {
+          "year": "1988",
+          "milestone": "Morris Worm",
+          "contribution": "Robert Morris · 6.000 máquinas Unix afectadas (10% de internet)",
+          "relationship": "Primer incidente de seguridad masivo · cambia la conciencia"
+        },
+        {
+          "year": "1995",
+          "milestone": "SSL 2.0 (Netscape)",
+          "contribution": "Primer protocolo de cifrado en navegador",
+          "relationship": "Habilita e-commerce · sustrato de la web segura"
+        },
+        {
+          "year": "2003",
+          "milestone": "Slammer worm",
+          "contribution": "Infecta 75.000 servers en 10 min · explota MS-SQL",
+          "relationship": "Demuestra velocidad de propagación de exploits modernos"
+        },
+        {
+          "year": "2010",
+          "milestone": "Stuxnet",
+          "contribution": "Cyberweapon estado-nación (USA + Israel) contra Irán",
+          "relationship": "Funda la era de la guerra cibernética"
+        },
+        {
+          "year": "2013",
+          "milestone": "Snowden / NSA revelations",
+          "contribution": "Filtración masiva de programas de vigilancia (PRISM, XKeyscore)",
+          "relationship": "Cambia para siempre la cripto y la conciencia de privacidad"
+        },
+        {
+          "year": "2016",
+          "milestone": "Mirai botnet",
+          "contribution": "Ataca con dispositivos IoT comprometidos · DDoS récord",
+          "relationship": "Demuestra el peligro de IoT inseguro a escala"
+        },
+        {
+          "year": "2017",
+          "milestone": "WannaCry ransomware",
+          "contribution": "Explota EternalBlue (NSA-leaked) · 200.000 sistemas en 150 países",
+          "relationship": "Inicia la era de ransomware como plaga global"
+        },
+        {
+          "year": "2018",
+          "milestone": "Cambridge Analytica + GDPR",
+          "contribution": "Marzo 2018: escándalo Facebook/CA expone uso indebido de datos · Mayo 2018: GDPR entra en vigor en UE",
+          "relationship": "Funda la era de la privacidad como derecho regulado · multas hasta 4% del facturado mundial · modelo replicado (CCPA, LGPD, Brasil)"
+        },
+        {
+          "year": "2020",
+          "milestone": "SolarWinds",
+          "contribution": "Supply-chain attack a 18.000 organizaciones via Orion",
+          "relationship": "Demuestra vulnerabilidad de la cadena de suministro de software"
+        },
+        {
+          "year": "2021",
+          "milestone": "Log4Shell",
+          "contribution": "RCE en Apache Log4j · \"internet roto\" durante semanas",
+          "relationship": "Demuestra la fragilidad de las dependencias open source críticas"
+        },
+        {
+          "year": "2024",
+          "milestone": "NIST PQC standards",
+          "contribution": "Estándares oficiales de criptografía post-cuántica (FIPS 203/204/205)",
+          "relationship": "Defensa preventiva contra Shor cuando los ordenadores cuánticos escalen"
+        },
+        {
+          "year": "2024",
+          "milestone": "LLM jailbreaking research",
+          "contribution": "Universal jailbreaks (LLM Attacks paper, etc.) · prompt injection",
+          "relationship": "Nueva superficie de ataque: alineamiento del modelo como vulnerabilidad"
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "sectionId": "sec-mobile",
+      "order": 19,
+      "summary": "19 · MOBILE / CONSUMO (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1973",
+          "milestone": "Motorola DynaTAC",
+          "contribution": "Martin Cooper · primera llamada por móvil (NYC)",
+          "relationship": "Funda la telefonía celular · 10 años hasta producto comercial"
+        },
+        {
+          "year": "1992–1994",
+          "milestone": "IBM Simon",
+          "contribution": "Prototipo COMDEX nov 1992 · comercialización 16 ago 1994 (BellSouth) · primer \"smartphone\" reconocido",
+          "relationship": "Concepto adelantado 15 años"
+        },
+        {
+          "year": "1996",
+          "milestone": "Nokia 9000 Communicator",
+          "contribution": "Smartphone de Nokia con teclado físico + email",
+          "relationship": "Primer smartphone de éxito comercial"
+        },
+        {
+          "year": "1999",
+          "milestone": "BlackBerry email",
+          "contribution": "RIM popularizó email push en bolsillo",
+          "relationship": "Cambia hábitos profesionales · era pre-iPhone"
+        },
+        {
+          "year": "2001",
+          "milestone": "iPod (Apple)",
+          "contribution": "\"1.000 canciones en tu bolsillo\" · scroll wheel mecánico (el Click Wheel llega en gen 4, 2004)",
+          "relationship": "Reposiciona Apple antes del iPhone"
+        },
+        {
+          "year": "2007",
+          "milestone": "iPhone",
+          "contribution": "Apple · pantalla multi-táctil capacitiva sin teclado físico",
+          "relationship": "Inflexión total: cómputo personal en bolsillo · funda app economy"
+        },
+        {
+          "year": "2008",
+          "milestone": "Android 1.0 + App Store",
+          "contribution": "HTC Dream · App Store de Apple (jul 2008)",
+          "relationship": "Funda el duopolio iOS/Android + el modelo app"
+        },
+        {
+          "year": "2010",
+          "milestone": "iPad",
+          "contribution": "Tablet capacitiva masiva · iOS",
+          "relationship": "Reactiva la categoría tablet (que IBM había lanzado en 1992)"
+        },
+        {
+          "year": "2014",
+          "milestone": "Apple Watch",
+          "contribution": "Wearable computing como categoría masiva",
+          "relationship": "Lleva el cómputo a la muñeca · health tracking"
+        },
+        {
+          "year": "2016",
+          "milestone": "Pokémon Go",
+          "contribution": "AR mobile a escala global · 500M descargas",
+          "relationship": "Demuestra AR como producto de consumo · primer hit AR"
+        },
+        {
+          "year": "2017",
+          "milestone": "Apple A11 Bionic · Neural Engine",
+          "contribution": "Primera NPU en mobile (2 cores · 600 GOPS)",
+          "relationship": "IA on-device se vuelve viable en smartphones"
+        },
+        {
+          "year": "2020",
+          "milestone": "5G global rollout",
+          "contribution": "3GPP Release 16 · gigabit móvil",
+          "relationship": "Sustrato de IoT, AR, vehículos conectados"
+        },
+        {
+          "year": "2024",
+          "milestone": "Apple Vision Pro",
+          "contribution": "Spatial computing · 23M píxeles · eye tracking",
+          "relationship": "Apuesta de Apple por XR como sucesor del smartphone"
+        },
+        {
+          "year": "1972",
+          "milestone": "Atari Pong",
+          "contribution": "Allan Alcorn · primer videojuego comercial de éxito",
+          "relationship": "Funda la industria del videojuego · más grande que cine + música"
+        },
+        {
+          "year": "1982/83",
+          "milestone": "MIDI 1.0",
+          "contribution": "Dave Smith (Sequential) + Ikutaro Kakehashi (Roland) · spec ratificada ago 1982 · demo NAMM ene 1983",
+          "relationship": "Sustrato de toda la música electrónica/producción digital · estándar abierto que sobrevive 40+ años"
+        },
+        {
+          "year": "1983/85",
+          "milestone": "Nintendo NES",
+          "contribution": "Famicom Japón (jul 1983) · NES test EEUU (oct 1985 NYC) · global 1986-87 · revive industria tras crash Atari",
+          "relationship": "Define la categoría console · Mario, Zelda como franquicias culturales"
+        },
+        {
+          "year": "1993",
+          "milestone": "MP3 (Fraunhofer)",
+          "contribution": "Brandenburg + equipo · compresión perceptual de audio",
+          "relationship": "Sin MP3 no hay Napster (1999) ni iPod (2001) ni streaming. Cambia industria musical para siempre"
+        },
+        {
+          "year": "1993",
+          "milestone": "DOOM (id Software)",
+          "contribution": "Carmack + Romero · 3D shooter · shareware viral",
+          "relationship": "Inventa el género FPS · primera \"killer app\" para PC vs consola · funda mod culture"
+        },
+        {
+          "year": "1997",
+          "milestone": "Wi-Fi 802.11",
+          "contribution": "IEEE estándar · 2 Mbps inicial",
+          "relationship": "Funda la era inalámbrica masiva · 802.11n (2009) → ax/Wi-Fi 6 (2019) → be/Wi-Fi 7 (2024)"
+        },
+        {
+          "year": "1999",
+          "milestone": "Bluetooth 1.0",
+          "contribution": "Ericsson · spec 1.0 publicada jul 1999 (SIG fundado 1998) · short-range wireless personal",
+          "relationship": "Habilita audio inalámbrico, IoT, mando consola, CarPlay/Android Auto"
+        },
+        {
+          "year": "2024",
+          "milestone": "Smartphones con LLM on-device",
+          "contribution": "Apple Intelligence (M+A18 Pro) · Pixel con Gemini Nano",
+          "relationship": "IA generativa en el bolsillo · sin nube"
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "sectionId": "sec-crypto",
+      "order": 20,
+      "summary": "20 · CRIPTOGRAFÍA (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1976",
+          "milestone": "Diffie-Hellman",
+          "contribution": "Primer intercambio de claves sin canal seguro",
+          "relationship": "Funda la cripto de clave pública (también en ALGORITMOS)"
+        },
+        {
+          "year": "1977",
+          "milestone": "RSA",
+          "contribution": "Rivest, Shamir, Adleman · cifrado pública práctico",
+          "relationship": "Sustrato de toda la web segura (también en ALGORITMOS)"
+        },
+        {
+          "year": "1985",
+          "milestone": "ECC (Elliptic Curve Crypto)",
+          "contribution": "Koblitz y Miller (independientemente)",
+          "relationship": "Misma seguridad que RSA con claves más cortas · sustrato de TLS moderno"
+        },
+        {
+          "year": "1991",
+          "milestone": "PGP (Phil Zimmermann)",
+          "contribution": "Cifrado de email accesible al usuario común",
+          "relationship": "Lleva la cripto fuerte fuera de gobiernos · Zimmermann investigado por exportar criptografía"
+        },
+        {
+          "year": "1995",
+          "milestone": "SSL 2.0 (Netscape)",
+          "contribution": "Cripto en navegador · base de HTTPS",
+          "relationship": "Habilita e-commerce y banca online"
+        },
+        {
+          "year": "2001",
+          "milestone": "AES (Rijndael) estándar",
+          "contribution": "NIST adopta Rijndael (Daemen + Rijmen) como AES",
+          "relationship": "Sustituye DES como cifrado simétrico estándar"
+        },
+        {
+          "year": "2008",
+          "milestone": "Bitcoin / Nakamoto",
+          "contribution": "Proof-of-Work · consenso distribuido sin autoridad",
+          "relationship": "Cripto aplicada a moneda (también en ALGORITMOS)"
+        },
+        {
+          "year": "2013",
+          "milestone": "Snowden → wakeup",
+          "contribution": "Revelaciones empujan la adopción de E2EE",
+          "relationship": "Signal, WhatsApp, iMessage adoptan E2EE en años siguientes"
+        },
+        {
+          "year": "2014",
+          "milestone": "Signal protocol",
+          "contribution": "Open Whisper Systems · Double Ratchet",
+          "relationship": "Adoptado por WhatsApp (1B+ usuarios), Facebook Messenger, Skype"
+        },
+        {
+          "year": "2016",
+          "milestone": "NIST PQC competition",
+          "contribution": "Inicio del concurso para cripto post-cuántica",
+          "relationship": "Defensa contra Shor (1994) cuando los QC escalen"
+        },
+        {
+          "year": "2024",
+          "milestone": "NIST PQC standards (FIPS 203/204/205)",
+          "contribution": "Kyber + Dilithium + SPHINCS+ adoptados",
+          "relationship": "Migración global comienza · \"harvest now, decrypt later\""
+        },
+        {
+          "year": "2025+",
+          "milestone": "Migración PQC empresarial",
+          "contribution": "Apple iMessage PQ3 (2024), Signal PQXDH, navegadores adoptan",
+          "relationship": "Defensa preventiva ante futuros ataques cuánticos"
+        }
+      ]
+    },
+    {
+      "id": "os",
+      "sectionId": "sec-os",
+      "order": 21,
+      "summary": "21 · SISTEMAS OPERATIVOS (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1964",
+          "milestone": "OS/360 (IBM)",
+          "contribution": "Primer SO multitarea para mainframe · familia compatible cross-models",
+          "relationship": "Inventa el concepto de \"sistema operativo\" como software separado del hardware. Brooks lo cuenta en *The Mythical Man-Month* (1975)"
+        },
+        {
+          "year": "1969",
+          "milestone": "Unix · también en chart",
+          "contribution": "Thompson + Ritchie (Bell Labs) · multiusuario, jerarquía de archivos, todo es archivo",
+          "relationship": "Filosofía y diseño que sobrevive 55 años; ancestro de macOS, Linux, Android, iOS, BSDs"
+        },
+        {
+          "year": "1969",
+          "milestone": "Multics",
+          "contribution": "MIT + Bell Labs + GE · ringed protection, segmented memory, dynamic linking",
+          "relationship": "\"Fracaso glorioso\" del que Unix nace como reacción simplificadora"
+        },
+        {
+          "year": "1974",
+          "milestone": "CP/M (Digital Research)",
+          "contribution": "Gary Kildall · primer SO popular para microordenadores 8-bit",
+          "relationship": "Estándar antes del MS-DOS; IBM-DR fail famous (no firma exclusividad → IBM va a Microsoft)"
+        },
+        {
+          "year": "1981",
+          "milestone": "MS-DOS",
+          "contribution": "Microsoft compra QDOS → vende a IBM como PC-DOS / MS-DOS · monolítico, single-task",
+          "relationship": "Sustrato del PC durante 14 años hasta Windows 95"
+        },
+        {
+          "year": "1984",
+          "milestone": "Mac OS (System 1)",
+          "contribution": "Apple · primer SO de consumo con GUI integrada (heredada de Xerox PARC)",
+          "relationship": "Lleva la metáfora del escritorio al mercado masivo"
+        },
+        {
+          "year": "1985",
+          "milestone": "Windows 1.0",
+          "contribution": "Microsoft · capa GUI sobre MS-DOS (no SO real hasta NT)",
+          "relationship": "Inicio de 40 años de hegemonía Windows en el desktop empresarial"
+        },
+        {
+          "year": "1987",
+          "milestone": "OS/2",
+          "contribution": "Joint IBM + Microsoft · 32-bit, multitarea preventiva",
+          "relationship": "Técnicamente superior a Windows 3.0 pero pierde la guerra por marketing y costes"
+        },
+        {
+          "year": "1991",
+          "milestone": "Linux · también en chart",
+          "contribution": "Linus Torvalds · kernel monolítico open source para PCs",
+          "relationship": "Junto con GNU = SO libre · domina servidores · sustrato de Android · 90% de la nube"
+        },
+        {
+          "year": "1993",
+          "milestone": "Windows NT 3.1",
+          "contribution": "Microsoft · arquitectura microkernel (Dave Cutler ex-DEC) · 32-bit puro",
+          "relationship": "Base técnica de Windows 2000/XP/Vista/7/8/10/11 y Server"
+        },
+        {
+          "year": "1995",
+          "milestone": "Windows 95",
+          "contribution": "Microsoft · cambia el paradigma de UX para siempre (Start menu, taskbar)",
+          "relationship": "Vende 7M de copias en 5 semanas · cultura pop · \"Start me up\" Stones campaign"
+        },
+        {
+          "year": "2001",
+          "milestone": "Mac OS X",
+          "contribution": "Apple · NeXTSTEP-based (Unix BSD por debajo) · Aqua UI",
+          "relationship": "Apple resucita gracias a este SO. Padre de iOS, iPadOS, watchOS, tvOS"
+        },
+        {
+          "year": "2007",
+          "milestone": "iOS",
+          "contribution": "Apple · iPhone OS 1.0 · sandboxed apps · multi-touch native",
+          "relationship": "Funda la era smartphone moderna · paradigma App Store cambia la economía del software"
+        },
+        {
+          "year": "2008",
+          "milestone": "Android · también en chart",
+          "contribution": "Google · open source basado en Linux kernel · HTC Dream",
+          "relationship": "Salto al móvil masivo open source · 70%+ smartphones del mundo"
+        },
+        {
+          "year": "2009",
+          "milestone": "Chrome OS",
+          "contribution": "Google · navegador como SO · Chromebooks",
+          "relationship": "Pionero del \"everything in the browser/cloud\"; popular en educación EEUU"
+        },
+        {
+          "year": "2024",
+          "milestone": "SO con LLM integrado",
+          "contribution": "Apple Intelligence (iOS 18 / macOS 15) · Microsoft Copilot+ PC · Google AI on Pixel",
+          "relationship": "El LLM se vuelve componente del SO · IA on-device + cloud híbrido como nuevo paradigma UX"
+        }
+      ]
+    },
+    {
+      "id": "sysarq",
+      "sectionId": "sec-sysarq",
+      "order": 22,
+      "summary": "22 · ARQUITECTURAS DE SISTEMA (tabla extra · no en grafo)",
+      "columns": [
+        {
+          "key": "year",
+          "label": "AÑO"
+        },
+        {
+          "key": "milestone",
+          "label": "HITO"
+        },
+        {
+          "key": "contribution",
+          "label": "APORTACIÓN"
+        },
+        {
+          "key": "relationship",
+          "label": "RELACIÓN CLAVE"
+        }
+      ],
+      "rows": [
+        {
+          "year": "1959",
+          "milestone": "IBM 1401",
+          "contribution": "Primer mainframe comercial masivo · 12.000 unidades vendidas",
+          "relationship": "Define el modelo \"ordenador como servicio\" alquilado · concepto de cuenta por uso de recursos"
+        },
+        {
+          "year": "1964",
+          "milestone": "IBM System/360",
+          "contribution": "Familia compatible · arquitectura unificada cross-models · ISA estable 60+ años",
+          "relationship": "Modelo dominante 60 años · funda concepto de \"arquitectura\" como contrato estable. Hoy IBM Z continúa la línea"
+        },
+        {
+          "year": "1965",
+          "milestone": "Multics · timesharing",
+          "contribution": "Múltiples usuarios concurrentes en un mainframe · accounting por uso",
+          "relationship": "Padre conceptual de la nube moderna: virtualización + accounting + multi-tenancy"
+        },
+        {
+          "year": "1977",
+          "milestone": "DEC VAX",
+          "contribution": "Minicomputer 32-bit · arquitectura VMS · departamento como cliente (no toda la corporación)",
+          "relationship": "Democratiza el mainframe a nivel departamental · primer \"edge\" pre-internet"
+        },
+        {
+          "year": "1983",
+          "milestone": "Novell NetWare",
+          "contribution": "Servidor de archivos + impresoras dedicado · LAN como infraestructura corporativa",
+          "relationship": "Funda la era cliente-servidor · estándar empresarial 1985-1995"
+        },
+        {
+          "year": "1988",
+          "milestone": "IBM AS/400 (hoy IBM i)",
+          "contribution": "Mid-range integrado · DB2 nativa · object-based · TIMI virtual machine",
+          "relationship": "Sigue vivo en 2026 (IBM Power10) · core bancario en miles de empresas"
+        },
+        {
+          "year": "1990s",
+          "milestone": "x86 commodity server era",
+          "contribution": "Compaq, Dell, HP · Linux/Windows NT · clusters baratos vs. mainframes",
+          "relationship": "Empuja la migración mainframe → Unix → Linux que define la web 2000s"
+        },
+        {
+          "year": "1999",
+          "milestone": "VMware Workstation",
+          "contribution": "Diane Greene · primera virtualización x86 viable · binary translation",
+          "relationship": "Habilita el data center moderno (consolidación servers) · ancestro del cloud"
+        },
+        {
+          "year": "2003",
+          "milestone": "Xen",
+          "contribution": "Cambridge · paravirtualización open source · uso por Amazon EC2 (2006)",
+          "relationship": "Sustrato técnico real de la nube pública en su origen"
+        },
+        {
+          "year": "2006",
+          "milestone": "AWS EC2 · IaaS",
+          "contribution": "Cómputo como servicio · pay-per-use · elastic scaling",
+          "relationship": "Hereda directamente el modelo accounting de los mainframes (multics 1965 lo predijo)"
+        },
+        {
+          "year": "2008",
+          "milestone": "Hadoop · MapReduce",
+          "contribution": "Doug Cutting · clusters commodity para procesar datos web-scale",
+          "relationship": "Funda la era big data · ancestro de Spark, Snowflake, Databricks"
+        },
+        {
+          "year": "2010",
+          "milestone": "OpenStack",
+          "contribution": "Rackspace + NASA · IaaS open source · alternativa a AWS para clouds privadas",
+          "relationship": "Sustrato de telcos, gobiernos, soberanía cloud"
+        },
+        {
+          "year": "2013",
+          "milestone": "Docker · contenedores",
+          "contribution": "Solomon Hykes · LXC + tooling + registry · empaquetado portable",
+          "relationship": "\"Build once, run anywhere\" hecho realidad · revolución del despliegue"
+        },
+        {
+          "year": "2014",
+          "milestone": "Kubernetes",
+          "contribution": "Google libera Borg lite · orquestador de contenedores",
+          "relationship": "Estándar cloud-native · sustrato de la mayoría de SaaS modernos · multi-cloud portable"
+        },
+        {
+          "year": "2014",
+          "milestone": "Serverless · AWS Lambda",
+          "contribution": "Función como unidad de despliegue · zero infrastructure mgmt · pay per execution",
+          "relationship": "Modelo más extremo del \"compute as service\" · convergencia mainframe accounting"
+        },
+        {
+          "year": "2017",
+          "milestone": "Edge computing",
+          "contribution": "Cloudflare Workers, Vercel Edge, AWS Lambda@Edge · cómputo cerca del usuario",
+          "relationship": "Inversión del centralismo cloud · híbrido edge ↔ cloud como nuevo modelo"
+        },
+        {
+          "year": "2020s",
+          "milestone": "5G + IoT mass deployment",
+          "contribution": "Miles de millones de dispositivos conectados · MQTT, CoAP, edge AI",
+          "relationship": "Edge se vuelve infraestructura industrial real · vehículos autónomos, smart cities, fábricas conectadas"
+        },
+        {
+          "year": "2024",
+          "milestone": "GPU clusters AI-first",
+          "contribution": "NVIDIA NVL72, AWS Trn2 UltraServer, Google TPU pods · racks especializados en IA",
+          "relationship": "Nueva categoría de \"supercomputador empresarial\" · cambia el data center entero"
+        },
+        {
+          "year": "2025+",
+          "milestone": "Agentic data centers (esp.)",
+          "contribution": "Convergencia GPU + memoria + storage + red orquestada para agentes IA · AI factories de NVIDIA",
+          "relationship": "Próxima frontera: la IA no es un workload del data center, ES el data center"
+        }
+      ]
+    }
+  ]
+}

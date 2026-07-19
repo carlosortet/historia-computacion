@@ -1,0 +1,3081 @@
+{
+  "version": 1,
+  "description": "Bibliografía canónica estructurada; el HTML se genera, no se edita a mano.",
+  "categories": [
+    {
+      "id": "A",
+      "title": "A · Papers seminales, artículos y registros institucionales",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "authors",
+          "label": "Autor(es)"
+        },
+        {
+          "key": "title",
+          "label": "Título"
+        },
+        {
+          "key": "publication",
+          "label": "Publicación"
+        },
+        {
+          "key": "link",
+          "label": "URL/DOI"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "boole1847",
+          "year": "1847",
+          "authors": "Boole, George",
+          "title": "The Mathematical Analysis of Logic",
+          "publication": "Macmillan, Barclay & Macmillan, Cambridge",
+          "link": {
+            "label": "https://archive.org/details/mathematicalanal00booluoft",
+            "url": "https://archive.org/details/mathematicalanal00booluoft"
+          },
+          "usedIn": "01_LOGICA · álgebra booleana"
+        },
+        {
+          "id": "boole1854",
+          "year": "1854",
+          "authors": "Boole, George",
+          "title": "An Investigation of the Laws of Thought",
+          "publication": "Walton and Maberly, London",
+          "link": {
+            "label": "https://archive.org/details/investigationofl00boolrich",
+            "url": "https://archive.org/details/investigationofl00boolrich"
+          },
+          "usedIn": "01_LOGICA · álgebra booleana (obra principal)"
+        },
+        {
+          "id": "frege1879",
+          "year": "1879",
+          "authors": "Frege, Gottlob",
+          "title": "Begriffsschrift, eine der arithmetischen nachgebildete Formelsprache des reinen Denkens",
+          "publication": "Verlag von Louis Nebert, Halle",
+          "link": {
+            "label": "https://archive.org/details/begriffsschrift00freg",
+            "url": "https://archive.org/details/begriffsschrift00freg"
+          },
+          "usedIn": "01_LOGICA · lógica de predicados"
+        },
+        {
+          "id": "godel1931",
+          "year": "1931",
+          "authors": "Gödel, Kurt",
+          "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+          "publication": "Monatshefte für Mathematik und Physik, Vol. 38",
+          "link": {
+            "label": "https://doi.org/10.1007/BF01700692",
+            "url": "https://doi.org/10.1007/BF01700692"
+          },
+          "usedIn": "01_LOGICA · incompletitud; 02_ALGORITMOS (Cook-Levin)"
+        },
+        {
+          "id": "church1936",
+          "year": "1936",
+          "authors": "Church, Alonzo",
+          "title": "An Unsolvable Problem of Elementary Number Theory",
+          "publication": "American Journal of Mathematics, Vol. 58, No. 2",
+          "link": {
+            "label": "https://doi.org/10.2307/2371045",
+            "url": "https://doi.org/10.2307/2371045"
+          },
+          "usedIn": "01_LOGICA · cálculo lambda; 05_SOFTWARE (LISP)"
+        },
+        {
+          "id": "turing1936",
+          "year": "1936",
+          "authors": "Turing, Alan M.",
+          "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+          "publication": "Proceedings of the London Mathematical Society, Series 2, Vol. 42",
+          "link": {
+            "label": "https://doi.org/10.1112/plms/s2-42.1.230",
+            "url": "https://doi.org/10.1112/plms/s2-42.1.230"
+          },
+          "usedIn": "01_LOGICA (indirectamente); 03_ARQUITECTURA · máquina universal"
+        },
+        {
+          "id": "shannon1937",
+          "year": "1937",
+          "authors": "Shannon, Claude E.",
+          "title": "A Symbolic Analysis of Relay and Switching Circuits",
+          "publication": "Master's Thesis, MIT",
+          "link": {
+            "label": "https://dspace.mit.edu/handle/1721.1/11173",
+            "url": "https://dspace.mit.edu/handle/1721.1/11173"
+          },
+          "usedIn": "01_LOGICA · lógica→circuitos; 04_ELECTRONICA (Z3, Colossus, ENIAC)"
+        },
+        {
+          "id": "shannon1948a",
+          "year": "1948",
+          "authors": "Shannon, Claude E.",
+          "title": "A Mathematical Theory of Communication (Part I)",
+          "publication": "Bell System Technical Journal, Vol. 27, No. 3, pp. 379–423",
+          "link": {
+            "label": "https://archive.org/details/bstj27-3-379",
+            "url": "https://archive.org/details/bstj27-3-379"
+          },
+          "usedIn": "01_LOGICA · teoría de la información; 09_INTERNET (TCP/IP sustrato matemático)"
+        },
+        {
+          "id": "shannon1948b",
+          "year": "1948",
+          "authors": "Shannon, Claude E.",
+          "title": "A Mathematical Theory of Communication (Part II)",
+          "publication": "Bell System Technical Journal, Vol. 27, No. 4, pp. 623–656",
+          "link": {
+            "label": "https://archive.org/details/bstj27-4-623",
+            "url": "https://archive.org/details/bstj27-4-623"
+          },
+          "usedIn": "01_LOGICA · teoría de la información"
+        },
+        {
+          "id": "hott2013",
+          "year": "2013",
+          "authors": "Univalent Foundations Program (Voevodsky, Vladimir et al.)",
+          "title": "Homotopy Type Theory: Univalent Foundations of Mathematics (HoTT Book)",
+          "publication": "Institute for Advanced Study, Princeton",
+          "link": {
+            "label": "https://homotopytypetheory.org/book/",
+            "url": "https://homotopytypetheory.org/book/"
+          },
+          "usedIn": "01_LOGICA · HoTT; Lean 4"
+        },
+        {
+          "id": "alphaproof2024",
+          "year": "2024",
+          "authors": "Trinh, Trieu Hung et al. (Google DeepMind)",
+          "title": "Solving olympiad geometry without human demonstrations (AlphaGeometry)",
+          "publication": "Nature, Vol. 625",
+          "link": {
+            "label": "https://doi.org/10.1038/s41586-023-06747-5",
+            "url": "https://doi.org/10.1038/s41586-023-06747-5"
+          },
+          "usedIn": "01_LOGICA · AlphaProof/AlphaGeometry"
+        },
+        {
+          "id": "vonneumann1928",
+          "year": "1928",
+          "authors": "von Neumann, John",
+          "title": "Zur Theorie der Gesellschaftsspiele",
+          "publication": "Mathematische Annalen, Vol. 100",
+          "link": {
+            "label": "https://doi.org/10.1007/BF01448847",
+            "url": "https://doi.org/10.1007/BF01448847"
+          },
+          "usedIn": "02_ALGORITMOS · minimax; 11_IA (Deep Blue, AlphaGo contexto)"
+        },
+        {
+          "id": "dijkstra1959",
+          "year": "1959",
+          "authors": "Dijkstra, Edsger W.",
+          "title": "A Note on Two Problems in Connexion with Graphs",
+          "publication": "Numerische Mathematik, Vol. 1",
+          "link": {
+            "label": "https://doi.org/10.1007/BF01386390",
+            "url": "https://doi.org/10.1007/BF01386390"
+          },
+          "usedIn": "02_ALGORITMOS · shortest path; 09_INTERNET (routing)"
+        },
+        {
+          "id": "hoare1962",
+          "year": "1962",
+          "authors": "Hoare, C. A. R.",
+          "title": "Quicksort",
+          "publication": "The Computer Journal, Vol. 5, No. 1",
+          "link": {
+            "label": "https://doi.org/10.1093/comjnl/5.1.10",
+            "url": "https://doi.org/10.1093/comjnl/5.1.10"
+          },
+          "usedIn": "02_ALGORITMOS · Quicksort"
+        },
+        {
+          "id": "knuth1968",
+          "year": "1968",
+          "authors": "Knuth, Donald E.",
+          "title": "The Art of Computer Programming, Vol. 1: Fundamental Algorithms",
+          "publication": "Addison-Wesley, Reading MA",
+          "link": {
+            "label": "ISBN 978-0-201-03801-0 (reimpresión)"
+          },
+          "usedIn": "02_ALGORITMOS · TAOCP; 01_LOGICA (Lean 4 contexto)"
+        },
+        {
+          "id": "cook1971",
+          "year": "1971",
+          "authors": "Cook, Stephen A.",
+          "title": "The Complexity of Theorem Proving Procedures",
+          "publication": "Proceedings of the 3rd Annual ACM STOC",
+          "link": {
+            "label": "https://doi.org/10.1145/800157.805047",
+            "url": "https://doi.org/10.1145/800157.805047"
+          },
+          "usedIn": "02_ALGORITMOS · Cook-Levin NP; 13_CUANTICA (contexto Shor)"
+        },
+        {
+          "id": "levin1973",
+          "year": "1973",
+          "authors": "Levin, Leonid A.",
+          "title": "Universal Sequential Search Problems",
+          "publication": "Problems of Information Transmission, Vol. 9, No. 3",
+          "link": {
+            "label": "(Russian original; translation in English: SIGACT News 1984)"
+          },
+          "usedIn": "02_ALGORITMOS · Cook-Levin (independiente)"
+        },
+        {
+          "id": "diffie1976",
+          "year": "1976",
+          "authors": "Diffie, Whitfield; Hellman, Martin E.",
+          "title": "New Directions in Cryptography",
+          "publication": "IEEE Transactions on Information Theory, Vol. 22, No. 6",
+          "link": {
+            "label": "https://doi.org/10.1109/TIT.1976.1055638",
+            "url": "https://doi.org/10.1109/TIT.1976.1055638"
+          },
+          "usedIn": "02_ALGORITMOS · Diffie-Hellman"
+        },
+        {
+          "id": "rsa1978",
+          "year": "1978",
+          "authors": "Rivest, Ron L.; Shamir, Adi; Adleman, Leonard M.",
+          "title": "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems",
+          "publication": "Communications of the ACM, Vol. 21, No. 2",
+          "link": {
+            "label": "https://doi.org/10.1145/359340.359342",
+            "url": "https://doi.org/10.1145/359340.359342"
+          },
+          "usedIn": "02_ALGORITMOS · RSA; 13_CUANTICA (amenaza Shor)"
+        },
+        {
+          "id": "adleman1994",
+          "year": "1994",
+          "authors": "Adleman, Leonard M.",
+          "title": "Molecular Computation of Solutions to Combinatorial Problems",
+          "publication": "Science, Vol. 266, No. 5187",
+          "link": {
+            "label": "https://doi.org/10.1126/science.7973651",
+            "url": "https://doi.org/10.1126/science.7973651"
+          },
+          "usedIn": "02_ALGORITMOS · DNA computing"
+        },
+        {
+          "id": "brinpage1998",
+          "year": "1998",
+          "authors": "Brin, Sergey; Page, Lawrence",
+          "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+          "publication": "Proceedings of the 7th International Conference on World Wide Web (WWW7)",
+          "link": {
+            "label": "https://doi.org/10.1016/S0169-7552(98)00110-X",
+            "url": "https://doi.org/10.1016/S0169-7552(98)00110-X"
+          },
+          "usedIn": "02_ALGORITMOS · PageRank; 09_INTERNET (Google)"
+        },
+        {
+          "id": "mapreduce2004",
+          "year": "2004",
+          "authors": "Dean, Jeffrey; Ghemawat, Sanjay",
+          "title": "MapReduce: Simplified Data Processing on Large Clusters",
+          "publication": "OSDI 2004",
+          "link": {
+            "label": "https://research.google/pubs/pub62/",
+            "url": "https://research.google/pubs/pub62/"
+          },
+          "usedIn": "02_ALGORITMOS · MapReduce; 10_DATA (NoSQL)"
+        },
+        {
+          "id": "nakamoto2008",
+          "year": "2008",
+          "authors": "Nakamoto, Satoshi",
+          "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+          "publication": "Self-published (cryptography mailing list)",
+          "link": {
+            "label": "https://bitcoin.org/bitcoin.pdf",
+            "url": "https://bitcoin.org/bitcoin.pdf"
+          },
+          "usedIn": "02_ALGORITMOS · consenso Nakamoto"
+        },
+        {
+          "id": "vaswani2017",
+          "year": "2017",
+          "authors": "Vaswani, Ashish; Shazeer, Noam; Parmar, Niki; Uszkoreit, Jakob; Jones, Llion; Gomez, Aidan N.; Kaiser, Łukasz; Polosukhin, Illia",
+          "title": "Attention Is All You Need",
+          "publication": "NeurIPS 2017 (Advances in Neural Information Processing Systems, Vol. 30)",
+          "link": {
+            "label": "https://arxiv.org/abs/1706.03762",
+            "url": "https://arxiv.org/abs/1706.03762"
+          },
+          "usedIn": "02_ALGORITMOS · attention; 11_IA · Transformer"
+        },
+        {
+          "id": "react2022",
+          "year": "2022",
+          "authors": "Yao, Shunyu; Zhao, Jeffrey; Yu, Dian; Du, Nan; Shafran, Izhak; Narasimhan, Karthik; Cao, Yuan",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "publication": "ICLR 2023 (preprint 2022)",
+          "link": {
+            "label": "https://arxiv.org/abs/2210.03629",
+            "url": "https://arxiv.org/abs/2210.03629"
+          },
+          "usedIn": "02_ALGORITMOS · algoritmos agénticos; 06_PARADIGMAS"
+        },
+        {
+          "id": "tot2023",
+          "year": "2023",
+          "authors": "Yao, Shunyu et al.",
+          "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+          "publication": "NeurIPS 2023",
+          "link": {
+            "label": "https://arxiv.org/abs/2305.10601",
+            "url": "https://arxiv.org/abs/2305.10601"
+          },
+          "usedIn": "02_ALGORITMOS · algoritmos agénticos; 06_PARADIGMAS"
+        },
+        {
+          "id": "lovelace1843",
+          "year": "1843",
+          "authors": "Lovelace, Ada (transl./annot.)",
+          "title": "Sketch of the Analytical Engine invented by Charles Babbage, by L.F. Menabrea (with notes)",
+          "publication": "Taylor's Scientific Memoirs, Vol. 3, pp. 666–731",
+          "link": {
+            "label": "https://www.fourmilab.ch/babbage/sketch.html",
+            "url": "https://www.fourmilab.ch/babbage/sketch.html"
+          },
+          "usedIn": "03_ARQUITECTURA · primer programa"
+        },
+        {
+          "id": "turing1950",
+          "year": "1950",
+          "authors": "Turing, Alan M.",
+          "title": "Computing Machinery and Intelligence",
+          "publication": "Mind, Vol. 59, No. 236",
+          "link": {
+            "label": "https://doi.org/10.1093/mind/LIX.236.433",
+            "url": "https://doi.org/10.1093/mind/LIX.236.433"
+          },
+          "usedIn": "11_IA · test de Turing"
+        },
+        {
+          "id": "vonneumann1945",
+          "year": "1945",
+          "authors": "von Neumann, John",
+          "title": "First Draft of a Report on the EDVAC",
+          "publication": "Moore School of Electrical Engineering, Univ. of Pennsylvania (technical report)",
+          "link": {
+            "label": "https://archive.org/details/firstdraftofrepo00vonn",
+            "url": "https://archive.org/details/firstdraftofrepo00vonn"
+          },
+          "usedIn": "03_ARQUITECTURA · programa almacenado"
+        },
+        {
+          "id": "vonneumann1966",
+          "year": "1966",
+          "authors": "von Neumann, John (ed. Burks, Arthur W.)",
+          "title": "Theory of Self-Reproducing Automata",
+          "publication": "University of Illinois Press",
+          "link": {
+            "label": "https://archive.org/details/theoryofselfrepr00vonn",
+            "url": "https://archive.org/details/theoryofselfrepr00vonn"
+          },
+          "usedIn": "03_ARQUITECTURA · autómatas autoreplicantes; 15_SIMULACION"
+        },
+        {
+          "id": "mccullochwpitts1943",
+          "year": "1943",
+          "authors": "McCulloch, Warren S.; Pitts, Walter",
+          "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+          "publication": "Bulletin of Mathematical Biophysics, Vol. 5",
+          "link": {
+            "label": "https://doi.org/10.1007/BF02478259",
+            "url": "https://doi.org/10.1007/BF02478259"
+          },
+          "usedIn": "11_IA · neurona artificial; 03_ARQUITECTURA"
+        },
+        {
+          "id": "bardeen1948",
+          "year": "1948",
+          "authors": "Bardeen, John; Brattain, Walter H.",
+          "title": "The Transistor, A Semi-Conductor Triode",
+          "publication": "Physical Review, Vol. 74, No. 2",
+          "link": {
+            "label": "https://doi.org/10.1103/PhysRev.74.230",
+            "url": "https://doi.org/10.1103/PhysRev.74.230"
+          },
+          "usedIn": "04_ELECTRONICA · transistor"
+        },
+        {
+          "id": "shockley1949",
+          "year": "1949",
+          "authors": "Shockley, William",
+          "title": "The Theory of p-n Junctions in Semiconductors and p-n Junction Transistors",
+          "publication": "Bell System Technical Journal, Vol. 28, No. 3",
+          "link": {
+            "label": "https://doi.org/10.1002/j.1538-7305.1949.tb03645.x",
+            "url": "https://doi.org/10.1002/j.1538-7305.1949.tb03645.x"
+          },
+          "usedIn": "04_ELECTRONICA · transistor de unión"
+        },
+        {
+          "id": "moore1965",
+          "year": "1965",
+          "authors": "Moore, Gordon E.",
+          "title": "Cramming More Components onto Integrated Circuits",
+          "publication": "Electronics Magazine, Vol. 38, No. 8, pp. 114–117",
+          "link": {
+            "label": "https://archive.org/details/Electronics_4_19_1965-04-19",
+            "url": "https://archive.org/details/Electronics_4_19_1965-04-19"
+          },
+          "usedIn": "04_ELECTRONICA · ley de Moore"
+        },
+        {
+          "id": "hopper1952",
+          "year": "1952",
+          "authors": "Hopper, Grace M.",
+          "title": "The Education of a Computer",
+          "publication": "Proceedings of the 1952 ACM Annual Conference",
+          "link": {
+            "label": "https://doi.org/10.1145/609784.609818",
+            "url": "https://doi.org/10.1145/609784.609818"
+          },
+          "usedIn": "05_SOFTWARE · compilador A-0"
+        },
+        {
+          "id": "backus1957",
+          "year": "1957",
+          "authors": "Backus, John W. et al.",
+          "title": "The FORTRAN Automatic Coding System",
+          "publication": "Proceedings of the Western Joint Computer Conference",
+          "link": {
+            "label": "https://doi.org/10.1145/1455567.1455599",
+            "url": "https://doi.org/10.1145/1455567.1455599"
+          },
+          "usedIn": "05_SOFTWARE · FORTRAN"
+        },
+        {
+          "id": "mccarthy1960",
+          "year": "1960",
+          "authors": "McCarthy, John",
+          "title": "Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I",
+          "publication": "Communications of the ACM, Vol. 3, No. 4",
+          "link": {
+            "label": "https://doi.org/10.1145/367177.367199",
+            "url": "https://doi.org/10.1145/367177.367199"
+          },
+          "usedIn": "05_SOFTWARE · LISP"
+        },
+        {
+          "id": "naur1960",
+          "year": "1960",
+          "authors": "Naur, Peter (ed.)",
+          "title": "Report on the Algorithmic Language ALGOL 60",
+          "publication": "Communications of the ACM, Vol. 3, No. 5",
+          "link": {
+            "label": "https://doi.org/10.1145/367236.367262",
+            "url": "https://doi.org/10.1145/367236.367262"
+          },
+          "usedIn": "05_SOFTWARE · ALGOL 60"
+        },
+        {
+          "id": "dijkstra1968",
+          "year": "1968",
+          "authors": "Dijkstra, Edsger W.",
+          "title": "Go To Statement Considered Harmful",
+          "publication": "Communications of the ACM, Vol. 11, No. 3",
+          "link": {
+            "label": "https://doi.org/10.1145/362929.362947",
+            "url": "https://doi.org/10.1145/362929.362947"
+          },
+          "usedIn": "05_SOFTWARE · programación estructurada"
+        },
+        {
+          "id": "ritchie1974",
+          "year": "1974",
+          "authors": "Ritchie, Dennis M.; Thompson, Ken",
+          "title": "The UNIX Time-Sharing System",
+          "publication": "Communications of the ACM, Vol. 17, No. 7",
+          "link": {
+            "label": "https://doi.org/10.1145/361011.361061",
+            "url": "https://doi.org/10.1145/361011.361061"
+          },
+          "usedIn": "05_SOFTWARE · Unix"
+        },
+        {
+          "id": "stallman1985",
+          "year": "1985",
+          "authors": "Stallman, Richard M.",
+          "title": "The GNU Manifesto",
+          "publication": "Dr. Dobb's Journal, Vol. 10, No. 3",
+          "link": {
+            "label": "https://www.gnu.org/gnu/manifesto.html",
+            "url": "https://www.gnu.org/gnu/manifesto.html"
+          },
+          "usedIn": "05_SOFTWARE · GNU"
+        },
+        {
+          "id": "agile2001",
+          "year": "2001",
+          "authors": "Beck, Kent et al. (17 signatarios)",
+          "title": "Manifesto for Agile Software Development",
+          "publication": "Snowbird, Utah (autoedición)",
+          "link": {
+            "label": "https://agilemanifesto.org",
+            "url": "https://agilemanifesto.org"
+          },
+          "usedIn": "06_PARADIGMAS · TDD + Ágil"
+        },
+        {
+          "id": "beck2002",
+          "year": "2002",
+          "authors": "Beck, Kent",
+          "title": "Test-Driven Development: By Example",
+          "publication": "Addison-Wesley, Boston",
+          "link": {
+            "label": "ISBN 978-0-321-14653-3"
+          },
+          "usedIn": "06_PARADIGMAS · TDD"
+        },
+        {
+          "id": "dahl1967",
+          "year": "1967",
+          "authors": "Dahl, Ole-Johan; Nygaard, Kristen",
+          "title": "SIMULA — An ALGOL-Based Simulation Language",
+          "publication": "Communications of the ACM, Vol. 9, No. 9",
+          "link": {
+            "label": "https://doi.org/10.1145/365813.365819",
+            "url": "https://doi.org/10.1145/365813.365819"
+          },
+          "usedIn": "06_PARADIGMAS · Simula 67 / POO"
+        },
+        {
+          "id": "goldberg1983",
+          "year": "1983",
+          "authors": "Goldberg, Adele; Robson, David",
+          "title": "Smalltalk-80: The Language and its Implementation",
+          "publication": "Addison-Wesley, Reading MA",
+          "link": {
+            "label": "ISBN 978-0-201-11371-6"
+          },
+          "usedIn": "06_PARADIGMAS · Smalltalk-80"
+        },
+        {
+          "id": "intel4004_1971",
+          "year": "1971",
+          "authors": "Hoff, Marcian E. et al.",
+          "title": "A New Concept in Microprocessor Design (Intel 4004 announcement)",
+          "publication": "Intel Corporation Technical Report",
+          "link": {
+            "label": "https://archive.org/details/Intel4004DataSheetNov1971",
+            "url": "https://archive.org/details/Intel4004DataSheetNov1971"
+          },
+          "usedIn": "07_MICRO_PC · Intel 4004"
+        },
+        {
+          "id": "sutherland1963",
+          "year": "1963",
+          "authors": "Sutherland, Ivan E.",
+          "title": "Sketchpad: A Man-Machine Graphical Communication System",
+          "publication": "AFIPS Spring Joint Computer Conference",
+          "link": {
+            "label": "https://doi.org/10.1145/1461551.1461591",
+            "url": "https://doi.org/10.1145/1461551.1461591"
+          },
+          "usedIn": "07_MICRO_PC · Sketchpad"
+        },
+        {
+          "id": "patterson1980",
+          "year": "1980",
+          "authors": "Patterson, David A.; Séquin, Carlo H.",
+          "title": "RISC I: A Reduced Instruction Set VLSI Computer",
+          "publication": "Proceedings of the 8th Annual Symposium on Computer Architecture (ISCA)",
+          "link": {
+            "label": "https://doi.org/10.1145/1067649.806900",
+            "url": "https://doi.org/10.1145/1067649.806900"
+          },
+          "usedIn": "07_MICRO_PC · RISC"
+        },
+        {
+          "id": "asanovic2014",
+          "year": "2014",
+          "authors": "Waterman, Andrew; Lee, Yunsup; Patterson, David A.; Asanović, Krste",
+          "title": "The RISC-V Instruction Set Manual, Volume I: User-Level ISA, Version 2.0",
+          "publication": "UCB/EECS-2014-54, EECS, UC Berkeley",
+          "link": {
+            "label": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-20…",
+            "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-54.pdf"
+          },
+          "usedIn": "07_MICRO_PC · RISC-V"
+        },
+        {
+          "id": "brooks1986",
+          "year": "1986",
+          "authors": "Brooks, Rodney A.",
+          "title": "A Robust Layered Control System for a Mobile Robot",
+          "publication": "IEEE Journal of Robotics and Automation, Vol. 2, No. 1",
+          "link": {
+            "label": "https://doi.org/10.1109/JRA.1986.1087032",
+            "url": "https://doi.org/10.1109/JRA.1986.1087032"
+          },
+          "usedIn": "08_ROBOTICA · subsumption architecture / Shakey contexto"
+        },
+        {
+          "id": "levine2024pi0",
+          "year": "2024",
+          "authors": "Black, Kevin; Brown, Noah; Driess, Danny; Esmail, Adnan; Finn, Chelsea; Levine, Sergey et al. (Physical Intelligence)",
+          "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2410.24164",
+            "url": "https://arxiv.org/abs/2410.24164"
+          },
+          "usedIn": "08_ROBOTICA · robot foundation models (π0)"
+        },
+        {
+          "id": "rt2_2023",
+          "year": "2023",
+          "authors": "Brohan, Anthony et al. (Google DeepMind)",
+          "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2307.15818",
+            "url": "https://arxiv.org/abs/2307.15818"
+          },
+          "usedIn": "08_ROBOTICA · VLA models"
+        },
+        {
+          "id": "openxembodiment2023",
+          "year": "2023",
+          "authors": "Open X-Embodiment Collaboration (Peng et al.)",
+          "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2310.08864",
+            "url": "https://arxiv.org/abs/2310.08864"
+          },
+          "usedIn": "08_ROBOTICA · cross-embodiment"
+        },
+        {
+          "id": "baran1964",
+          "year": "1964",
+          "authors": "Baran, Paul",
+          "title": "On Distributed Communications Networks",
+          "publication": "IEEE Transactions on Communications, Vol. 12, No. 1",
+          "link": {
+            "label": "https://doi.org/10.1109/TCOM.1964.1088883",
+            "url": "https://doi.org/10.1109/TCOM.1964.1088883"
+          },
+          "usedIn": "09_INTERNET · packet switching / ARPANET"
+        },
+        {
+          "id": "certkahn1974",
+          "year": "1974",
+          "authors": "Cerf, Vinton G.; Kahn, Robert E.",
+          "title": "A Protocol for Packet Network Intercommunication",
+          "publication": "IEEE Transactions on Communications, Vol. 22, No. 5",
+          "link": {
+            "label": "https://doi.org/10.1109/TCOM.1974.1092259",
+            "url": "https://doi.org/10.1109/TCOM.1974.1092259"
+          },
+          "usedIn": "09_INTERNET · TCP/IP"
+        },
+        {
+          "id": "bernerslee1989",
+          "year": "1989",
+          "authors": "Berners-Lee, Tim",
+          "title": "Information Management: A Proposal",
+          "publication": "CERN internal memo",
+          "link": {
+            "label": "https://info.cern.ch/Proposal.html",
+            "url": "https://info.cern.ch/Proposal.html"
+          },
+          "usedIn": "09_INTERNET · WWW"
+        },
+        {
+          "id": "codd1970",
+          "year": "1970",
+          "authors": "Codd, E. F.",
+          "title": "A Relational Model of Data for Large Shared Data Banks",
+          "publication": "Communications of the ACM, Vol. 13, No. 6",
+          "link": {
+            "label": "https://doi.org/10.1145/362384.362685",
+            "url": "https://doi.org/10.1145/362384.362685"
+          },
+          "usedIn": "10_DATA · modelo relacional"
+        },
+        {
+          "id": "chamberlin1974",
+          "year": "1974",
+          "authors": "Chamberlin, Donald D.; Boyce, Raymond F.",
+          "title": "SEQUEL: A Structured English Query Language",
+          "publication": "Proceedings of the 1974 ACM SIGFIDET Workshop",
+          "link": {
+            "label": "https://doi.org/10.1145/800296.811515",
+            "url": "https://doi.org/10.1145/800296.811515"
+          },
+          "usedIn": "10_DATA · SQL"
+        },
+        {
+          "id": "stonebraker1976",
+          "year": "1976",
+          "authors": "Stonebraker, Michael; Wong, Eugene; Kreps, Peter; Held, Gerald",
+          "title": "The Design and Implementation of INGRES",
+          "publication": "ACM Transactions on Database Systems, Vol. 1, No. 3",
+          "link": {
+            "label": "https://doi.org/10.1145/320473.320476",
+            "url": "https://doi.org/10.1145/320473.320476"
+          },
+          "usedIn": "10_DATA · PostgreSQL / INGRES antecedente"
+        },
+        {
+          "id": "bigtable2006",
+          "year": "2006",
+          "authors": "Chang, Fay; Dean, Jeffrey; Ghemawat, Sanjay; Hsieh, Wilson C.; Wallach, Debra A.; Burrows, Mike; Chandra, Tushar; Fikes, Andrew; Gruber, Robert E.",
+          "title": "Bigtable: A Distributed Storage System for Structured Data",
+          "publication": "OSDI 2006",
+          "link": {
+            "label": "https://research.google/pubs/pub27898/",
+            "url": "https://research.google/pubs/pub27898/"
+          },
+          "usedIn": "10_DATA · NoSQL / BigTable"
+        },
+        {
+          "id": "dynamo2007",
+          "year": "2007",
+          "authors": "DeCandia, Giuseppe et al. (Amazon)",
+          "title": "Dynamo: Amazon's Highly Available Key-value Store",
+          "publication": "SOSP 2007",
+          "link": {
+            "label": "https://doi.org/10.1145/1294261.1294281",
+            "url": "https://doi.org/10.1145/1294261.1294281"
+          },
+          "usedIn": "10_DATA · NoSQL / Dynamo"
+        },
+        {
+          "id": "altschul1990",
+          "year": "1990",
+          "authors": "Altschul, Stephen F.; Gish, Warren; Miller, Webb; Myers, Eugene W.; Lipman, David J.",
+          "title": "Basic Local Alignment Search Tool",
+          "publication": "Journal of Molecular Biology, Vol. 215, No. 3",
+          "link": {
+            "label": "https://doi.org/10.1016/S0022-2836(05)80360-2",
+            "url": "https://doi.org/10.1016/S0022-2836(05)80360-2"
+          },
+          "usedIn": "10_DATA · BLAST / bioinformática"
+        },
+        {
+          "id": "faiss2017",
+          "year": "2017",
+          "authors": "Johnson, Jeff; Douze, Matthijs; Jégou, Hervé",
+          "title": "Billion-scale similarity search with GPUs",
+          "publication": "IEEE Transactions on Big Data (arXiv 2017)",
+          "link": {
+            "label": "https://arxiv.org/abs/1702.08734",
+            "url": "https://arxiv.org/abs/1702.08734"
+          },
+          "usedIn": "10_DATA · FAISS / vector search"
+        },
+        {
+          "id": "legg2026majorana",
+          "year": "2026",
+          "authors": "Legg, Henry F.",
+          "title": "On the robustness of topological gap detection via transport",
+          "publication": "Nature 654, E22–E26 · Matters Arising",
+          "link": {
+            "label": "doi:10.1038/s41586-026-10567-8",
+            "url": "https://doi.org/10.1038/s41586-026-10567-8"
+          },
+          "usedIn": "13_CUANTICA · Majorana 1, estado de la controversia"
+        },
+        {
+          "id": "rosenblatt1958",
+          "year": "1958",
+          "authors": "Rosenblatt, Frank",
+          "title": "The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain",
+          "publication": "Psychological Review, Vol. 65, No. 6",
+          "link": {
+            "label": "https://doi.org/10.1037/h0042519",
+            "url": "https://doi.org/10.1037/h0042519"
+          },
+          "usedIn": "11_IA · Perceptrón"
+        },
+        {
+          "id": "weizenbaum1966",
+          "year": "1966",
+          "authors": "Weizenbaum, Joseph",
+          "title": "ELIZA — A Computer Program for the Study of Natural Language Communication Between Man and Machine",
+          "publication": "Communications of the ACM, Vol. 9, No. 1",
+          "link": {
+            "label": "https://doi.org/10.1145/365153.365168",
+            "url": "https://doi.org/10.1145/365153.365168"
+          },
+          "usedIn": "11_IA · ELIZA"
+        },
+        {
+          "id": "minskypapert1969",
+          "year": "1969",
+          "authors": "Minsky, Marvin; Papert, Seymour A.",
+          "title": "Perceptrons: An Introduction to Computational Geometry",
+          "publication": "MIT Press, Cambridge MA",
+          "link": {
+            "label": "https://archive.org/details/perceptronsintro00mins",
+            "url": "https://archive.org/details/perceptronsintro00mins"
+          },
+          "usedIn": "11_IA · invierno IA"
+        },
+        {
+          "id": "rumelhart1986",
+          "year": "1986",
+          "authors": "Rumelhart, David E.; Hinton, Geoffrey E.; Williams, Ronald J.",
+          "title": "Learning Representations by Back-propagating Errors",
+          "publication": "Nature, Vol. 323",
+          "link": {
+            "label": "https://doi.org/10.1038/323533a0",
+            "url": "https://doi.org/10.1038/323533a0"
+          },
+          "usedIn": "11_IA · backpropagation"
+        },
+        {
+          "id": "werbos1974",
+          "year": "1974",
+          "authors": "Werbos, Paul J.",
+          "title": "Beyond Regression: New Tools for Prediction and Analysis in the Behavioral Sciences",
+          "publication": "PhD thesis, Harvard University",
+          "link": {
+            "label": "(thesis; published later as \"The Roots of Backpropagation\", Wiley 1994)"
+          },
+          "usedIn": "11_IA · backpropagation (formulación original)"
+        },
+        {
+          "id": "lecun1998",
+          "year": "1998",
+          "authors": "LeCun, Yann; Bottou, Léon; Bengio, Yoshua; Haffner, Patrick",
+          "title": "Gradient-Based Learning Applied to Document Recognition",
+          "publication": "Proceedings of the IEEE, Vol. 86, No. 11",
+          "link": {
+            "label": "https://doi.org/10.1109/5.726791",
+            "url": "https://doi.org/10.1109/5.726791"
+          },
+          "usedIn": "11_IA · LeNet-5 / CNNs"
+        },
+        {
+          "id": "hinton2006",
+          "year": "2006",
+          "authors": "Hinton, Geoffrey E.; Osindero, Simon; Teh, Yee-Whye",
+          "title": "A Fast Learning Algorithm for Deep Belief Nets",
+          "publication": "Neural Computation, Vol. 18, No. 7",
+          "link": {
+            "label": "https://doi.org/10.1162/neco.2006.18.7.1527",
+            "url": "https://doi.org/10.1162/neco.2006.18.7.1527"
+          },
+          "usedIn": "11_IA · Deep Belief Nets"
+        },
+        {
+          "id": "deng2009",
+          "year": "2009",
+          "authors": "Deng, Jia; Dong, Wei; Socher, Richard; Li, Li-Jia; Li, Kai; Fei-Fei, Li",
+          "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+          "publication": "CVPR 2009",
+          "link": {
+            "label": "https://doi.org/10.1109/CVPR.2009.5206848",
+            "url": "https://doi.org/10.1109/CVPR.2009.5206848"
+          },
+          "usedIn": "11_IA · ImageNet"
+        },
+        {
+          "id": "krizhevsky2012",
+          "year": "2012",
+          "authors": "Krizhevsky, Alex; Sutskever, Ilya; Hinton, Geoffrey E.",
+          "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+          "publication": "Advances in Neural Information Processing Systems (NeurIPS), Vol. 25",
+          "link": {
+            "label": "https://doi.org/10.1145/3065386",
+            "url": "https://doi.org/10.1145/3065386"
+          },
+          "usedIn": "11_IA · AlexNet"
+        },
+        {
+          "id": "mikolov2013",
+          "year": "2013",
+          "authors": "Mikolov, Tomas; Chen, Kai; Corrado, Greg; Dean, Jeffrey",
+          "title": "Efficient Estimation of Word Representations in Vector Space",
+          "publication": "arXiv preprint (ICLR 2013 workshop)",
+          "link": {
+            "label": "https://arxiv.org/abs/1301.3781",
+            "url": "https://arxiv.org/abs/1301.3781"
+          },
+          "usedIn": "11_IA · Word2Vec"
+        },
+        {
+          "id": "goodfellow2014",
+          "year": "2014",
+          "authors": "Goodfellow, Ian J.; Pouget-Abadie, Jean; Mirza, Mehdi; Xu, Bing; Warde-Farley, David; Ozair, Sherjil; Courville, Aaron; Bengio, Yoshua",
+          "title": "Generative Adversarial Nets",
+          "publication": "Advances in Neural Information Processing Systems (NeurIPS) 27",
+          "link": {
+            "label": "https://arxiv.org/abs/1406.2661",
+            "url": "https://arxiv.org/abs/1406.2661"
+          },
+          "usedIn": "11_IA · GANs"
+        },
+        {
+          "id": "silver2016",
+          "year": "2016",
+          "authors": "Silver, David; Huang, Aja; Maddison, Chris J. et al.",
+          "title": "Mastering the Game of Go with Deep Neural Networks and Tree Search",
+          "publication": "Nature, Vol. 529",
+          "link": {
+            "label": "https://doi.org/10.1038/nature16961",
+            "url": "https://doi.org/10.1038/nature16961"
+          },
+          "usedIn": "11_IA · AlphaGo"
+        },
+        {
+          "id": "devlin2018",
+          "year": "2018",
+          "authors": "Devlin, Jacob; Chang, Ming-Wei; Lee, Kenton; Toutanova, Kristina",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "publication": "NAACL 2019 (arXiv 2018)",
+          "link": {
+            "label": "https://arxiv.org/abs/1810.04805",
+            "url": "https://arxiv.org/abs/1810.04805"
+          },
+          "usedIn": "11_IA · BERT"
+        },
+        {
+          "id": "radford2018",
+          "year": "2018",
+          "authors": "Radford, Alec; Narasimhan, Karthik; Salimans, Tim; Sutskever, Ilya",
+          "title": "Improving Language Understanding by Generative Pre-Training (GPT-1)",
+          "publication": "OpenAI Blog / technical report",
+          "link": {
+            "label": "https://openai.com/research/language-unsupervised",
+            "url": "https://openai.com/research/language-unsupervised"
+          },
+          "usedIn": "11_IA · GPT-1"
+        },
+        {
+          "id": "brown2020",
+          "year": "2020",
+          "authors": "Brown, Tom B. et al. (OpenAI)",
+          "title": "Language Models are Few-Shot Learners (GPT-3)",
+          "publication": "NeurIPS 2020",
+          "link": {
+            "label": "https://arxiv.org/abs/2005.14165",
+            "url": "https://arxiv.org/abs/2005.14165"
+          },
+          "usedIn": "11_IA · GPT-3"
+        },
+        {
+          "id": "kaplan2020",
+          "year": "2020",
+          "authors": "Kaplan, Jared; McCandlish, Sam; Henighan, Tom et al. (OpenAI)",
+          "title": "Scaling Laws for Neural Language Models",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2001.08361",
+            "url": "https://arxiv.org/abs/2001.08361"
+          },
+          "usedIn": "11_IA · GPT-3 (scaling laws)"
+        },
+        {
+          "id": "jumper2021",
+          "year": "2021",
+          "authors": "Jumper, John; Evans, Richard; Pritzel, Alexander et al. (DeepMind)",
+          "title": "Highly accurate protein structure prediction with AlphaFold",
+          "publication": "Nature, Vol. 596",
+          "link": {
+            "label": "https://doi.org/10.1038/s41586-021-03819-2",
+            "url": "https://doi.org/10.1038/s41586-021-03819-2"
+          },
+          "usedIn": "11_IA · AlphaFold 2"
+        },
+        {
+          "id": "ho2020diffusion",
+          "year": "2020",
+          "authors": "Ho, Jonathan; Jain, Ajay; Abbeel, Pieter",
+          "title": "Denoising Diffusion Probabilistic Models",
+          "publication": "NeurIPS 2020",
+          "link": {
+            "label": "https://arxiv.org/abs/2006.11239",
+            "url": "https://arxiv.org/abs/2006.11239"
+          },
+          "usedIn": "11_IA · Diffusion (base teórica)"
+        },
+        {
+          "id": "rombach2022",
+          "year": "2022",
+          "authors": "Rombach, Robin; Blattmann, Andreas; Lorenz, Dominik; Esser, Patrick; Ommer, Björn",
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "publication": "CVPR 2022",
+          "link": {
+            "label": "https://arxiv.org/abs/2112.10752",
+            "url": "https://arxiv.org/abs/2112.10752"
+          },
+          "usedIn": "11_IA · Stable Diffusion / latent diffusion"
+        },
+        {
+          "id": "touvron2023",
+          "year": "2023",
+          "authors": "Touvron, Hugo; Lavril, Thibaut; Izacard, Gautier et al. (Meta)",
+          "title": "LLaMA: Open and Efficient Foundation Language Models",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2302.13971",
+            "url": "https://arxiv.org/abs/2302.13971"
+          },
+          "usedIn": "11_IA · LLaMA"
+        },
+        {
+          "id": "team2023gemini",
+          "year": "2023",
+          "authors": "Gemini Team (Google DeepMind)",
+          "title": "Gemini: A Family of Highly Capable Multimodal Models",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2312.11805",
+            "url": "https://arxiv.org/abs/2312.11805"
+          },
+          "usedIn": "11_IA · Gemini"
+        },
+        {
+          "id": "openai2023gpt4",
+          "year": "2023",
+          "authors": "OpenAI",
+          "title": "GPT-4 Technical Report",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2303.08774",
+            "url": "https://arxiv.org/abs/2303.08774"
+          },
+          "usedIn": "11_IA · GPT-4"
+        },
+        {
+          "id": "deepseek2025",
+          "year": "2025",
+          "authors": "DeepSeek-AI",
+          "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2501.12948",
+            "url": "https://arxiv.org/abs/2501.12948"
+          },
+          "usedIn": "11_IA · DeepSeek-R1"
+        },
+        {
+          "id": "phi3_2024",
+          "year": "2024",
+          "authors": "Abdin, Marah et al. (Microsoft Research)",
+          "title": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/2404.14219",
+            "url": "https://arxiv.org/abs/2404.14219"
+          },
+          "usedIn": "11_IA · Phi-3 small models"
+        },
+        {
+          "id": "nickolls2008",
+          "year": "2008",
+          "authors": "Nickolls, John; Buck, Ian; Garland, Michael; Skadron, Kevin",
+          "title": "Scalable Parallel Programming with CUDA",
+          "publication": "ACM Queue, Vol. 6, No. 2",
+          "link": {
+            "label": "https://doi.org/10.1145/1365490.1365500",
+            "url": "https://doi.org/10.1145/1365490.1365500"
+          },
+          "usedIn": "12_PARALELISMO · CUDA"
+        },
+        {
+          "id": "jouppi2017tpu",
+          "year": "2017",
+          "authors": "Jouppi, Norman P. et al. (Google)",
+          "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+          "publication": "ISCA 2017",
+          "link": {
+            "label": "https://doi.org/10.1145/3079856.3080246",
+            "url": "https://doi.org/10.1145/3079856.3080246"
+          },
+          "usedIn": "12_PARALELISMO · TPU v1"
+        },
+        {
+          "id": "benioff1980",
+          "year": "1980",
+          "authors": "Benioff, Paul A.",
+          "title": "The computer as a physical system: A microscopic quantum mechanical Hamiltonian model of computers as represented by Turing machines",
+          "publication": "Journal of Statistical Physics, Vol. 22",
+          "link": {
+            "label": "https://doi.org/10.1007/BF01011339",
+            "url": "https://doi.org/10.1007/BF01011339"
+          },
+          "usedIn": "13_CUANTICA · modelo cuántico"
+        },
+        {
+          "id": "feynman1982",
+          "year": "1982",
+          "authors": "Feynman, Richard P.",
+          "title": "Simulating Physics with Computers",
+          "publication": "International Journal of Theoretical Physics, Vol. 21, Nos. 6–7",
+          "link": {
+            "label": "https://doi.org/10.1007/BF02650179",
+            "url": "https://doi.org/10.1007/BF02650179"
+          },
+          "usedIn": "13_CUANTICA · simulación cuántica"
+        },
+        {
+          "id": "deutsch1985",
+          "year": "1985",
+          "authors": "Deutsch, David",
+          "title": "Quantum Theory, the Church-Turing Principle and the Universal Quantum Computer",
+          "publication": "Proceedings of the Royal Society A, Vol. 400",
+          "link": {
+            "label": "https://doi.org/10.1098/rspa.1985.0070",
+            "url": "https://doi.org/10.1098/rspa.1985.0070"
+          },
+          "usedIn": "13_CUANTICA · computador universal cuántico"
+        },
+        {
+          "id": "shor1994",
+          "year": "1994",
+          "authors": "Shor, Peter W.",
+          "title": "Algorithms for Quantum Computation: Discrete Logarithms and Factoring",
+          "publication": "Proceedings of the 35th Annual Symposium on Foundations of Computer Science (FOCS)",
+          "link": {
+            "label": "https://doi.org/10.1109/SFCS.1994.365700",
+            "url": "https://doi.org/10.1109/SFCS.1994.365700"
+          },
+          "usedIn": "13_CUANTICA · algoritmo de Shor"
+        },
+        {
+          "id": "shor1995qec",
+          "year": "1995",
+          "authors": "Shor, Peter W.",
+          "title": "Scheme for Reducing Decoherence in Quantum Computer Memory",
+          "publication": "Physical Review A, Vol. 52, No. 4",
+          "link": {
+            "label": "https://doi.org/10.1103/PhysRevA.52.R2493",
+            "url": "https://doi.org/10.1103/PhysRevA.52.R2493"
+          },
+          "usedIn": "13_CUANTICA · QEC (corrección de errores cuánticos)"
+        },
+        {
+          "id": "steane1996",
+          "year": "1996",
+          "authors": "Steane, Andrew M.",
+          "title": "Error Correcting Codes in Quantum Theory",
+          "publication": "Physical Review Letters, Vol. 77, No. 5",
+          "link": {
+            "label": "https://doi.org/10.1103/PhysRevLett.77.793",
+            "url": "https://doi.org/10.1103/PhysRevLett.77.793"
+          },
+          "usedIn": "13_CUANTICA · códigos CSS"
+        },
+        {
+          "id": "grover1996",
+          "year": "1996",
+          "authors": "Grover, Lov K.",
+          "title": "A Fast Quantum Mechanical Algorithm for Database Search",
+          "publication": "Proceedings of the 28th Annual ACM STOC",
+          "link": {
+            "label": "https://doi.org/10.1145/237814.237866",
+            "url": "https://doi.org/10.1145/237814.237866"
+          },
+          "usedIn": "13_CUANTICA · algoritmo de Grover"
+        },
+        {
+          "id": "kitaev2003",
+          "year": "2003",
+          "authors": "Kitaev, Alexei Yu.",
+          "title": "Fault-tolerant quantum computation by anyons",
+          "publication": "Annals of Physics, Vol. 303",
+          "link": {
+            "label": "https://doi.org/10.1016/S0003-4916(02)00018-0",
+            "url": "https://doi.org/10.1016/S0003-4916(02)00018-0"
+          },
+          "usedIn": "13_CUANTICA · surface codes / topological QC"
+        },
+        {
+          "id": "chuang1998",
+          "year": "1998",
+          "authors": "Chuang, Isaac L.; Gershenfeld, Neil; Kubinec, Mark",
+          "title": "Experimental Implementation of Fast Quantum Searching",
+          "publication": "Physical Review Letters, Vol. 80, No. 15",
+          "link": {
+            "label": "https://doi.org/10.1103/PhysRevLett.80.3408",
+            "url": "https://doi.org/10.1103/PhysRevLett.80.3408"
+          },
+          "usedIn": "13_CUANTICA · 2 qubits NMR"
+        },
+        {
+          "id": "arute2019",
+          "year": "2019",
+          "authors": "Arute, Frank; Arya, Kunal; Babbush, Ryan et al. (Google AI)",
+          "title": "Quantum supremacy using a programmable superconducting processor (Sycamore)",
+          "publication": "Nature, Vol. 574",
+          "link": {
+            "label": "https://doi.org/10.1038/s41586-019-1666-5",
+            "url": "https://doi.org/10.1038/s41586-019-1666-5"
+          },
+          "usedIn": "13_CUANTICA · Sycamore"
+        },
+        {
+          "id": "acharya2024willow",
+          "year": "2024",
+          "authors": "Acharya, Rajeev; Aleiner, Igor L.; Allen, Richard et al. (Google Quantum AI)",
+          "title": "Quantum error correction below the surface code threshold (Willow)",
+          "publication": "Nature, Vol. 636",
+          "link": {
+            "label": "https://doi.org/10.1038/s41586-024-08449-y",
+            "url": "https://doi.org/10.1038/s41586-024-08449-y"
+          },
+          "usedIn": "13_CUANTICA · Willow"
+        },
+        {
+          "id": "gidney2019rsa",
+          "year": "2019",
+          "authors": "Gidney, Craig; Ekerå, Martin",
+          "title": "How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits",
+          "publication": "Quantum, Vol. 5 (published 2021)",
+          "link": {
+            "label": "https://doi.org/10.22331/q-2021-04-15-433",
+            "url": "https://doi.org/10.22331/q-2021-04-15-433"
+          },
+          "usedIn": "13_CUANTICA · estimación ruptura RSA"
+        },
+        {
+          "id": "metropolis1949",
+          "year": "1949",
+          "authors": "Metropolis, Nicholas; Ulam, Stanislaw",
+          "title": "The Monte Carlo Method",
+          "publication": "Journal of the American Statistical Association, Vol. 44, No. 247",
+          "link": {
+            "label": "https://doi.org/10.1080/01621459.1949.10483310",
+            "url": "https://doi.org/10.1080/01621459.1949.10483310"
+          },
+          "usedIn": "15_SIMULACION · Monte Carlo"
+        },
+        {
+          "id": "charney1950",
+          "year": "1950",
+          "authors": "Charney, Jules G.; Fjørtoft, Ragnar; von Neumann, John",
+          "title": "Numerical Integration of the Barotropic Vorticity Equation",
+          "publication": "Tellus, Vol. 2, No. 4",
+          "link": {
+            "label": "https://doi.org/10.3402/tellusa.v2i4.8607",
+            "url": "https://doi.org/10.3402/tellusa.v2i4.8607"
+          },
+          "usedIn": "15_SIMULACION · predicción meteorológica ENIAC"
+        },
+        {
+          "id": "nagel1973",
+          "year": "1973",
+          "authors": "Nagel, Laurence W.; Pederson, Donald O.",
+          "title": "SPICE (Simulation Program with Integrated Circuit Emphasis)",
+          "publication": "UCB/ERL Memorandum M382, UC Berkeley",
+          "link": {
+            "label": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1973/ERL-382…",
+            "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1973/ERL-382.pdf"
+          },
+          "usedIn": "15_SIMULACION · SPICE"
+        },
+        {
+          "id": "wolfram2002",
+          "year": "2002",
+          "authors": "Wolfram, Stephen",
+          "title": "A New Kind of Science",
+          "publication": "Wolfram Media, Champaign IL",
+          "link": {
+            "label": "ISBN 978-1-57955-008-0; https://www.wolframscience.com/nks/"
+          },
+          "usedIn": "15_SIMULACION · NKS / autómatas celulares"
+        },
+        {
+          "id": "sora2024",
+          "year": "2024",
+          "authors": "Brooks, Tim; Peebles, Bill; Holmes, Connor et al. (OpenAI)",
+          "title": "Video generation models as world simulators (Sora technical report)",
+          "publication": "OpenAI (technical report / blog)",
+          "link": {
+            "label": "https://openai.com/research/video-generation-models-as-wo…",
+            "url": "https://openai.com/research/video-generation-models-as-world-simulators"
+          },
+          "usedIn": "15_SIMULACION · Sora / world models"
+        },
+        {
+          "id": "genie2024",
+          "year": "2024",
+          "authors": "Bruce, Jake; Dennis, Michael; Edwards, Ashley et al. (Google DeepMind)",
+          "title": "Genie: Generative Interactive Environments",
+          "publication": "ICML 2024",
+          "link": {
+            "label": "https://arxiv.org/abs/2402.15391",
+            "url": "https://arxiv.org/abs/2402.15391"
+          },
+          "usedIn": "15_SIMULACION · Genie"
+        },
+        {
+          "id": "hopfield1982",
+          "year": "1982",
+          "authors": "Hopfield, John J.",
+          "title": "Neural networks and physical systems with emergent collective computational abilities",
+          "publication": "Proceedings of the National Academy of Sciences, Vol. 79, No. 8",
+          "link": {
+            "label": "https://doi.org/10.1073/pnas.79.8.2554",
+            "url": "https://doi.org/10.1073/pnas.79.8.2554"
+          },
+          "usedIn": "11_IA · Nobel Hopfield 2024"
+        },
+        {
+          "id": "shortliffe1975",
+          "year": "1975",
+          "authors": "Shortliffe, Edward H.; Buchanan, Bruce G.",
+          "title": "A model of inexact reasoning in medicine",
+          "publication": "Mathematical Biosciences, Vol. 23, No. 3–4",
+          "link": {
+            "label": "https://doi.org/10.1016/0025-5564(75)90047-4",
+            "url": "https://doi.org/10.1016/0025-5564(75)90047-4"
+          },
+          "usedIn": "11_IA · MYCIN / sistemas expertos"
+        },
+        {
+          "id": "senior2020alphafoldc",
+          "year": "2020",
+          "authors": "Senior, Andrew W.; Evans, Richard; Jumper, John et al. (DeepMind)",
+          "title": "Improved protein structure prediction using potentials from deep learning (AlphaFold1/CASP13)",
+          "publication": "Nature, Vol. 577",
+          "link": {
+            "label": "https://doi.org/10.1038/s41586-019-1923-7",
+            "url": "https://doi.org/10.1038/s41586-019-1923-7"
+          },
+          "usedIn": "11_IA · AlphaFold 1"
+        },
+        {
+          "id": "bahdanau2015",
+          "year": "2015",
+          "authors": "Bahdanau, Dzmitry; Cho, Kyunghyun; Bengio, Yoshua",
+          "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+          "publication": "ICLR 2015",
+          "link": {
+            "label": "https://arxiv.org/abs/1409.0473",
+            "url": "https://arxiv.org/abs/1409.0473"
+          },
+          "usedIn": "11_IA · attention (precursor de Vaswani)"
+        },
+        {
+          "id": "ibm360_1964",
+          "year": "1964",
+          "authors": "Amdahl, Gene M.; Blaauw, Gerrit A.; Brooks, Frederick P. Jr.",
+          "title": "Architecture of the IBM System/360",
+          "publication": "IBM Journal of Research and Development, Vol. 8, No. 2",
+          "link": {
+            "label": "https://doi.org/10.1147/rd.82.0087",
+            "url": "https://doi.org/10.1147/rd.82.0087"
+          },
+          "usedIn": "03_ARQUITECTURA · IBM System/360"
+        },
+        {
+          "id": "kleinrock1961",
+          "year": "1961",
+          "authors": "Kleinrock, Leonard",
+          "title": "Information Flow in Large Communication Nets",
+          "publication": "MIT RLE Quarterly Progress Report",
+          "link": {
+            "label": "(MIT technical report)"
+          },
+          "usedIn": "09_INTERNET · teoría de colas / ARPANET"
+        },
+        {
+          "id": "mccarthy1956dartmouth",
+          "year": "1955",
+          "authors": "McCarthy, John; Minsky, Marvin L.; Rochester, Nathaniel; Shannon, Claude E.",
+          "title": "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence",
+          "publication": "Proposal to Rockefeller Foundation",
+          "link": {
+            "label": "http://www-formal.stanford.edu/jmc/history/dartmouth/dart…",
+            "url": "http://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html"
+          },
+          "usedIn": "11_IA · Conferencia Dartmouth 1956"
+        },
+        {
+          "id": "silver2017alphazero",
+          "year": "2017",
+          "authors": "Silver, David; Schrittwieser, Julian; Simonyan, Karen et al.",
+          "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm (AlphaZero)",
+          "publication": "arXiv preprint",
+          "link": {
+            "label": "https://arxiv.org/abs/1712.01815",
+            "url": "https://arxiv.org/abs/1712.01815"
+          },
+          "usedIn": "11_IA · AlphaGo (contexto AlphaZero)"
+        },
+        {
+          "id": "o1_2024",
+          "year": "2024",
+          "authors": "OpenAI",
+          "title": "OpenAI o1 System Card",
+          "publication": "OpenAI technical report",
+          "link": {
+            "label": "https://openai.com/index/openai-o1-system-card/",
+            "url": "https://openai.com/index/openai-o1-system-card/"
+          },
+          "usedIn": "11_IA · o1 reasoning"
+        },
+        {
+          "id": "mcp2024",
+          "year": "2024",
+          "authors": "Anthropic",
+          "title": "Model Context Protocol (MCP) Specification",
+          "publication": "Anthropic / open spec",
+          "link": {
+            "label": "https://modelcontextprotocol.io/specification",
+            "url": "https://modelcontextprotocol.io/specification"
+          },
+          "usedIn": "10_DATA · MCP"
+        },
+        {
+          "id": "turochamp1948",
+          "year": "1947–48",
+          "authors": "Computer History Museum",
+          "title": "Early Theorists · Turing's chess program",
+          "publication": "Mastering the Game archive",
+          "link": {
+            "label": "computerhistory.org/chess/early-theorists/",
+            "url": "https://www.computerhistory.org/chess/early-theorists/"
+          },
+          "usedIn": "11_IA · Turochamp"
+        },
+        {
+          "id": "greywalter1949",
+          "year": "1948–49",
+          "authors": "University of Bristol",
+          "title": "Grey Walter and his tortoises",
+          "publication": "Institutional history",
+          "link": {
+            "label": "bristol.ac.uk/news/2008/212017945378.html",
+            "url": "https://www.bristol.ac.uk/news/2008/212017945378.html"
+          },
+          "usedIn": "08_ROBOTICA · ELMER y ELSIE"
+        },
+        {
+          "id": "newellsimon1956",
+          "year": "1956",
+          "authors": "Newell, Allen; Simon, Herbert A.",
+          "title": "The Logic Theory Machine",
+          "publication": "IRE Transactions on Information Theory",
+          "link": {
+            "label": "doi:10.1109/TIT.1956.1056797",
+            "url": "https://doi.org/10.1109/TIT.1956.1056797"
+          },
+          "usedIn": "11_IA · Logic Theorist"
+        },
+        {
+          "id": "dendral1965",
+          "year": "1965",
+          "authors": "Feigenbaum, Edward A. et al.",
+          "title": "Heuristic Programming Project report",
+          "publication": "Stanford CS Technical Report CS-TR-74-409",
+          "link": {
+            "label": "Stanford CS-TR-74-409",
+            "url": "https://i.stanford.edu/pub/cstr/reports/cs/tr/74/409/CS-TR-74-409.pdf"
+          },
+          "usedIn": "11_IA · DENDRAL"
+        },
+        {
+          "id": "hart1968astar",
+          "year": "1968",
+          "authors": "Hart, Peter E.; Nilsson, Nils J.; Raphael, Bertram",
+          "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
+          "publication": "IEEE Transactions on Systems Science and Cybernetics",
+          "link": {
+            "label": "doi:10.1109/TSSC.1968.300136",
+            "url": "https://doi.org/10.1109/TSSC.1968.300136"
+          },
+          "usedIn": "02_ALGORITMOS · A*; 08_ROBOTICA · Shakey"
+        },
+        {
+          "id": "fikesnilsson1971",
+          "year": "1971",
+          "authors": "Fikes, Richard E.; Nilsson, Nils J.",
+          "title": "STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving",
+          "publication": "Artificial Intelligence, Vol. 2",
+          "link": {
+            "label": "doi:10.1016/0004-3702(71)90010-5",
+            "url": "https://doi.org/10.1016/0004-3702(71)90010-5"
+          },
+          "usedIn": "02_ALGORITMOS · STRIPS; 08_ROBOTICA · Shakey"
+        },
+        {
+          "id": "lighthill1973",
+          "year": "1973",
+          "authors": "Lighthill, James; UK Science Research Council",
+          "title": "Artificial Intelligence: A General Survey · historical assessment",
+          "publication": "UK Parliament / House of Lords review",
+          "link": {
+            "label": "publications.parliament.uk/.../10005.htm",
+            "url": "https://publications.parliament.uk/pa/ld201719/ldselect/ldai/100/10005.htm"
+          },
+          "usedIn": "11_IA · primer invierno"
+        },
+        {
+          "id": "stanfordai100winter",
+          "year": "2016/2021",
+          "authors": "Stanford AI100",
+          "title": "A Short History of AI · 2021 annotations",
+          "publication": "One Hundred Year Study on Artificial Intelligence",
+          "link": {
+            "label": "ai100.stanford.edu/.../short-history-ai",
+            "url": "https://ai100.stanford.edu/2016-report/appendix-i-short-history-ai/with-2021-annotations"
+          },
+          "usedIn": "11_IA · segundo invierno"
+        },
+        {
+          "id": "smith1986slam",
+          "year": "1986",
+          "authors": "Smith, Randall C.; Self, Matthew; Cheeseman, Peter",
+          "title": "Estimating Uncertain Spatial Relationships in Robotics",
+          "publication": "UAI 1986 / reprint",
+          "link": {
+            "label": "arXiv:1304.3111",
+            "url": "https://arxiv.org/abs/1304.3111"
+          },
+          "usedIn": "08_ROBOTICA · SLAM / mapa estocástico"
+        },
+        {
+          "id": "prometheus1994",
+          "year": "1994",
+          "authors": "PROMETHEUS consortium",
+          "title": "PROMETHEUS: Finale for the Future",
+          "publication": "Transport Research International Documentation",
+          "link": {
+            "label": "trid.trb.org/View/415491",
+            "url": "https://trid.trb.org/View/415491"
+          },
+          "usedIn": "08_ROBOTICA · VaMP/VITA-2"
+        },
+        {
+          "id": "thrun2006stanley",
+          "year": "2006",
+          "authors": "Thrun, Sebastian et al.",
+          "title": "Stanley: The Robot that Won the DARPA Grand Challenge",
+          "publication": "Journal of Field Robotics",
+          "link": {
+            "label": "robots.stanford.edu/papers/thrun.stanley05.html",
+            "url": "https://robots.stanford.edu/papers/thrun.stanley05.html"
+          },
+          "usedIn": "08_ROBOTICA · Stanley 2005"
+        },
+        {
+          "id": "ibmwatson2011",
+          "year": "2011",
+          "authors": "IBM Research",
+          "title": "IBM Watson to watsonx · historical milestone",
+          "publication": "IBM official history",
+          "link": {
+            "label": "ibm.com/watson",
+            "url": "https://www.ibm.com/watson"
+          },
+          "usedIn": "11_IA · Watson / Jeopardy!"
+        },
+        {
+          "id": "openai2015",
+          "year": "2015",
+          "authors": "Brockman, Greg; Sutskever, Ilya; OpenAI",
+          "title": "Introducing OpenAI",
+          "publication": "OpenAI official announcement",
+          "link": {
+            "label": "openai.com/index/introducing-openai/",
+            "url": "https://openai.com/index/introducing-openai/"
+          },
+          "usedIn": "11_IA · contexto institucional"
+        },
+        {
+          "id": "nobelphysics2024",
+          "year": "2024",
+          "authors": "Royal Swedish Academy of Sciences",
+          "title": "The Nobel Prize in Physics 2024",
+          "publication": "NobelPrize.org",
+          "link": {
+            "label": "nobelprize.org/prizes/physics/2024/summary/",
+            "url": "https://www.nobelprize.org/prizes/physics/2024/summary/"
+          },
+          "usedIn": "11_IA · Hopfield y Hinton"
+        },
+        {
+          "id": "nobelchemistry2024",
+          "year": "2024",
+          "authors": "Royal Swedish Academy of Sciences",
+          "title": "The Nobel Prize in Chemistry 2024",
+          "publication": "NobelPrize.org",
+          "link": {
+            "label": "nobelprize.org/prizes/chemistry/2024/summary/",
+            "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+          },
+          "usedIn": "11_IA · Baker, Hassabis y Jumper"
+        },
+        {
+          "id": "chinook2007",
+          "year": "2007",
+          "authors": "Schaeffer, Jonathan et al.; University of Alberta",
+          "title": "Chinook · Project Milestones / Checkers is Solved",
+          "publication": "University of Alberta Games Group",
+          "link": {
+            "label": "webdocs.cs.ualberta.ca/~chinook/project/milestones.html",
+            "url": "https://webdocs.cs.ualberta.ca/~chinook/project/milestones.html"
+          },
+          "usedIn": "11_IA · recuadro juegos"
+        },
+        {
+          "id": "libratus2017",
+          "year": "2017",
+          "authors": "Brown, Noam; Sandholm, Tuomas",
+          "title": "Libratus · Inner Workings of Victorious Poker AI",
+          "publication": "Carnegie Mellon University / Science",
+          "link": {
+            "label": "csd.cmu.edu/news/...libratus",
+            "url": "https://csd.cmu.edu/news/carnegie-mellon-reveals-inner-workings-of-victorious-poker-ai"
+          },
+          "usedIn": "11_IA · recuadro juegos"
+        },
+        {
+          "id": "anthropic2026opus47",
+          "year": "2026",
+          "authors": "Anthropic",
+          "title": "Introducing Claude Opus 4.7",
+          "publication": "Anthropic official announcement, 16 Apr 2026",
+          "link": {
+            "label": "anthropic.com/news/claude-opus-4-7",
+            "url": "https://www.anthropic.com/news/claude-opus-4-7"
+          },
+          "usedIn": "11_IA · Claude Opus 4.7"
+        },
+        {
+          "id": "bellman1957",
+          "year": "1957",
+          "authors": "Bellman, Richard",
+          "title": "A Markovian Decision Process",
+          "publication": "Indiana University Mathematics Journal, Vol. 6, No. 4",
+          "link": {
+            "label": "iumj.org/article/1116/",
+            "url": "https://iumj.org/article/1116/"
+          },
+          "usedIn": "02_ALGORITMOS · procesos de decisión de Markov; 11_IA · Q-learning"
+        },
+        {
+          "id": "samuel1959",
+          "year": "1959",
+          "authors": "Samuel, Arthur L.",
+          "title": "Some Studies in Machine Learning Using the Game of Checkers",
+          "publication": "IBM Journal of Research and Development, Vol. 3, No. 3",
+          "link": {
+            "label": "doi:10.1147/rd.33.0210",
+            "url": "https://doi.org/10.1147/rd.33.0210"
+          },
+          "usedIn": "11_IA · Samuel Checkers"
+        },
+        {
+          "id": "fukushima1980",
+          "year": "1980",
+          "authors": "Fukushima, Kunihiko",
+          "title": "Neocognitron: A Self-organizing Neural Network Model for a Mechanism of Pattern Recognition Unaffected by Shift in Position",
+          "publication": "Biological Cybernetics, Vol. 36",
+          "link": {
+            "label": "doi:10.1007/BF00344251",
+            "url": "https://doi.org/10.1007/BF00344251"
+          },
+          "usedIn": "11_IA · Neocognitron"
+        },
+        {
+          "id": "pearl1986",
+          "year": "1986",
+          "authors": "Pearl, Judea",
+          "title": "Fusion, Propagation, and Structuring in Belief Networks",
+          "publication": "Artificial Intelligence, Vol. 29, No. 3",
+          "link": {
+            "label": "doi:10.1016/0004-3702(86)90072-X",
+            "url": "https://doi.org/10.1016/0004-3702(86)90072-X"
+          },
+          "usedIn": "11_IA · redes bayesianas"
+        },
+        {
+          "id": "watkinsdayan1992",
+          "year": "1992",
+          "authors": "Watkins, Christopher J. C. H.; Dayan, Peter",
+          "title": "Q-learning",
+          "publication": "Machine Learning, Vol. 8",
+          "link": {
+            "label": "doi:10.1007/BF00992698",
+            "url": "https://doi.org/10.1007/BF00992698"
+          },
+          "usedIn": "11_IA · Q-learning; 02_ALGORITMOS · Bellman"
+        },
+        {
+          "id": "cortesvapnik1995",
+          "year": "1995",
+          "authors": "Cortes, Corinna; Vapnik, Vladimir",
+          "title": "Support-Vector Networks",
+          "publication": "Machine Learning, Vol. 20",
+          "link": {
+            "label": "doi:10.1007/BF00994018",
+            "url": "https://doi.org/10.1007/BF00994018"
+          },
+          "usedIn": "11_IA · máquinas de vectores soporte"
+        },
+        {
+          "id": "hochreiterschmidhuber1997",
+          "year": "1997",
+          "authors": "Hochreiter, Sepp; Schmidhuber, Jürgen",
+          "title": "Long Short-Term Memory",
+          "publication": "Neural Computation, Vol. 9, No. 8",
+          "link": {
+            "label": "doi:10.1162/neco.1997.9.8.1735",
+            "url": "https://doi.org/10.1162/neco.1997.9.8.1735"
+          },
+          "usedIn": "11_IA · LSTM"
+        },
+        {
+          "id": "deepthinkimo2025",
+          "year": "2025",
+          "authors": "Google DeepMind",
+          "title": "Advanced Version of Gemini with Deep Think Officially Achieves Gold-medal Standard at the International Mathematical Olympiad",
+          "publication": "Official research announcement",
+          "link": {
+            "label": "deepmind.google/blog/...international-mathematical-olympiad/",
+            "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+          },
+          "usedIn": "01_LOGICA · Gemini Deep Think"
+        },
+        {
+          "id": "aardvark2025",
+          "year": "2025",
+          "authors": "Allen, Anna; Markou, Stratis; Tebbutt, Will et al.",
+          "title": "End-to-end Data-driven Weather Prediction",
+          "publication": "Nature, Vol. 641",
+          "link": {
+            "label": "doi:10.1038/s41586-025-08897-0",
+            "url": "https://doi.org/10.1038/s41586-025-08897-0"
+          },
+          "usedIn": "15_SIMULACION · Aardvark Weather"
+        },
+        {
+          "id": "alphagenome2026",
+          "year": "2026",
+          "authors": "Avsec, Žiga; Latysheva, Natasha; Cheng, Jun et al.",
+          "title": "Advancing Regulatory Variant Effect Prediction with AlphaGenome",
+          "publication": "Nature, Vol. 649",
+          "link": {
+            "label": "doi:10.1038/s41586-025-10014-0",
+            "url": "https://doi.org/10.1038/s41586-025-10014-0"
+          },
+          "usedIn": "11_IA · AlphaGenome"
+        },
+        {
+          "id": "gendershades2018",
+          "year": "2018",
+          "authors": "Buolamwini, Joy; Gebru, Timnit",
+          "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+          "publication": "Proceedings of Machine Learning Research, Vol. 81",
+          "link": {
+            "label": "proceedings.mlr.press/v81/buolamwini18a.html",
+            "url": "https://proceedings.mlr.press/v81/buolamwini18a.html"
+          },
+          "usedIn": "Eje editorial IA y sociedad · evaluación desagregada"
+        },
+        {
+          "id": "datasheets2021",
+          "year": "2021",
+          "authors": "Gebru, Timnit; Morgenstern, Jamie; Vecchione, Briana et al.",
+          "title": "Datasheets for Datasets",
+          "publication": "Communications of the ACM, Vol. 64, No. 12",
+          "link": {
+            "label": "microsoft.com/research/publication/datasheets-for-datasets/",
+            "url": "https://www.microsoft.com/en-us/research/publication/datasheets-for-datasets/"
+          },
+          "usedIn": "Eje editorial IA y sociedad · documentación de datos"
+        },
+        {
+          "id": "euaiact2024",
+          "year": "2024",
+          "authors": "Comisión Europea",
+          "title": "European Artificial Intelligence Act Comes into Force",
+          "publication": "European Commission, 1 August 2024",
+          "link": {
+            "label": "commission.europa.eu/.../ai-act-enters-force-2024-08-01_en",
+            "url": "https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en"
+          },
+          "usedIn": "Eje editorial IA y sociedad · regulación por riesgo"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "B · Libros y monografías",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "authors",
+          "label": "Autor(es)"
+        },
+        {
+          "key": "title",
+          "label": "Título"
+        },
+        {
+          "key": "publisher",
+          "label": "Editorial"
+        },
+        {
+          "key": "link",
+          "label": "ISBN/URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "walsh2025",
+          "year": "2025",
+          "authors": "Walsh, Toby",
+          "title": "The Shortest History of AI: The Six Essential Ideas That Animate It",
+          "publisher": "Pan Macmillan / The Experiment",
+          "link": {
+            "label": "ISBN 9789361132254",
+            "url": "https://www.panmacmillan.com/authors/toby-walsh/the-shortest-history-of-ai/9789361132254"
+          },
+          "usedIn": "Auditoría IA 2026 · contraste editorial"
+        },
+        {
+          "id": "knuth_taocp1",
+          "year": "1968",
+          "authors": "Knuth, Donald E.",
+          "title": "The Art of Computer Programming, Vol. 1: Fundamental Algorithms",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-03801-0"
+          },
+          "usedIn": "02_ALGORITMOS; 01_LOGICA"
+        },
+        {
+          "id": "knuth_taocp2",
+          "year": "1969",
+          "authors": "Knuth, Donald E.",
+          "title": "The Art of Computer Programming, Vol. 2: Seminumerical Algorithms",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-03822-5"
+          },
+          "usedIn": "02_ALGORITMOS"
+        },
+        {
+          "id": "knuth_taocp3",
+          "year": "1973",
+          "authors": "Knuth, Donald E.",
+          "title": "The Art of Computer Programming, Vol. 3: Sorting and Searching",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-03803-4"
+          },
+          "usedIn": "02_ALGORITMOS"
+        },
+        {
+          "id": "krbook",
+          "year": "1978",
+          "authors": "Kernighan, Brian W.; Ritchie, Dennis M.",
+          "title": "The C Programming Language",
+          "publisher": "Prentice Hall",
+          "link": {
+            "label": "ISBN 978-0-13-110362-7"
+          },
+          "usedIn": "05_SOFTWARE · C"
+        },
+        {
+          "id": "brooks1975",
+          "year": "1975",
+          "authors": "Brooks, Frederick P. Jr.",
+          "title": "The Mythical Man-Month: Essays on Software Engineering",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-00650-6"
+          },
+          "usedIn": "03_ARQUITECTURA · IBM S/360"
+        },
+        {
+          "id": "minsky1986society",
+          "year": "1986",
+          "authors": "Minsky, Marvin L.",
+          "title": "The Society of Mind",
+          "publisher": "Simon & Schuster",
+          "link": {
+            "label": "ISBN 978-0-671-60740-1"
+          },
+          "usedIn": "11_IA · sistemas expertos contexto"
+        },
+        {
+          "id": "knuth_tex",
+          "year": "1984",
+          "authors": "Knuth, Donald E.",
+          "title": "The TeXbook",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-13448-3"
+          },
+          "usedIn": "02_ALGORITMOS (TeX side project)"
+        },
+        {
+          "id": "hennessy2011",
+          "year": "2011",
+          "authors": "Patterson, David A.; Hennessy, John L.",
+          "title": "Computer Organization and Design: The Hardware/Software Interface (4th ed.)",
+          "publisher": "Morgan Kaufmann",
+          "link": {
+            "label": "ISBN 978-0-12-374493-7"
+          },
+          "usedIn": "07_MICRO_PC · RISC referencia"
+        },
+        {
+          "id": "pearce2006",
+          "year": "2006",
+          "authors": "Stroustrup, Bjarne",
+          "title": "A History of C++",
+          "publisher": "en: History of Programming Languages II (ed. Wexelblat), ACM Press",
+          "link": {
+            "label": "ISBN 978-0-201-89502-5"
+          },
+          "usedIn": "06_PARADIGMAS · C++"
+        },
+        {
+          "id": "stroustrup1985",
+          "year": "1985",
+          "authors": "Stroustrup, Bjarne",
+          "title": "The C++ Programming Language",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-12078-3"
+          },
+          "usedIn": "06_PARADIGMAS · C++"
+        },
+        {
+          "id": "beck1999xp",
+          "year": "1999",
+          "authors": "Beck, Kent",
+          "title": "Extreme Programming Explained: Embrace Change",
+          "publisher": "Addison-Wesley",
+          "link": {
+            "label": "ISBN 978-0-201-61641-5"
+          },
+          "usedIn": "06_PARADIGMAS · TDD/XP"
+        },
+        {
+          "id": "nielsen2010",
+          "year": "2010",
+          "authors": "Nielsen, Michael A.; Chuang, Isaac L.",
+          "title": "Quantum Computation and Quantum Information (10th anniversary ed.)",
+          "publisher": "Cambridge University Press",
+          "link": {
+            "label": "ISBN 978-1-107-00217-3"
+          },
+          "usedIn": "13_CUANTICA · referencia general"
+        },
+        {
+          "id": "russel2020",
+          "year": "2020",
+          "authors": "Russell, Stuart; Norvig, Peter",
+          "title": "Artificial Intelligence: A Modern Approach (4th ed.)",
+          "publisher": "Pearson",
+          "link": {
+            "label": "ISBN 978-0-13-468168-3"
+          },
+          "usedIn": "11_IA · referencia general IA"
+        },
+        {
+          "id": "gleick2011",
+          "year": "2011",
+          "authors": "Gleick, James",
+          "title": "The Information: A History, A Theory, A Flood",
+          "publisher": "Pantheon Books",
+          "link": {
+            "label": "ISBN 978-0-375-42372-7"
+          },
+          "usedIn": "01_LOGICA · Shannon contexto"
+        },
+        {
+          "id": "reidl2024robots",
+          "year": "2014",
+          "authors": "Bekey, George A.",
+          "title": "Autonomous Robots: From Biological Inspiration to Implementation and Control",
+          "publisher": "MIT Press",
+          "link": {
+            "label": "ISBN 978-0-262-02578-1"
+          },
+          "usedIn": "08_ROBOTICA · referencia robótica"
+        },
+        {
+          "id": "waldrop1992",
+          "year": "1992",
+          "authors": "Waldrop, M. Mitchell",
+          "title": "The Dream Machine: J.C.R. Licklider and the Revolution That Made Computing Personal",
+          "publisher": "Viking",
+          "link": {
+            "label": "ISBN 978-0-670-89095-2"
+          },
+          "usedIn": "09_INTERNET · ARPANET contexto"
+        },
+        {
+          "id": "voneumann_autom",
+          "year": "1966",
+          "authors": "von Neumann, John (ed. Burks, Arthur W.)",
+          "title": "Theory of Self-Reproducing Automata",
+          "publisher": "University of Illinois Press",
+          "link": {
+            "label": "https://archive.org/details/theoryofselfrepr00vonn",
+            "url": "https://archive.org/details/theoryofselfrepr00vonn"
+          },
+          "usedIn": "03_ARQUITECTURA · autómatas"
+        },
+        {
+          "id": "church_calc",
+          "year": "1941",
+          "authors": "Church, Alonzo",
+          "title": "The Calculi of Lambda-Conversion",
+          "publisher": "Princeton University Press (Annals of Mathematics Studies No. 6)",
+          "link": {
+            "label": "ISBN (reprint) 978-0-691-08394-0"
+          },
+          "usedIn": "01_LOGICA · lambda calculus libro"
+        },
+        {
+          "id": "deutsch_fabric",
+          "year": "1997",
+          "authors": "Deutsch, David",
+          "title": "The Fabric of Reality",
+          "publisher": "Penguin Press",
+          "link": {
+            "label": "ISBN 978-0-14-027541-4"
+          },
+          "usedIn": "13_CUANTICA · contexto computación cuántica"
+        },
+        {
+          "id": "wiener1948",
+          "year": "1948",
+          "authors": "Wiener, Norbert",
+          "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+          "publisher": "MIT Press",
+          "link": {
+            "label": "mitpress.mit.edu/9780262730099/cybernetics/",
+            "url": "https://mitpress.mit.edu/9780262730099/cybernetics/"
+          },
+          "usedIn": "11_IA · cibernética; 08_ROBOTICA · retroalimentación"
+        },
+        {
+          "id": "hebb1949",
+          "year": "1949",
+          "authors": "Hebb, Donald O.",
+          "title": "The Organization of Behavior: A Neuropsychological Theory",
+          "publisher": "Wiley",
+          "link": {
+            "label": "pure.mpg.de/view/item_2346268_3",
+            "url": "https://pure.mpg.de/view/item_2346268_3"
+          },
+          "usedIn": "11_IA · aprendizaje hebbiano"
+        },
+        {
+          "id": "nilsson2010",
+          "year": "2010",
+          "authors": "Nilsson, Nils J.",
+          "title": "The Quest for Artificial Intelligence: A History of Ideas and Achievements",
+          "publisher": "Cambridge University Press",
+          "link": {
+            "label": "ai.stanford.edu/~nilsson/qai.html",
+            "url": "https://ai.stanford.edu/~nilsson/qai.html"
+          },
+          "usedIn": "Contraste ampliado de historia de la IA"
+        },
+        {
+          "id": "wooldridge2021",
+          "year": "2021",
+          "authors": "Wooldridge, Michael",
+          "title": "A Brief History of Artificial Intelligence: What It Is, Where We Are, and Where We Are Going",
+          "publisher": "Flatiron Books / Macmillan",
+          "link": {
+            "label": "us.macmillan.com/books/.../abriefhistoryofartificialintelligence/",
+            "url": "https://us.macmillan.com/books/9781250770745/abriefhistoryofartificialintelligence/"
+          },
+          "usedIn": "Contraste ampliado de historia de la IA"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "C · White papers y technical reports",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "authors",
+          "label": "Autor(es)/Org"
+        },
+        {
+          "key": "title",
+          "label": "Título"
+        },
+        {
+          "key": "type",
+          "label": "Tipo"
+        },
+        {
+          "key": "link",
+          "label": "URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "edvac1945",
+          "year": "1945",
+          "authors": "von Neumann, John",
+          "title": "First Draft of a Report on the EDVAC",
+          "type": "Technical report, Moore School, Univ. Pennsylvania",
+          "link": {
+            "label": "https://archive.org/details/firstdraftofrepo00vonn",
+            "url": "https://archive.org/details/firstdraftofrepo00vonn"
+          },
+          "usedIn": "03_ARQUITECTURA · programa almacenado"
+        },
+        {
+          "id": "bernerslee1991",
+          "year": "1991",
+          "authors": "Berners-Lee, Tim",
+          "title": "WorldWideWeb: Proposal for a HyperText Project",
+          "type": "CERN internal proposal",
+          "link": {
+            "label": "https://info.cern.ch/hypertext/WWW/Proposal.html",
+            "url": "https://info.cern.ch/hypertext/WWW/Proposal.html"
+          },
+          "usedIn": "09_INTERNET · WWW"
+        },
+        {
+          "id": "nvidia_volta2017",
+          "year": "2017",
+          "authors": "NVIDIA Corporation",
+          "title": "NVIDIA Tesla V100 GPU Architecture Whitepaper",
+          "type": "NVIDIA Whitepaper WP-08608-001_v1.1",
+          "link": {
+            "label": "https://images.nvidia.com/content/volta-architecture/pdf/…",
+            "url": "https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf"
+          },
+          "usedIn": "12_PARALELISMO · Tensor Cores / Volta"
+        },
+        {
+          "id": "nvidia_blackwell2024",
+          "year": "2024",
+          "authors": "NVIDIA Corporation",
+          "title": "NVIDIA Blackwell Architecture Technical Brief",
+          "type": "NVIDIA Whitepaper",
+          "link": {
+            "label": "https://www.nvidia.com/en-us/data-center/technologies/bla…",
+            "url": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/"
+          },
+          "usedIn": "12_PARALELISMO · GPU cadena"
+        },
+        {
+          "id": "nvidia_rubin2026",
+          "year": "2026",
+          "authors": "NVIDIA Corporation",
+          "title": "NVIDIA Rubin Architecture Announcement",
+          "type": "Press release / GTC 2025",
+          "link": {
+            "label": "https://www.nvidia.com/en-us/data-center/solutions/hopper…",
+            "url": "https://www.nvidia.com/en-us/data-center/solutions/hopper-architecture/"
+          },
+          "usedIn": "12_PARALELISMO · Rubin (confidence: medium)"
+        },
+        {
+          "id": "nvidia_cosmos2025",
+          "year": "2025",
+          "authors": "NVIDIA Corporation",
+          "title": "NVIDIA Cosmos: World Foundation Model Platform",
+          "type": "Technical announcement / CES 2025",
+          "link": {
+            "label": "https://www.nvidia.com/en-us/ai/cosmos/",
+            "url": "https://www.nvidia.com/en-us/ai/cosmos/"
+          },
+          "usedIn": "15_SIMULACION · Cosmos"
+        },
+        {
+          "id": "apple_m1_2020",
+          "year": "2020",
+          "authors": "Apple Inc.",
+          "title": "Apple Unleashes M1 (press release)",
+          "type": "Press release",
+          "link": {
+            "label": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+            "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+          },
+          "usedIn": "07_MICRO_PC · Apple M1"
+        },
+        {
+          "id": "ibm_quantum_roadmap",
+          "year": "2020",
+          "authors": "IBM Quantum",
+          "title": "IBM Quantum Development Roadmap",
+          "type": "IBM Quantum (online document)",
+          "link": {
+            "label": "https://research.ibm.com/blog/ibm-quantum-roadmap",
+            "url": "https://research.ibm.com/blog/ibm-quantum-roadmap"
+          },
+          "usedIn": "13_CUANTICA · IBM Heron / Cockatoo"
+        },
+        {
+          "id": "microsoft_majorana2025",
+          "year": "2025",
+          "authors": "Microsoft",
+          "title": "Microsoft unveils Majorana 1",
+          "type": "Microsoft Azure Quantum announcement",
+          "link": {
+            "label": "azure.microsoft.com/.../microsoft-unveils-majorana-1",
+            "url": "https://azure.microsoft.com/en-us/blog/quantum/2025/02/19/microsoft-unveils-majorana-1-the-worlds-first-quantum-processor-powered-by-topological-qubits/"
+          },
+          "usedIn": "13_CUANTICA · anuncio corporativo y arquitectura reclamada"
+        },
+        {
+          "id": "frontier_ornl2022",
+          "year": "2022",
+          "authors": "HPE / ORNL",
+          "title": "Frontier: HPE Cray EX System at Oak Ridge National Laboratory",
+          "type": "HPE White Paper",
+          "link": {
+            "label": "https://www.hpe.com/h20195/v2/getpdf.aspx/a50001948enw.pdf",
+            "url": "https://www.hpe.com/h20195/v2/getpdf.aspx/a50001948enw.pdf"
+          },
+          "usedIn": "14_SUPERCOMPUTACION · Frontier"
+        },
+        {
+          "id": "gnu_manifesto",
+          "year": "1985",
+          "authors": "Stallman, Richard M.",
+          "title": "The GNU Manifesto",
+          "type": "Dr. Dobb's Journal / FSF",
+          "link": {
+            "label": "https://www.gnu.org/gnu/manifesto.html",
+            "url": "https://www.gnu.org/gnu/manifesto.html"
+          },
+          "usedIn": "05_SOFTWARE · GNU"
+        },
+        {
+          "id": "gpl_v1",
+          "year": "1989",
+          "authors": "Free Software Foundation",
+          "title": "GNU General Public License v1",
+          "type": "FSF",
+          "link": {
+            "label": "https://www.gnu.org/licenses/old-licenses/gpl-1.0.html",
+            "url": "https://www.gnu.org/licenses/old-licenses/gpl-1.0.html"
+          },
+          "usedIn": "05_SOFTWARE · GPL / copyleft"
+        },
+        {
+          "id": "k8s_2014",
+          "year": "2014",
+          "authors": "Burns, Brendan; Grant, Brian; Oppenheimer, David; Brewer, Eric; Wilkes, John",
+          "title": "Borg, Omega, and Kubernetes",
+          "type": "ACM Queue, Vol. 14 (2016) / Google technical memo (2014)",
+          "link": {
+            "label": "https://doi.org/10.1145/2898442.2898444",
+            "url": "https://doi.org/10.1145/2898442.2898444"
+          },
+          "usedIn": "09_INTERNET · Kubernetes"
+        },
+        {
+          "id": "docker2013",
+          "year": "2013",
+          "authors": "Hykes, Solomon",
+          "title": "The Future of Linux Containers (PyCon 2013 lightning talk transcript)",
+          "type": "PyCon US 2013",
+          "link": {
+            "label": "https://www.youtube.com/watch?v=wW9CAH9nSLs",
+            "url": "https://www.youtube.com/watch?v=wW9CAH9nSLs"
+          },
+          "usedIn": "05_SOFTWARE · Docker"
+        },
+        {
+          "id": "ibm_systemr",
+          "year": "1979",
+          "authors": "Chamberlin, Donald D. et al.",
+          "title": "A History and Evaluation of System R",
+          "type": "Communications of the ACM, Vol. 24, No. 10",
+          "link": {
+            "label": "https://doi.org/10.1145/358769.358784",
+            "url": "https://doi.org/10.1145/358769.358784"
+          },
+          "usedIn": "10_DATA · System R / SQL"
+        },
+        {
+          "id": "aws_launch2006",
+          "year": "2006",
+          "authors": "Amazon Web Services",
+          "title": "Amazon S3 / EC2 launch press releases",
+          "type": "AWS Press Room",
+          "link": {
+            "label": "https://aws.amazon.com/about-aws/whats-new/",
+            "url": "https://aws.amazon.com/about-aws/whats-new/"
+          },
+          "usedIn": "09_INTERNET · AWS cloud"
+        },
+        {
+          "id": "bc_copilot2021",
+          "year": "2021",
+          "authors": "GitHub / OpenAI",
+          "title": "GitHub Copilot: Your AI Pair Programmer (Technical Preview)",
+          "type": "GitHub Blog",
+          "link": {
+            "label": "https://github.blog/news-insights/product-news/introducin…",
+            "url": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/"
+          },
+          "usedIn": "05_SOFTWARE · GitHub Copilot"
+        },
+        {
+          "id": "anthropic_claude2023",
+          "year": "2023",
+          "authors": "Anthropic",
+          "title": "Claude's Model Card",
+          "type": "Anthropic",
+          "link": {
+            "label": "https://www.anthropic.com/research",
+            "url": "https://www.anthropic.com/research"
+          },
+          "usedIn": "11_IA · Claude modelos"
+        },
+        {
+          "id": "openai_chatgpt2022",
+          "year": "2022",
+          "authors": "OpenAI",
+          "title": "Introducing ChatGPT",
+          "type": "OpenAI Blog",
+          "link": {
+            "label": "https://openai.com/blog/chatgpt",
+            "url": "https://openai.com/blog/chatgpt"
+          },
+          "usedIn": "11_IA · ChatGPT"
+        },
+        {
+          "id": "deepmind_alphaproof2024",
+          "year": "2024",
+          "authors": "DeepMind",
+          "title": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+          "type": "DeepMind Blog",
+          "link": {
+            "label": "https://deepmind.google/discover/blog/ai-solves-imo-probl…",
+            "url": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/"
+          },
+          "usedIn": "01_LOGICA · AlphaProof"
+        },
+        {
+          "id": "pi0_phys2024",
+          "year": "2024",
+          "authors": "Physical Intelligence",
+          "title": "π0: Our First Generalist Robot Policy",
+          "type": "Physical Intelligence Blog",
+          "link": {
+            "label": "https://www.physicalintelligence.company/blog/pi0",
+            "url": "https://www.physicalintelligence.company/blog/pi0"
+          },
+          "usedIn": "08_ROBOTICA · π0"
+        },
+        {
+          "id": "raspberry_pi",
+          "year": "2012",
+          "authors": "Raspberry Pi Foundation",
+          "title": "Raspberry Pi: A $25 ARM GNU/Linux box for kids",
+          "type": "Original announcement",
+          "link": {
+            "label": "https://www.raspberrypi.com/about/",
+            "url": "https://www.raspberrypi.com/about/"
+          },
+          "usedIn": "07_MICRO_PC · Raspberry Pi"
+        },
+        {
+          "id": "alphaevolve2025",
+          "year": "2025",
+          "authors": "Novikov, Alexander; Vũ, Ngân; Eisenberger, Marvin et al. (Google DeepMind)",
+          "title": "AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery",
+          "type": "White paper / arXiv preprint",
+          "link": {
+            "label": "arXiv:2506.13131",
+            "url": "https://arxiv.org/abs/2506.13131"
+          },
+          "usedIn": "02_ALGORITMOS · AlphaEvolve (evidencia provisional)"
+        },
+        {
+          "id": "aiindex2026",
+          "year": "2026",
+          "authors": "Stanford Institute for Human-Centered AI",
+          "title": "AI Index Report 2026",
+          "type": "Annual research report",
+          "link": {
+            "label": "hai.stanford.edu/ai-index/2026-ai-index-report",
+            "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+          },
+          "usedIn": "Contraste reciente · ciencia, política y adopción"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "D · Estándares (RFC, IEEE, ISO, ITU)",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "organization",
+          "label": "Org"
+        },
+        {
+          "key": "standard",
+          "label": "Estándar"
+        },
+        {
+          "key": "title",
+          "label": "Título"
+        },
+        {
+          "key": "link",
+          "label": "URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "rfc791",
+          "year": "1981",
+          "organization": "IETF / DARPA",
+          "standard": "RFC 791",
+          "title": "Internet Protocol",
+          "link": {
+            "label": "https://www.rfc-editor.org/rfc/rfc791",
+            "url": "https://www.rfc-editor.org/rfc/rfc791"
+          },
+          "usedIn": "09_INTERNET · TCP/IP"
+        },
+        {
+          "id": "rfc793",
+          "year": "1981",
+          "organization": "IETF / DARPA",
+          "standard": "RFC 793",
+          "title": "Transmission Control Protocol",
+          "link": {
+            "label": "https://www.rfc-editor.org/rfc/rfc793",
+            "url": "https://www.rfc-editor.org/rfc/rfc793"
+          },
+          "usedIn": "09_INTERNET · TCP/IP"
+        },
+        {
+          "id": "rfc1945",
+          "year": "1996",
+          "organization": "IETF",
+          "standard": "RFC 1945",
+          "title": "Hypertext Transfer Protocol — HTTP/1.0",
+          "link": {
+            "label": "https://www.rfc-editor.org/rfc/rfc1945",
+            "url": "https://www.rfc-editor.org/rfc/rfc1945"
+          },
+          "usedIn": "09_INTERNET · WWW / HTTP"
+        },
+        {
+          "id": "rfc2616",
+          "year": "1999",
+          "organization": "IETF",
+          "standard": "RFC 2616",
+          "title": "Hypertext Transfer Protocol — HTTP/1.1",
+          "link": {
+            "label": "https://www.rfc-editor.org/rfc/rfc2616",
+            "url": "https://www.rfc-editor.org/rfc/rfc2616"
+          },
+          "usedIn": "09_INTERNET · HTTP"
+        },
+        {
+          "id": "rfc8446",
+          "year": "2018",
+          "organization": "IETF",
+          "standard": "RFC 8446",
+          "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+          "link": {
+            "label": "https://www.rfc-editor.org/rfc/rfc8446",
+            "url": "https://www.rfc-editor.org/rfc/rfc8446"
+          },
+          "usedIn": "09_INTERNET · criptografía web"
+        },
+        {
+          "id": "ieee80211",
+          "year": "1997",
+          "organization": "IEEE",
+          "standard": "IEEE Std 802.11-1997",
+          "title": "Information Technology — Wireless LAN Medium Access Control and Physical Layer Specifications",
+          "link": {
+            "label": "https://standards.ieee.org/ieee/802.11/7028/",
+            "url": "https://standards.ieee.org/ieee/802.11/7028/"
+          },
+          "usedIn": "09_INTERNET · WiFi (implícito)"
+        },
+        {
+          "id": "iso_c89",
+          "year": "1989",
+          "organization": "ANSI / ISO",
+          "standard": "ANSI X3.159-1989 (C89)",
+          "title": "Programming Language C",
+          "link": {
+            "label": "https://www.iso.org/standard/17782.html",
+            "url": "https://www.iso.org/standard/17782.html"
+          },
+          "usedIn": "05_SOFTWARE · C estándar"
+        },
+        {
+          "id": "iso_cpp98",
+          "year": "1998",
+          "organization": "ISO",
+          "standard": "ISO/IEC 14882:1998",
+          "title": "Programming Language C++",
+          "link": {
+            "label": "https://www.iso.org/standard/25845.html",
+            "url": "https://www.iso.org/standard/25845.html"
+          },
+          "usedIn": "06_PARADIGMAS · C++"
+        },
+        {
+          "id": "ecma262_1997",
+          "year": "1997",
+          "organization": "ECMA International",
+          "standard": "ECMA-262, 1st Edition",
+          "title": "ECMAScript Language Specification",
+          "link": {
+            "label": "https://ecma-international.org/publications-and-standards…",
+            "url": "https://ecma-international.org/publications-and-standards/standards/ecma-262/"
+          },
+          "usedIn": "06_PARADIGMAS · JavaScript"
+        },
+        {
+          "id": "nist_pqc2024",
+          "year": "2024",
+          "organization": "NIST",
+          "standard": "NIST FIPS 203 / 204 / 205",
+          "title": "Post-Quantum Cryptography Standards (ML-KEM, ML-DSA, SLH-DSA)",
+          "link": {
+            "label": "https://csrc.nist.gov/pubs/fips/203/final",
+            "url": "https://csrc.nist.gov/pubs/fips/203/final"
+          },
+          "usedIn": "13_CUANTICA · criptografía post-cuántica"
+        },
+        {
+          "id": "openclspec",
+          "year": "2008",
+          "organization": "Khronos Group",
+          "standard": "OpenCL 1.0 Specification",
+          "title": "https://www.khronos.org/opencl/",
+          "link": {
+            "label": "https://registry.khronos.org/OpenCL/",
+            "url": "https://registry.khronos.org/OpenCL/"
+          },
+          "usedIn": "12_PARALELISMO · OpenCL"
+        },
+        {
+          "id": "usd_spec",
+          "year": "2016",
+          "organization": "Pixar / NVIDIA",
+          "standard": "OpenUSD (Universal Scene Description) Specification",
+          "title": "Pixar Animation Studios / open source",
+          "link": {
+            "label": "https://openusd.org/release/index.html",
+            "url": "https://openusd.org/release/index.html"
+          },
+          "usedIn": "15_SIMULACION · Omniverse"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "E · Manuales técnicos oficiales",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "organization",
+          "label": "Organización"
+        },
+        {
+          "key": "document",
+          "label": "Documento"
+        },
+        {
+          "key": "number",
+          "label": "Número"
+        },
+        {
+          "key": "link",
+          "label": "URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "ibm5324_1982",
+          "year": "1982",
+          "organization": "IBM Corporation",
+          "document": "IBM 5324 Computer Service Manual",
+          "number": "SY34-0241-1",
+          "link": {
+            "label": "https://bitsavers.org/pdf/ibm/system23/fe/SY34-0241-1_IBM…",
+            "url": "https://bitsavers.org/pdf/ibm/system23/fe/SY34-0241-1_IBM_5324_Computer_Service_Manual_May82.pdf"
+          },
+          "usedIn": "Apéndice IBM System/23 · \"máquina que me cambió la vida\""
+        },
+        {
+          "id": "ibm360_principles",
+          "year": "1964",
+          "organization": "IBM Corporation",
+          "document": "IBM System/360 Principles of Operation",
+          "number": "A22-6821-0",
+          "link": {
+            "label": "https://bitsavers.org/pdf/ibm/360/princOps/A22-6821-0_360…",
+            "url": "https://bitsavers.org/pdf/ibm/360/princOps/A22-6821-0_360PrincOps.pdf"
+          },
+          "usedIn": "03_ARQUITECTURA · IBM System/360"
+        },
+        {
+          "id": "ibmpc_techref",
+          "year": "1981",
+          "organization": "IBM Corporation",
+          "document": "IBM Personal Computer Technical Reference",
+          "number": "6025005",
+          "link": {
+            "label": "https://bitsavers.org/pdf/ibm/pc/IBM_PC_Technical_Referen…",
+            "url": "https://bitsavers.org/pdf/ibm/pc/IBM_PC_Technical_Reference_Aug81.pdf"
+          },
+          "usedIn": "07_MICRO_PC · IBM PC 5150"
+        },
+        {
+          "id": "intel4004_datasheet",
+          "year": "1971",
+          "organization": "Intel Corporation",
+          "document": "Intel 4004 Data Sheet",
+          "number": "—",
+          "link": {
+            "label": "https://archive.org/details/Intel4004DataSheetNov1971",
+            "url": "https://archive.org/details/Intel4004DataSheetNov1971"
+          },
+          "usedIn": "07_MICRO_PC · Intel 4004"
+        },
+        {
+          "id": "cray1_1976",
+          "year": "1976",
+          "organization": "Cray Research Inc.",
+          "document": "CRAY-1 Computer System Hardware Reference Manual",
+          "number": "HR-0808",
+          "link": {
+            "label": "https://bitsavers.org/pdf/cray/Cray-1/",
+            "url": "https://bitsavers.org/pdf/cray/Cray-1/"
+          },
+          "usedIn": "14_SUPERCOMPUTACION · Cray-1"
+        },
+        {
+          "id": "univac1_1951",
+          "year": "1951",
+          "organization": "Remington Rand / UNIVAC Division",
+          "document": "UNIVAC I Functional Description",
+          "number": "—",
+          "link": {
+            "label": "https://bitsavers.org/pdf/univac/univac1/",
+            "url": "https://bitsavers.org/pdf/univac/univac1/"
+          },
+          "usedIn": "05_SOFTWARE (Hopper context, UNIVAC)"
+        },
+        {
+          "id": "pdp11_1970",
+          "year": "1970",
+          "organization": "Digital Equipment Corporation",
+          "document": "PDP-11/20 Processor Handbook",
+          "number": "—",
+          "link": {
+            "label": "https://bitsavers.org/pdf/dec/pdp11/",
+            "url": "https://bitsavers.org/pdf/dec/pdp11/"
+          },
+          "usedIn": "08_ROBOTICA · PUMA / contexto minicomputador"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "F · Patents",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "year",
+          "label": "Año"
+        },
+        {
+          "key": "inventors",
+          "label": "Inventor(es)"
+        },
+        {
+          "key": "patentTitle",
+          "label": "Título patente"
+        },
+        {
+          "key": "number",
+          "label": "Número"
+        },
+        {
+          "key": "link",
+          "label": "URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "kilby1964",
+          "year": "1964",
+          "inventors": "Kilby, Jack St. Clair",
+          "patentTitle": "Miniaturized Electronic Circuits",
+          "number": "US3138743",
+          "link": {
+            "label": "https://patents.google.com/patent/US3138743",
+            "url": "https://patents.google.com/patent/US3138743"
+          },
+          "usedIn": "04_ELECTRONICA · circuito integrado (Kilby)"
+        },
+        {
+          "id": "noyce1961",
+          "year": "1961",
+          "inventors": "Noyce, Robert N.",
+          "patentTitle": "Semiconductor Device-and-Lead Structure (planar IC)",
+          "number": "US2981877",
+          "link": {
+            "label": "https://patents.google.com/patent/US2981877",
+            "url": "https://patents.google.com/patent/US2981877"
+          },
+          "usedIn": "04_ELECTRONICA · circuito integrado (Noyce)"
+        },
+        {
+          "id": "rsa_patent",
+          "year": "1983",
+          "inventors": "Rivest, Ron L.; Shamir, Adi; Adleman, Leonard M.",
+          "patentTitle": "Cryptographic Communications System and Method",
+          "number": "US4405829",
+          "link": {
+            "label": "https://patents.google.com/patent/US4405829",
+            "url": "https://patents.google.com/patent/US4405829"
+          },
+          "usedIn": "02_ALGORITMOS · RSA patent (expirada 2000)"
+        },
+        {
+          "id": "devol_unimate",
+          "year": "1961",
+          "inventors": "Devol, George C. Jr.",
+          "patentTitle": "Programmed Article Transfer",
+          "number": "US2988237",
+          "link": {
+            "label": "https://patents.google.com/patent/US2988237",
+            "url": "https://patents.google.com/patent/US2988237"
+          },
+          "usedIn": "08_ROBOTICA · Unimate"
+        },
+        {
+          "id": "transistor1950",
+          "year": "1950",
+          "inventors": "Shockley, William B.",
+          "patentTitle": "Circuit Element Utilizing Semiconductive Material",
+          "number": "US2569347",
+          "link": {
+            "label": "https://patents.google.com/patent/US2569347",
+            "url": "https://patents.google.com/patent/US2569347"
+          },
+          "usedIn": "04_ELECTRONICA · transistor de unión"
+        },
+        {
+          "id": "pagerank1998",
+          "year": "1998",
+          "inventors": "Page, Lawrence",
+          "patentTitle": "Method for Node Ranking in a Linked Database",
+          "number": "US6285999B1",
+          "link": {
+            "label": "https://patents.google.com/patent/US6285999B1",
+            "url": "https://patents.google.com/patent/US6285999B1"
+          },
+          "usedIn": "02_ALGORITMOS · PageRank"
+        },
+        {
+          "id": "gaa_samsung2022",
+          "year": "2022",
+          "inventors": "Samsung Electronics",
+          "patentTitle": "Gate-All-Around (GAA) Transistor Technology",
+          "number": "Various TSMC/Samsung patents (3nm node)",
+          "link": {
+            "label": "https://image-us.samsung.com/SamsungUS/home/computing/mem…",
+            "url": "https://image-us.samsung.com/SamsungUS/home/computing/memory-storage/2022/3nm-gaa-whitepaper.pdf"
+          },
+          "usedIn": "04_ELECTRONICA · transistor GAA"
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "G · Repositorios y archivos digitales",
+      "columns": [
+        {
+          "key": "id",
+          "label": "ID"
+        },
+        {
+          "key": "type",
+          "label": "Tipo"
+        },
+        {
+          "key": "description",
+          "label": "Descripción"
+        },
+        {
+          "key": "link",
+          "label": "URL"
+        },
+        {
+          "key": "usedIn",
+          "label": "Usado en"
+        }
+      ],
+      "entries": [
+        {
+          "id": "bitsavers",
+          "type": "Archive digital",
+          "description": "Mirror de manuales técnicos vintage de computadoras (IBM, DEC, Cray, UNIVAC, Intel, etc.)",
+          "link": {
+            "label": "https://bitsavers.org",
+            "url": "https://bitsavers.org"
+          },
+          "usedIn": "Apéndice IBM 5324; 03_ARQUITECTURA; 07_MICRO_PC; 14_SUPERCOMPUTACION"
+        },
+        {
+          "id": "arxiv",
+          "type": "Preprint server",
+          "description": "Repositorio de preprints académicos (cs.AI, cs.LG, quant-ph, cs.DC)",
+          "link": {
+            "label": "https://arxiv.org",
+            "url": "https://arxiv.org"
+          },
+          "usedIn": "11_IA (múltiples papers); 13_CUANTICA; 12_PARALELISMO"
+        },
+        {
+          "id": "archive_org",
+          "type": "Digital archive",
+          "description": "Internet Archive: libros, revistas, software histórico",
+          "link": {
+            "label": "https://archive.org",
+            "url": "https://archive.org"
+          },
+          "usedIn": "01_LOGICA (Shannon 1948); 03_ARQUITECTURA (von Neumann 1945)"
+        },
+        {
+          "id": "dspace_mit",
+          "type": "Repository",
+          "description": "MIT DSpace — tesis y trabajos técnicos del MIT",
+          "link": {
+            "label": "https://dspace.mit.edu",
+            "url": "https://dspace.mit.edu"
+          },
+          "usedIn": "01_LOGICA (Shannon 1937 tesis)"
+        },
+        {
+          "id": "cern_info",
+          "type": "Archive",
+          "description": "info.cern.ch — primer sitio web y propuestas originales de Berners-Lee",
+          "link": {
+            "label": "https://info.cern.ch",
+            "url": "https://info.cern.ch"
+          },
+          "usedIn": "09_INTERNET · WWW"
+        },
+        {
+          "id": "top500",
+          "type": "Database",
+          "description": "TOP500 — lista semestral de los 500 superordenadores más rápidos del mundo",
+          "link": {
+            "label": "https://www.top500.org",
+            "url": "https://www.top500.org"
+          },
+          "usedIn": "14_SUPERCOMPUTACION · Frontier, El Capitan, Aurora, JUPITER"
+        },
+        {
+          "id": "huggingface",
+          "type": "Repository",
+          "description": "Hugging Face Hub — modelos, datasets y papers de IA abierta",
+          "link": {
+            "label": "https://huggingface.co",
+            "url": "https://huggingface.co"
+          },
+          "usedIn": "11_IA · LLaMA, BERT, modelos open weights"
+        },
+        {
+          "id": "github_linux",
+          "type": "Repository",
+          "description": "Repositorio oficial del kernel Linux (Linus Torvalds)",
+          "link": {
+            "label": "https://github.com/torvalds/linux",
+            "url": "https://github.com/torvalds/linux"
+          },
+          "usedIn": "05_SOFTWARE · Linux kernel"
+        },
+        {
+          "id": "wolfram_nks",
+          "type": "Archive",
+          "description": "wolframscience.com — texto completo de A New Kind of Science",
+          "link": {
+            "label": "https://www.wolframscience.com/nks/",
+            "url": "https://www.wolframscience.com/nks/"
+          },
+          "usedIn": "15_SIMULACION · NKS"
+        },
+        {
+          "id": "homotopy_tt",
+          "type": "Repository",
+          "description": "HoTT Book — texto completo y código fuente",
+          "link": {
+            "label": "https://homotopytypetheory.org/book/",
+            "url": "https://homotopytypetheory.org/book/"
+          },
+          "usedIn": "01_LOGICA · HoTT Book"
+        },
+        {
+          "id": "lean4_mathlib",
+          "type": "Repository",
+          "description": "leanprover-community/mathlib4 — biblioteca matemática para Lean 4",
+          "link": {
+            "label": "https://github.com/leanprover-community/mathlib4",
+            "url": "https://github.com/leanprover-community/mathlib4"
+          },
+          "usedIn": "01_LOGICA · Lean 4 + mathlib"
+        },
+        {
+          "id": "openxemb",
+          "type": "Repository",
+          "description": "Open X-Embodiment dataset y RT-X models",
+          "link": {
+            "label": "https://robotics-transformer-x.github.io",
+            "url": "https://robotics-transformer-x.github.io"
+          },
+          "usedIn": "08_ROBOTICA · cross-embodiment"
+        },
+        {
+          "id": "nist_csrc",
+          "type": "Standards",
+          "description": "NIST Computer Security Resource Center — estándares criptográficos",
+          "link": {
+            "label": "https://csrc.nist.gov",
+            "url": "https://csrc.nist.gov"
+          },
+          "usedIn": "13_CUANTICA · PQC estándares"
+        },
+        {
+          "id": "risc_v_spec",
+          "type": "Specification",
+          "description": "RISC-V International — especificaciones ISA oficiales",
+          "link": {
+            "label": "https://riscv.org/technical/specifications/",
+            "url": "https://riscv.org/technical/specifications/"
+          },
+          "usedIn": "07_MICRO_PC · RISC-V"
+        },
+        {
+          "id": "ibm_quantum_exp",
+          "type": "Platform",
+          "description": "IBM Quantum Experience — acceso cloud a chips cuánticos IBM",
+          "link": {
+            "label": "https://quantum.ibm.com",
+            "url": "https://quantum.ibm.com"
+          },
+          "usedIn": "13_CUANTICA · IBM Heron / Cockatoo"
+        },
+        {
+          "id": "openai_research",
+          "type": "Repository",
+          "description": "OpenAI Research — papers y technical reports",
+          "link": {
+            "label": "https://openai.com/research",
+            "url": "https://openai.com/research"
+          },
+          "usedIn": "11_IA · GPT series, o1, Sora"
+        },
+        {
+          "id": "deepmind_research",
+          "type": "Repository",
+          "description": "Google DeepMind Research — papers y blog posts",
+          "link": {
+            "label": "https://deepmind.google/research",
+            "url": "https://deepmind.google/research"
+          },
+          "usedIn": "11_IA · AlphaGo, AlphaFold, AlphaProof"
+        },
+        {
+          "id": "anthropic_research",
+          "type": "Repository",
+          "description": "Anthropic Research — papers y model cards",
+          "link": {
+            "label": "https://www.anthropic.com/research",
+            "url": "https://www.anthropic.com/research"
+          },
+          "usedIn": "11_IA · Claude; 10_DATA · MCP"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 ---
 columna: ALGORITMOS
 cat: ALG
-nodos_cubiertos: 13
-periodo: 1928 → 2024
+nodos_cubiertos: 17
+periodo: 1928 → 2025
 ---
 
 # ALGORITMOS · De la teoría de juegos al agente que razona
@@ -11,7 +11,7 @@ periodo: 1928 → 2024
 
 ## El arco
 
-La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con la teoría de juegos de Von Neumann, que es la primera formulación matemática de la toma de decisiones bajo incertidumbre. De ahí la cadena avanza por la teoría de la complejidad (¿qué es tratable?), la criptografía (¿cómo proteger la información?), el big data distribuido (¿cómo procesar la web entera?), hasta los algoritmos agénticos de 2024 que combinan búsqueda clásica con LLMs. El patrón: cada era crea un cuello de botella computacional nuevo; la columna ALGORITMOS es la historia de cómo se rompe cada uno. La columna recibe impulsos de LÓGICA (Gödel → Cook-Levin), ELECTRÓNICA (ENIAC hace viable el Monte Carlo), IA (backprop → attention) y genera salidas hacia INTERNET (Dijkstra → routing), CRIPTOGRAFÍA (RSA bajo amenaza Shor) y la propia IA (attention → Transformer).
+La columna ALGORITMOS no empieza con "algoritmos de ordenación": empieza con la teoría de juegos de von Neumann, una formulación matemática de decisiones estratégicas frente a un adversario. Bellman añade después decisiones secuenciales bajo incertidumbre. De ahí la cadena avanza por teoría de la complejidad, criptografía, big data distribuido y atención, hasta los agentes de 2024–2025 que combinan modelos de lenguaje con búsqueda, código y evaluación automática. El patrón: cada era crea un cuello de botella computacional nuevo y la columna registra cómo se intenta romper.
 
 ## La cadena
 
@@ -29,7 +29,17 @@ La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con
 
 Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GPS, no hay planificación de red de telecomunicaciones. Los grafos de redes neuronales también heredan su lógica de recorrido. Dijkstra trabajaba en el Mathematisch Centrum de Ámsterdam con un computador **ARMAC** — es el primer algoritmo diseñado con una aplicación real de computación en mente.
 
-**Conduce a:** ARPANET routing (1969) como aplicación directa · **Depende de:** Complejidad formal de TAOCP (1968) — el análisis riguroso llega después.
+**Conduce a:** A* (1968), ARPANET routing (1969) como aplicación · **Depende de:** teoría de grafos y optimización combinatoria.
+
+---
+
+### 1957 · Bellman · decisión de Markov — Richard Bellman
+
+**Richard Bellman** publica *A Markovian Decision Process* y consolida la **programación dinámica**: dividir una decisión secuencial en subproblemas donde el valor de un estado depende de recompensas inmediatas y valores futuros. Un proceso de decisión de Markov separa estados, acciones, transiciones y recompensas.
+
+Bellman no inventa por sí solo el aprendizaje por refuerzo. Proporciona su gramática matemática: valor, política, horizonte y principio de optimalidad. Décadas después, Q-learning aprenderá esos valores a partir de experiencia sin disponer del modelo de transición.
+
+**Conduce a:** [[11_IA#1992 · Q-learning]], AlphaGo como puente histórico · **Depende de:** optimización, probabilidad y control; conecta con [[11_IA#1948 · Cibernética]]
 
 ---
 
@@ -41,11 +51,31 @@ Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GP
 
 ---
 
+### 1968 · A* · búsqueda heurística — Peter Hart, Nils Nilsson, Bertram Raphael
+
+**Peter Hart**, **Nils Nilsson** y **Bertram Raphael**, en SRI, publican A* en 1968. El algoritmo ordena la exploración de un grafo con `f(n) = g(n) + h(n)`: el coste ya recorrido más una estimación del coste restante. Si la heurística no sobreestima, A* conserva la solución óptima y evita explorar grandes regiones que Dijkstra recorrería.
+
+A* nace en el entorno del proyecto Shakey. Es el puente preciso entre un resultado algorítmico abstracto y un robot que necesita escoger una ruta en un mundo físico. La cronología recibida lo fecha en 1969; el artículo original de IEEE es de 1968.
+
+**Conduce a:** STRIPS (1971), [[08_ROBOTICA#1972 · Shakey · SRI]] · **Depende de:** Dijkstra (1956)
+
+---
+
 ### 1968 · Knuth · TAOCP Vol 1 — Donald Knuth
 
 **Donald Knuth** publica el Vol. 1 de *The Art of Computer Programming* (TAOCP) en 1968, en Stanford. Antes de Knuth, los algoritmos se describían informalmente, sin análisis de coste. Knuth formaliza la notación O() (aunque Landau la había introducido en 1909, Knuth la populariza en CS), el análisis amortizado, y el análisis probabilístico. Inventa MIX, un computador hipotético estándar para análisis comparativo. El Vol. 4B (el más reciente) se publicó en 2022 — el proyecto lleva más de 50 años activo. Knuth interrumpió la redacción en 1977 para crear TeX porque la composición tipográfica de los manuscritos era inaceptable. TeX es ahora el estándar de publicación científica.
 
 **Conduce a:** Cook-Levin (1971), Lean 4 (2021) — antecedente de la formalización matemática como práctica · **Depende de:** Quicksort (1962) y los algoritmos que analiza; Lógica formal como fundamento.
+
+---
+
+### 1971 · STRIPS · planificación — Richard Fikes / Nils Nilsson
+
+**Richard Fikes** y **Nils Nilsson** publican STRIPS en *Artificial Intelligence* en 1971. El sistema representa un estado del mundo, un objetivo y operadores con precondiciones y efectos; después busca una secuencia de acciones que transforme el estado inicial en uno donde el objetivo sea verdadero.
+
+Su importancia no reside solo en Shakey. STRIPS fija el vocabulario de la planificación clásica y llega, con numerosas extensiones, hasta los planificadores de logística, los lenguajes PDDL y los agentes que alternan razonamiento y herramientas. Conviene distinguirlo de A*: A* prioriza por dónde buscar; STRIPS define qué significa actuar y alcanzar una meta.
+
+**Conduce a:** [[08_ROBOTICA#1972 · Shakey · SRI]], Algoritmos agénticos (2024) · **Depende de:** A* (1968), lógica de predicados
 
 ---
 
@@ -83,7 +113,7 @@ Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GP
 
 ### 1998 · PageRank — Larry Page / Sergey Brin
 
-**Larry Page** y **Sergey Brin** (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en enero-abril de 1998. Trabajo iniciado en 1996 como "BackRub". PageRank calcula la importancia de una página web como el eigenvector dominante del grafo de hiperenlaces: una página es importante si páginas importantes enlazan a ella. El algoritmo convierte un problema de búsqueda en un problema de álgebra lineal sobre un grafo de miles de millones de nodos. Page y Brin fundan Google ese mismo año. Sin PageRank, el directorio Yahoo o el AltaVista basado en keywords seguirían siendo la norma.
+**Larry Page** y **Sergey Brin** (Stanford) publican "The Anatomy of a Large-Scale Hypertextual Web Search Engine" en 1998, a partir del proyecto BackRub iniciado en 1996. PageRank estima la importancia de una página a partir de la estructura del grafo de hiperenlaces: importa no solo cuántas páginas enlazan, sino la importancia asignada a esas páginas. Page y Brin fundan Google en 1998; Stanford patenta la tecnología y la licencia a la empresa. PageRank no fue el único componente del buscador, pero sí una innovación fundacional de su clasificación inicial.
 
 **Conduce a:** Google (NET) — aplicación directa; búsqueda semántica · **Depende de:** Dijkstra (1956) — algoritmia sobre grafos como antecedente; TAOCP — cultura del análisis algorítmico riguroso.
 
@@ -107,7 +137,7 @@ Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GP
 
 ### 2017 · Attention — Ashish Vaswani et al.
 
-**Ashish Vaswani**, **Noam Shazeer**, **Niki Parmar**, **Jakob Uszkoreit**, **Llion Jones**, **Aidan N. Gomez**, **Łukasz Kaiser** y **Illia Polosukhin** (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolucioon y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.
+**Ashish Vaswani**, **Noam Shazeer**, **Niki Parmar**, **Jakob Uszkoreit**, **Llion Jones**, **Aidan N. Gomez**, **Łukasz Kaiser** y **Illia Polosukhin** (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolución y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.
 
 **Conduce a:** Transformer (2017) — el paper es simultáneo y sinónimo; Algoritmos agénticos (2024) · **Depende de:** Word2Vec (2013) — embeddings como representación que el attention opera; Nakamoto (2008) — cadena algorítmica formal.
 
@@ -121,14 +151,29 @@ La cadena que va de **ReAct** (Yao et al., Princeton/Google, 2022) a **Tree-of-T
 
 ---
 
+### 2025 · AlphaEvolve · descubrimiento algorítmico — Google DeepMind
+
+**AlphaEvolve** combina modelos Gemini que proponen cambios de código con evaluadores automáticos y un proceso evolutivo que conserva, recombina y refina las soluciones mejor puntuadas. El white paper describe optimizaciones desplegadas en infraestructura de Google y resultados matemáticos verificables, entre ellos procedimientos de multiplicación de matrices.
+
+Su posición debe permanecer explícitamente **provisional**: la fuente principal es un white paper del propio desarrollador, no una evaluación independiente de todo el sistema. Aun así, representa una transición relevante: el agente deja de limitarse a escribir o ejecutar código y explora espacios de algoritmos donde cada propuesta puede comprobarse con una función objetiva.
+
+**Conduce a:** descubrimiento asistido por agentes con verificación automática · **Depende de:** Attention (2017), Algoritmos agénticos (2024) y [[05_SOFTWARE#2024 · Coding agents]]
+
+---
+
 ## Personas clave
 
 | Año | Persona | Aportación | País/Institución |
 |---|---|---|---|
 | 1928 | John von Neumann | Teorema minimax; fundación de la teoría de juegos | Hungría / EE.UU. / Princeton |
 | 1956 | Edsger Dijkstra | Algoritmo de camino más corto en grafos | Países Bajos / Mathematisch Centrum Ámsterdam |
+| 1957 | Richard Bellman | Programación dinámica y procesos de decisión de Markov | EE.UU. / RAND |
 | 1962 | C. A. R. Hoare (Tony Hoare) | Quicksort; patrón divide-and-conquer | Reino Unido / Elliott Brothers |
+| 1968 | Peter Hart | A*; búsqueda heurística óptima | SRI, EE.UU. |
+| 1968 | Nils Nilsson | A* y planificación robótica | SRI, EE.UU. |
+| 1968 | Bertram Raphael | A* y sistema Shakey | SRI, EE.UU. |
 | 1968 | Donald Knuth | TAOCP; notación O(); análisis formal de algoritmos; TeX | EE.UU. / Stanford |
+| 1971 | Richard Fikes | STRIPS; planificación clásica | SRI, EE.UU. |
 | 1971 | Stephen Cook | Teorema Cook-Levin; NP-completitud | Canadá / Universidad de Toronto |
 | 1971 | Leonid Levin | Teorema Cook-Levin (independiente) | URSS / Moscú |
 | 1976 | Whitfield Diffie | Protocolo de intercambio de claves Diffie-Hellman | EE.UU. / Stanford |
@@ -145,6 +190,7 @@ La cadena que va de **ReAct** (Yao et al., Princeton/Google, 2022) a **Tree-of-T
 | 2008 | Satoshi Nakamoto | Protocolo Bitcoin; consenso distribuido sin autoridad central | Identidad desconocida |
 | 2017 | Ashish Vaswani | Mecanismo de atención escalado; paper "Attention Is All You Need" | EE.UU. / Google Brain |
 | 2017 | Noam Shazeer | Co-autor del mecanismo de atención | EE.UU. / Google Brain |
+| 2025 | AlphaEvolve team | Búsqueda evolutiva de código y algoritmos | Google DeepMind |
 
 ---
 
@@ -155,31 +201,36 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[01_LOGICA#1879 · Lógica de predicados]] → Frege influye en Minimax y en Von Neumann
 - ↗ De [[01_LOGICA#1931 · Incompletitud · Entscheidungsproblem]] → Gödel habilita Cook-Levin (los límites de lo demostrable inspiran los límites de lo computable)
 - ↗ De [[04_ELECTRONICA#1946 · ENIAC]] → ENIAC hace viable el Monte Carlo (simulación); hardware que ejecuta los algoritmos
+- ↗ De [[11_IA#1948 · Cibernética]] → control y realimentación como puente hacia la decisión secuencial de Bellman
 - ↗ De [[05_SOFTWARE#1958 · LISP]] → Word2Vec hereda representación simbólica; ecosistema que ejecuta algoritmos
-- ↗ De [[IA#2013 · Word2Vec]] → embeddings que el mecanismo de atención opera
-- ↗ De [[IA#2016 · AlphaGo]] → MCTS demostrado, base de algoritmos agénticos
+- ↗ De [[11_IA#2013 · Word2Vec]] → embeddings que el mecanismo de atención opera
+- ↗ De [[11_IA#2016 · AlphaGo]] → MCTS demostrado, base de algoritmos agénticos
 
 Lo que esta columna **aporta** a otras columnas:
 
-- ↘ De Dijkstra (1956) → habilita [[NET#1969 · ARPANET]] — routing de internet
-- ↘ De Cook-Levin (1971) → habilita [[CUA#1994 · Algoritmo de Shor]] — complejidad computacional de la factorización
-- ↘ De RSA (1977) → bajo amenaza de [[CUA#1994 · Algoritmo de Shor]]
-- ↘ De MapReduce (2004) → habilita [[DATA#2007 · NoSQL · BigTable · Dynamo]]; [[NET#2006 · AWS · cloud pública]]
-- ↘ De Attention (2017) → parallel con [[IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
-- ↘ De Algoritmos agénticos (2024) → parallel con [[IA#2026 · Claude Opus 4.7 · 1M]]
+- ↘ De Dijkstra (1956) → habilita [[09_INTERNET#1969 · ARPANET]] — routing de internet
+- ↘ De Dijkstra (1956) → A* (1968) → habilita [[08_ROBOTICA#1972 · Shakey · SRI]] — navegación heurística
+- ↘ De STRIPS (1971) → habilita [[08_ROBOTICA#1972 · Shakey · SRI]] y anticipa la planificación agéntica
+- ↘ De Cook-Levin (1971) → habilita [[13_CUANTICA#1994 · Algoritmo de Shor]] — complejidad computacional de la factorización
+- ↘ De RSA (1977) → bajo amenaza de [[13_CUANTICA#1994 · Algoritmo de Shor]]
+- ↘ De MapReduce (2004) → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]]; [[09_INTERNET#2006 · AWS · cloud pública]]
+- ↘ De Attention (2017) → parallel con [[11_IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
+- ↘ De Algoritmos agénticos (2024) → parallel con [[11_IA#2026 · Claude Opus 4.7 · agentes]]
+- ↘ De Bellman (1957) → habilita [[11_IA#1992 · Q-learning]] y la genealogía del aprendizaje por refuerzo
+- ↘ De AlphaEvolve (2025) → puente hacia [[05_SOFTWARE#2024 · Coding agents]] y el descubrimiento algorítmico verificable
 - ↘ De TAOCP (1968) → habilita [[01_LOGICA#2021 · Lean 4 + mathlib]] (formalización como práctica)
 
 ---
 
 ## Lectura siguiente
 
-- Si te interesa cómo los algoritmos de búsqueda se aplican en IA (Deep Blue, AlphaGo, agentes) → [[IA]] en el grafo
-- Si quieres ver cómo RSA y Diffie-Hellman quedan bajo amenaza cuántica → [[CUA]] en el grafo
-- Si quieres la cadena que convierte MapReduce en infraestructura cloud → [[NET]] en el grafo
+- Si te interesa cómo los algoritmos de búsqueda se aplican en IA (Deep Blue, AlphaGo, agentes) → [[11_IA]] en el grafo
+- Si quieres ver cómo RSA y Diffie-Hellman quedan bajo amenaza cuántica → [[13_CUANTICA]] en el grafo
+- Si quieres la cadena que convierte MapReduce en infraestructura cloud → [[09_INTERNET]] en el grafo
 - Si quieres la cadena lógica que da fundamento a Cook-Levin → [[01_LOGICA]]
 
 ---
 
 ## Fuente
 
-Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html
+Datos del grafo interactivo y del contraste documental registrado en [ai-history-crosscheck-20260719.md](../data/research/ai-history-crosscheck-20260719.md).
