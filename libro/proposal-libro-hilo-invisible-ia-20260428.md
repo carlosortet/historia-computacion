@@ -1,7 +1,7 @@
 ---
 titulo: Propuesta libro · El Hilo Invisible de la IA
 fecha_creacion: 2026-04-28
-fecha_actualizacion: 2026-07-18
+fecha_actualizacion: 2026-07-19
 autor: Carlos Ortet
 empresa: Zoopa · 498 Advance
 estado: borrador para envío editorial
@@ -23,13 +23,13 @@ tags:
 
 > **Cómo cuatro siglos de encuentros improbables y mentes brillantes crearon, contra todo pronóstico, la inteligencia artificial**
 
-*Una historia colectiva — de Pascal (1642) a Claude (2026) — contada por sus conexiones causales*
+*Una historia colectiva — de Pascal (1642) a la IA científica (2026) — contada por conexiones documentadas*
 
 ---
 
 ## SINOPSIS · 130 palabras
 
-En 1847, **George Boole** intenta convertir el razonamiento en álgebra. Muere a los 49 años sin ver ordenadores digitales. Noventa años después, **Claude Shannon**, estudiante de máster de 21 años en el MIT, reconoce que el álgebra de Boole puede describir circuitos de relés. Esa conexión entre una lógica del siglo XIX y la ingeniería del XX ayuda a abrir el camino hacia el ordenador moderno. **El Hilo Invisible de la IA** cuenta cómo ideas nacidas en matemáticas, electrónica, lenguaje, datos y robótica fueron encontrándose durante casi cuatro siglos. Un grafo documentado de 226 hitos y 350 relaciones permite seguir esa historia sin reducirla a una sucesión de genios: como una obra colectiva, llena de esperas, cruces de disciplinas y consecuencias que sus protagonistas no podían prever.
+En 1847, **George Boole** intenta convertir el razonamiento en álgebra. Muere a los 49 años sin ver ordenadores digitales. Noventa años después, **Claude Shannon**, estudiante de máster de 21 años en el MIT, reconoce que el álgebra de Boole puede describir circuitos de relés. Esa conexión entre una lógica del siglo XIX y la ingeniería del XX ayuda a abrir el camino hacia el ordenador moderno. **El Hilo Invisible de la IA** cuenta cómo ideas nacidas en matemáticas, electrónica, lenguaje, datos y robótica fueron encontrándose durante casi cuatro siglos. Un grafo documentado de 239 hitos y 380 relaciones permite seguir esa historia sin reducirla a una sucesión de genios: como una obra colectiva, llena de esperas, cruces de disciplinas y consecuencias que sus protagonistas no podían prever.
 
 ---
 
@@ -44,7 +44,7 @@ Cuatro hipótesis que el libro contrasta con casos documentados y un mapa explí
 3. **El cruce de disciplinas es donde nace lo nuevo.** Los avances mayores (Shannon, von Neumann, Berners-Lee, Vaswani) ocurrieron en personas que dominaban dos campos a la vez.
 4. **Lo que llamamos “inteligencia artificial” también puede leerse como inteligencia colectiva humana sedimentada en máquinas, datos e instituciones.**
 
-La evidencia de trabajo ya existe: **226 hitos documentados, 350 relaciones tipificadas y 222 referencias**. El grafo no “prueba” por sí solo una teoría del progreso; hace visibles sus supuestos, permite discutir cada conexión y convierte la tesis en una propuesta auditable.
+La evidencia de trabajo ya existe: **239 hitos documentados, 380 relaciones tipificadas y 241 referencias**. El grafo no “prueba” por sí solo una teoría del progreso; hace visibles sus supuestos, permite discutir cada conexión y convierte la tesis en una propuesta auditable.
 
 ---
 
@@ -75,9 +75,9 @@ El lector encontrará a:
 
 Mentes separadas por siglos, océanos y disciplinas, persiguiendo preguntas casi siempre equivocadas, terminaron tejiendo —sin saberlo— la inteligencia artificial que hoy transforma el mundo.
 
-Si Boole no hubiera intentado leer la mente de Dios, no habría transistor. Si Pitts no hubiera huido de casa a los 15 años, no habría redes neuronales. Si Shannon no hubiera leído a Boole noventa años después, todo se habría detenido ahí. Los grandes avances no suelen ser lineales, sino acumulaciones accidentales de intentos dispersos.
+Boole no podía anticipar los circuitos digitales; Wiener no fundó la cibernética pensando en robots domésticos; las GPU no se diseñaron para entrenar redes profundas. Los grandes avances rara vez siguen un plan único: acumulan métodos, instrumentos e instituciones creados para problemas distintos.
 
-El Hilo Invisible no es una tesis, es una observación: cada vez que la humanidad ha avanzado de verdad, ha sido por accidente, colectivamente, persiguiendo otra cosa.
+El Hilo Invisible convierte esa observación en una tesis contrastable: el progreso técnico es colectivo, pero no inevitable ni neutral. Depende de decisiones sobre financiación, apertura, datos, métricas y distribución del poder.
 
 Un hilo que no se teje en los nombres, sino entre ellos: una única conversación de la especie, sostenida durante casi cuatro siglos sin saberlo. **Reconocerla puede cambiar lo que viene.**
 
@@ -101,7 +101,7 @@ Buena parte del mercado editorial de IA se concentra en el riesgo, la predicció
 
 La oportunidad no depende de afirmar que no existe ningún precedente. El diferencial defendible es la combinación de **narrativa coral + grafo auditable + companion abierto + perspectiva europea y en español**.
 
-Diferencia clave: otros títulos privilegian biografías, ideas o escenarios. Este libro toma la **conexión** como unidad narrativa y muestra 350 relaciones con tipos distintos —causa, habilitación, continuidad, paralelismo y puente— para que el lector pueda seguir y cuestionar el argumento.
+Diferencia clave: otros títulos privilegian biografías, ideas o escenarios. Este libro toma la **conexión** como unidad narrativa y muestra 380 relaciones con tipos distintos —causa, habilitación, continuidad, paralelismo y puente— para que el lector pueda seguir y cuestionar el argumento.
 
 ---
 
@@ -125,7 +125,7 @@ EPÍLOGO   · UNA NOTA PERSONAL              (10 pp)              ← José Orte
 La narrativa popular empieza en 1946 con ENIAC. Es falsa. Empieza en 1642 con la Pascalina y atraviesa Irlanda, Viena, Polonia, Rusia, Japón, Brasil y Holanda antes de llegar a Silicon Valley. Este capítulo deconstruye la narrativa heroica americana y propone leer la historia como un grafo, no como una lista de inventores. Datos contra anécdota.
 
 **2 · El grafo invisible: cómo realmente sucede el progreso**
-Presenta el método del libro: 226 hitos, 350 relaciones y 15 columnas temáticas. El lector aprende a leer cinco tipos de vínculo (causa · habilita · continúa · paralelo · puente), a distinguir evidencia de interpretación y a reconocer los nodos futuros como hipótesis. Doble página con el grafo entero desplegado.
+Presenta el método del libro: 239 hitos, 380 relaciones y 15 columnas temáticas. El lector aprende a leer cinco tipos de vínculo (causa · habilita · continúa · paralelo · puente), a distinguir evidencia de interpretación y a reconocer los nodos futuros como hipótesis. Doble página con el grafo entero desplegado.
 
 **3 · Cinco patrones de inteligencia emergente**
 Identifica cinco patrones que se repiten a lo largo de casi cuatro siglos:
@@ -167,11 +167,11 @@ La Guerra Fría financia trabajos de redes distribuidas, pero ARPANET no se dise
 
 ### PARTE III · LOS CÍRCULOS QUE SE CIERRAN
 
-**12 · De McCulloch-Pitts a AlexNet · ideas, datos y hardware**
-En 1943, **Warren McCulloch** y **Walter Pitts** publican *A Logical Calculus of the Ideas Immanent in Nervous Activity*: un modelo lógico de neurona. En 1986, Rumelhart, Hinton y Williams muestran en *Nature* cómo aprender representaciones propagando el error hacia atrás, dentro de una historia de backpropagation con antecedentes anteriores. En 2012, Krizhevsky, Sutskever y Hinton combinan redes convolucionales, ImageNet y dos GPU GTX 580 para producir AlexNet. En 2024, el Nobel de Física reconoce a Hopfield y Hinton “por descubrimientos e invenciones fundamentales que permiten el aprendizaje automático con redes neuronales”. *Lección: las ideas no esperan inmóviles; evolucionan hasta que datos, cómputo y comunidad permiten otra escala.*
+**12 · De McCulloch-Pitts a AlexNet · las ramas que sobrevivieron**
+En 1943, **Warren McCulloch** y **Walter Pitts** publican un modelo lógico de neurona. La cibernética de Wiener, el aprendizaje hebbiano, el perceptrón, el Neocognitron, las redes bayesianas, Q-learning, las SVM y LSTM muestran que la historia no fue un duelo simple entre símbolos y neuronas. En 2012, Krizhevsky, Sutskever y Hinton combinan redes convolucionales, ImageNet y dos GPU GTX 580 para producir AlexNet. En 2024, el Nobel de Física reconoce a Hopfield y Hinton por contribuciones fundamentales que permiten el aprendizaje automático con redes neuronales. *Lección: los inviernos reducen expectativas y financiación, pero no detienen todas las tradiciones de investigación.*
 
-**13 · AlphaProof · la IA cierra el círculo de Hilbert**
-1928, Hilbert plantea el *Entscheidungsproblem*. En 1931, Gödel demuestra límites de los sistemas formales; en 1936, Church y Turing caracterizan la computabilidad y muestran que no existe un procedimiento general para decidir todas las fórmulas. En 2024, los sistemas combinados AlphaProof y AlphaGeometry 2 resuelven cuatro de seis problemas de la IMO, un resultado equivalente a medalla de plata. **La lógica que ayudó a definir el ordenador vuelve como objeto de razonamiento asistido por ordenador.**
+**13 · De AlphaProof a Gemini · dos formas de razonar en matemáticas**
+1928, Hilbert plantea el *Entscheidungsproblem*. En 1931, Gödel demuestra límites de los sistemas formales; en 1936, Church y Turing caracterizan la computabilidad. En 2024, AlphaProof y AlphaGeometry 2 alcanzan nivel de medalla de plata en la IMO mediante una combinación vinculada a representación formal. En 2025, Gemini Deep Think alcanza el nivel de oro resolviendo cinco de seis problemas en lenguaje natural, bajo evaluación con criterios de la competición. **El contraste entre prueba verificable y solución juzgada por expertos permite explicar logros relacionados sin tratarlos como equivalentes.**
 
 **14 · Robot Foundation Models · el cuerpo encuentra al cerebro**
 De las tortugas de Grey Walter (1948–49) a Unimate, Shakey, SLAM, PROMETHEUS y Stanley: la autonomía física se construye por capas. En 2024, π0 y otros modelos VLA combinan visión, lenguaje y acción sobre varios robots y tareas. No son agentes físicos universales, pero señalan una transición: de programar cada movimiento a entrenar políticas reutilizables con datos heterogéneos.
@@ -186,7 +186,7 @@ No son "más rápido" y "más lento". Son **distintos**. El clásico procesa 0s 
 
 ### PARTE IV · LA INTELIGENCIA EMERGENTE
 
-**17 · 226 hitos · 350 conexiones · un mapa discutible**
+**17 · 239 hitos · 380 conexiones · un mapa discutible**
 Capítulo de síntesis: una visualización del grafo completo en doble página. El lector ve dónde se concentran los nodos, qué puentes atraviesan disciplinas y qué relaciones son interpretación editorial. Las métricas sobre autoría o tiempo de maduración solo se incorporarán si pueden reproducirse desde datos estructurados; el libro no presentará porcentajes sin método y denominador publicados.
 
 **18 · La pregunta de Newton · ¿quiénes son los gigantes hoy?**
@@ -196,8 +196,20 @@ Newton escribió que veía más lejos por estar “sobre hombros de gigantes”.
 
 ### EPÍLOGO
 
-**El abuelo IBM y la promesa cumplida · una nota personal**
+**El legado IBM · una nota personal**
 1981. Mi padre, José Ortet, técnico de IBM, llega a casa con materiales de trabajo que convierten la computación en algo tangible. Décadas después, este proyecto se desarrolla con herramientas de IA y con una base documental abierta. La cadena entre ambas escenas es la que cuenta el libro. La tecnología se hereda; también la responsabilidad de explicarla bien.
+
+---
+
+## EJE TRANSVERSAL · IA Y SOCIEDAD
+
+El libro incorporará tres contrapuntos documentales en los capítulos donde nacen los problemas, no como un apéndice moral desconectado:
+
+- **Gender Shades (2018)** permite explicar por qué los promedios de precisión pueden ocultar disparidades entre grupos.
+- **Datasheets for Datasets (2018–2021)** conecta la historia de las bases de datos con procedencia, composición, usos previstos y mantenimiento.
+- **Reglamento europeo de IA (2024)** muestra cómo una capacidad técnica se convierte en objeto de obligaciones institucionales graduadas por riesgo y aplicadas por fases.
+
+Las preguntas recurrentes serán: quién está representado, quién documenta los datos y quién responde cuando un sistema actúa. Este eje mejora la propuesta europea y evita una historia de la IA reducida a métricas, productos y potencia de cálculo. Su plan de integración está en `libro/eje-editorial-ia-sociedad-20260719.md`.
 
 ---
 
@@ -211,12 +223,12 @@ Newton escribió que veía más lejos por estar “sobre hombros de gigantes”.
 
 ### Componente digital · ya en vivo
 - **Página interactiva**: https://zoopa.es/files/historia-computacion-hitos-20260423.html
-  - 226 hitos · 350 relaciones tipificadas · 16 narrativas · 222 referencias · diseño IBM × Silicon Graphics
+  - 239 hitos · 380 relaciones tipificadas · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 - **Mirror permanente**: https://carlosortet.github.io/historia-computacion/
 - **Repo público open-source** CC BY-SA 4.0: https://github.com/carlosortet/historia-computacion
 - **Interfaz responsive y navegación por teclado**; auditoría formal WCAG pendiente antes de afirmar conformidad
 - **QR codes** marginales en el libro → cada capítulo conecta con su narrativa larga online
-- **Open data**: el grafo (226 nodos, 350 relaciones) reutilizable bajo CC BY-SA 4.0
+- **Open data**: el grafo (239 nodos, 380 relaciones) reutilizable bajo CC BY-SA 4.0
 
 ### Versiones planeadas
 - **Tapa dura** como edición inicial (regalo y bibliotecas)
@@ -271,7 +283,7 @@ Su encaje con el proyecto se apoya en cinco activos:
 
 A diferencia de una propuesta puramente conceptual, **ya existe un prototipo público y material de base**:
 
-1. **Página companion en vivo**: 226 hitos · 350 relaciones · 16 narrativas · 222 referencias · diseño IBM × Silicon Graphics
+1. **Página companion en vivo**: 239 hitos · 380 relaciones · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 2. **Repo público GitHub** open-source · CC BY-SA 4.0 — adoptable por universidades
 3. **Mirror en GitHub Pages y repositorio versionado** · política de preservación por formalizar con el editor
 4. **Responsive y navegable por teclado** · auditoría externa de accesibilidad pendiente
@@ -312,7 +324,7 @@ Antes de la salida, el website puede actuar como embudo medible:
 | **Utilidad profesional** | Ayuda a entender por qué ideas, datos, hardware e instituciones deben converger |
 | **Prototipo visual evaluable** | El companion permite probar legibilidad y dirección de arte antes de la inversión impresa |
 | **Ritmo narrativo conciso** | Escenas breves, conceptos claros y capas de profundidad para distintos lectores |
-| **Base documental** | 222 referencias y un registro de decisiones; reduce riesgo, sin sustituir el fact-check editorial |
+| **Base documental** | 241 referencias y un registro de decisiones; reduce riesgo, sin sustituir el fact-check editorial |
 | **Autor** | Experiencia ejecutiva en innovación y una motivación personal vinculada a IBM |
 | **Título claro y localizable** | Alineado con el vocabulario del lector general; metadatos y palabras clave se validarán con la editorial |
 
@@ -356,6 +368,7 @@ Los nombres de producto cambiarán; la pregunta de fondo permanecerá: cómo una
 - `proposal-libro-hilo-invisible-ia-20260428.html` — versión McKinsey imprimible
 - `onepager-libro-hilo-invisible-ia-20260428.md` — one-pager para email frío
 - `positioning-matrix-libro-hilo-invisible-ia-20260428.html` — matriz de posicionamiento editorial (2 ejes · 18 competidores plotted · white space identificado)
+- `eje-editorial-ia-sociedad-20260719.md` — integración transversal de evaluación, datos y regulación
 
 ## Contacto editorial
 

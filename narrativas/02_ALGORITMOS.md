@@ -1,8 +1,8 @@
 ---
 columna: ALGORITMOS
 cat: ALG
-nodos_cubiertos: 15
-periodo: 1928 → 2024
+nodos_cubiertos: 17
+periodo: 1928 → 2025
 ---
 
 # ALGORITMOS · De la teoría de juegos al agente que razona
@@ -11,7 +11,7 @@ periodo: 1928 → 2024
 
 ## El arco
 
-La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con la teoría de juegos de Von Neumann, que es la primera formulación matemática de la toma de decisiones bajo incertidumbre. De ahí la cadena avanza por la teoría de la complejidad (¿qué es tratable?), la criptografía (¿cómo proteger la información?), el big data distribuido (¿cómo procesar la web entera?), hasta los algoritmos agénticos de 2024 que combinan búsqueda clásica con LLMs. El patrón: cada era crea un cuello de botella computacional nuevo; la columna ALGORITMOS es la historia de cómo se rompe cada uno. La columna recibe impulsos de LÓGICA (Gödel → Cook-Levin), ELECTRÓNICA (ENIAC hace viable el Monte Carlo), IA (backprop → attention) y genera salidas hacia INTERNET (Dijkstra → routing), CRIPTOGRAFÍA (RSA bajo amenaza Shor) y la propia IA (attention → Transformer).
+La columna ALGORITMOS no empieza con "algoritmos de ordenación": empieza con la teoría de juegos de von Neumann, una formulación matemática de decisiones estratégicas frente a un adversario. Bellman añade después decisiones secuenciales bajo incertidumbre. De ahí la cadena avanza por teoría de la complejidad, criptografía, big data distribuido y atención, hasta los agentes de 2024–2025 que combinan modelos de lenguaje con búsqueda, código y evaluación automática. El patrón: cada era crea un cuello de botella computacional nuevo y la columna registra cómo se intenta romper.
 
 ## La cadena
 
@@ -30,6 +30,16 @@ La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con
 Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GPS, no hay planificación de red de telecomunicaciones. Los grafos de redes neuronales también heredan su lógica de recorrido. Dijkstra trabajaba en el Mathematisch Centrum de Ámsterdam con un computador **ARMAC** — es el primer algoritmo diseñado con una aplicación real de computación en mente.
 
 **Conduce a:** A* (1968), ARPANET routing (1969) como aplicación · **Depende de:** teoría de grafos y optimización combinatoria.
+
+---
+
+### 1957 · Bellman · decisión de Markov — Richard Bellman
+
+**Richard Bellman** publica *A Markovian Decision Process* y consolida la **programación dinámica**: dividir una decisión secuencial en subproblemas donde el valor de un estado depende de recompensas inmediatas y valores futuros. Un proceso de decisión de Markov separa estados, acciones, transiciones y recompensas.
+
+Bellman no inventa por sí solo el aprendizaje por refuerzo. Proporciona su gramática matemática: valor, política, horizonte y principio de optimalidad. Décadas después, Q-learning aprenderá esos valores a partir de experiencia sin disponer del modelo de transición.
+
+**Conduce a:** [[11_IA#1992 · Q-learning]], AlphaGo como puente histórico · **Depende de:** optimización, probabilidad y control; conecta con [[11_IA#1948 · Cibernética]]
 
 ---
 
@@ -127,7 +137,7 @@ Su importancia no reside solo en Shakey. STRIPS fija el vocabulario de la planif
 
 ### 2017 · Attention — Ashish Vaswani et al.
 
-**Ashish Vaswani**, **Noam Shazeer**, **Niki Parmar**, **Jakob Uszkoreit**, **Llion Jones**, **Aidan N. Gomez**, **Łukasz Kaiser** y **Illia Polosukhin** (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolucioon y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.
+**Ashish Vaswani**, **Noam Shazeer**, **Niki Parmar**, **Jakob Uszkoreit**, **Llion Jones**, **Aidan N. Gomez**, **Łukasz Kaiser** y **Illia Polosukhin** (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolución y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.
 
 **Conduce a:** Transformer (2017) — el paper es simultáneo y sinónimo; Algoritmos agénticos (2024) · **Depende de:** Word2Vec (2013) — embeddings como representación que el attention opera; Nakamoto (2008) — cadena algorítmica formal.
 
@@ -141,12 +151,23 @@ La cadena que va de **ReAct** (Yao et al., Princeton/Google, 2022) a **Tree-of-T
 
 ---
 
+### 2025 · AlphaEvolve · descubrimiento algorítmico — Google DeepMind
+
+**AlphaEvolve** combina modelos Gemini que proponen cambios de código con evaluadores automáticos y un proceso evolutivo que conserva, recombina y refina las soluciones mejor puntuadas. El white paper describe optimizaciones desplegadas en infraestructura de Google y resultados matemáticos verificables, entre ellos procedimientos de multiplicación de matrices.
+
+Su posición debe permanecer explícitamente **provisional**: la fuente principal es un white paper del propio desarrollador, no una evaluación independiente de todo el sistema. Aun así, representa una transición relevante: el agente deja de limitarse a escribir o ejecutar código y explora espacios de algoritmos donde cada propuesta puede comprobarse con una función objetiva.
+
+**Conduce a:** descubrimiento asistido por agentes con verificación automática · **Depende de:** Attention (2017), Algoritmos agénticos (2024) y [[05_SOFTWARE#2024 · Coding agents]]
+
+---
+
 ## Personas clave
 
 | Año | Persona | Aportación | País/Institución |
 |---|---|---|---|
 | 1928 | John von Neumann | Teorema minimax; fundación de la teoría de juegos | Hungría / EE.UU. / Princeton |
 | 1956 | Edsger Dijkstra | Algoritmo de camino más corto en grafos | Países Bajos / Mathematisch Centrum Ámsterdam |
+| 1957 | Richard Bellman | Programación dinámica y procesos de decisión de Markov | EE.UU. / RAND |
 | 1962 | C. A. R. Hoare (Tony Hoare) | Quicksort; patrón divide-and-conquer | Reino Unido / Elliott Brothers |
 | 1968 | Peter Hart | A*; búsqueda heurística óptima | SRI, EE.UU. |
 | 1968 | Nils Nilsson | A* y planificación robótica | SRI, EE.UU. |
@@ -169,6 +190,7 @@ La cadena que va de **ReAct** (Yao et al., Princeton/Google, 2022) a **Tree-of-T
 | 2008 | Satoshi Nakamoto | Protocolo Bitcoin; consenso distribuido sin autoridad central | Identidad desconocida |
 | 2017 | Ashish Vaswani | Mecanismo de atención escalado; paper "Attention Is All You Need" | EE.UU. / Google Brain |
 | 2017 | Noam Shazeer | Co-autor del mecanismo de atención | EE.UU. / Google Brain |
+| 2025 | AlphaEvolve team | Búsqueda evolutiva de código y algoritmos | Google DeepMind |
 
 ---
 
@@ -179,6 +201,7 @@ Lo que esta columna **recibe** de otras columnas:
 - ↗ De [[01_LOGICA#1879 · Lógica de predicados]] → Frege influye en Minimax y en Von Neumann
 - ↗ De [[01_LOGICA#1931 · Incompletitud · Entscheidungsproblem]] → Gödel habilita Cook-Levin (los límites de lo demostrable inspiran los límites de lo computable)
 - ↗ De [[04_ELECTRONICA#1946 · ENIAC]] → ENIAC hace viable el Monte Carlo (simulación); hardware que ejecuta los algoritmos
+- ↗ De [[11_IA#1948 · Cibernética]] → control y realimentación como puente hacia la decisión secuencial de Bellman
 - ↗ De [[05_SOFTWARE#1958 · LISP]] → Word2Vec hereda representación simbólica; ecosistema que ejecuta algoritmos
 - ↗ De [[11_IA#2013 · Word2Vec]] → embeddings que el mecanismo de atención opera
 - ↗ De [[11_IA#2016 · AlphaGo]] → MCTS demostrado, base de algoritmos agénticos
@@ -193,6 +216,8 @@ Lo que esta columna **aporta** a otras columnas:
 - ↘ De MapReduce (2004) → habilita [[10_DATA#2007 · NoSQL · BigTable · Dynamo]]; [[09_INTERNET#2006 · AWS · cloud pública]]
 - ↘ De Attention (2017) → parallel con [[11_IA#2017 · Transformer]] — mismo paper, primitiva algorítmica
 - ↘ De Algoritmos agénticos (2024) → parallel con [[11_IA#2026 · Claude Opus 4.7 · agentes]]
+- ↘ De Bellman (1957) → habilita [[11_IA#1992 · Q-learning]] y la genealogía del aprendizaje por refuerzo
+- ↘ De AlphaEvolve (2025) → puente hacia [[05_SOFTWARE#2024 · Coding agents]] y el descubrimiento algorítmico verificable
 - ↘ De TAOCP (1968) → habilita [[01_LOGICA#2021 · Lean 4 + mathlib]] (formalización como práctica)
 
 ---
@@ -208,4 +233,4 @@ Lo que esta columna **aporta** a otras columnas:
 
 ## Fuente
 
-Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html
+Datos del grafo interactivo y del contraste documental registrado en [ai-history-crosscheck-20260719.md](../data/research/ai-history-crosscheck-20260719.md).

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IA · De la neurona de papel a la era del razonamiento · Narrativas Historia Computación · 498 Advance</title>
-<meta name="description" content="Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje que razonan en tiempo real.">
+<meta name="description" content="Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje con inferencia extendida y uso de herramientas.">
 <meta name="author" content="Carlos Ortet · 498 Advance">
 <link rel="canonical" href="https://zoopa.es/files/narrativas/narrativa-ia.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A1A1A'/%3E%3Ctext x='50' y='62' font-family='IBM Plex Sans,sans-serif' font-size='52' font-weight='900' fill='%2333B1FF' text-anchor='middle' letter-spacing='-3'%3E498%3C/text%3E%3C/svg%3E">
@@ -526,7 +526,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <span class="doc-num">SX-498A-V02 · CAP-11</span>
   </header>
   <h1 class="page-title">IA · De la neurona de papel a la era del razonamiento</h1>
-  <p class="page-subtitle">Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje que razonan en tiempo real.</p>
+  <p class="page-subtitle">Ochenta años de oscilaciones entre euforia y abandono, desde un modelo matemático de neurona hasta modelos de lenguaje con inferencia extendida y uso de herramientas.</p>
   <hr class="title-rule">
 
 
@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>La IA nace dos veces: primero como proyecto simbólico —búsqueda, lógica, planificación y sistemas expertos— y luego como proyecto estadístico y conexionista —redes, gradientes y datos masivos—. Los ciclos de entusiasmo y contracción no tienen una causa única: las promesas, la financiación, el hardware y los límites técnicos se mueven a ritmos distintos. El punto de inflexión industrial llega en 2012 con AlexNet, ImageNet y GPU programable. Desde 2017, el Transformer unifica gran parte del aprendizaje de lenguaje; desde 2022, la interfaz conversacional convierte esos modelos en productos masivos. El hilo conductor no es una marcha inevitable hacia “inteligencia general”, sino la alternancia entre representar, buscar, aprender y actuar.</p>
+    <p>La IA no nace de una sola tradición. La lógica y la búsqueda alimentan el proyecto simbólico; la cibernética introduce control y realimentación; Hebb y el perceptrón abren la vía conexionista; Bellman y Q-learning formalizan la decisión secuencial; Pearl y el aprendizaje estadístico devuelven la incertidumbre al centro. Los ciclos de entusiasmo y contracción tampoco tienen una causa única: las promesas, la financiación, el hardware y los límites técnicos se mueven a ritmos distintos. El punto de inflexión industrial llega en 2012 con AlexNet, ImageNet y GPU programable. Desde 2017, el Transformer unifica gran parte del aprendizaje de lenguaje; desde 2022, la interfaz conversacional convierte esos modelos en productos masivos. El hilo conductor no es una marcha inevitable hacia “inteligencia general”, sino la alternancia entre representar, buscar, aprender, predecir y actuar.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -551,30 +551,48 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         <span class="chain-year">1943</span>
         <h3 class="chain-title">Neurona artificial&nbsp;<span class="chain-person">— McCulloch y Pitts</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Warren McCulloch</strong> (neurocientífico) y <strong>Walter Pitts</strong> (matemático de 18 años, autodidacta) publican <em>A Logical Calculus of the Ideas Immanent in Nervous Activity</em>. Proponen un modelo matemático de neurona que opera con lógica binaria: la neurona se activa o no según el umbral de sus entradas. Pitts había llegado a Chicago como vagabundo; McCulloch lo acogió y colaboraron en la cocina de su casa.</p><p>El paper no construye nada físico. Es pura abstracción: demostrar que redes de neuronas formales pueden computar cualquier función lógica.</p></div>
+      <div class="chain-body"><p><strong>Warren McCulloch</strong> (neurofisiólogo) y <strong>Walter Pitts</strong> (joven matemático autodidacta) publican <em>A Logical Calculus of the Ideas Immanent in Nervous Activity</em>. Proponen un modelo matemático de neurona que opera con lógica binaria: la neurona se activa o no según el umbral de sus entradas. El trabajo nace del cruce entre neurofisiología, lógica matemática y la escuela de biofísica matemática de Chicago.</p><p>El paper no construye nada físico. Es pura abstracción: demostrar que redes de neuronas formales pueden computar cualquier función lógica.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón (1958) · <strong>Depende de:</strong> <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a> (Turing), <a href="01_LOGICA.html#1847-algebra-booleana">01_LOGICA#1847 · Álgebra booleana</a> (Boole)</div>
+    </div>
+    <div class="chain-item" id="1948-cibernetica">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">B</span>
+        <span class="chain-year">1948</span>
+        <h3 class="chain-title">Cibernética&nbsp;<span class="chain-person">— Norbert Wiener</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Norbert Wiener</strong> publica <em>Cybernetics, or Control and Communication in the Animal and the Machine</em>. Su unidad elemental no es la regla lógica ni la neurona aislada, sino el <strong>bucle de realimentación</strong>: el sistema observa el efecto de su acción y corrige su comportamiento. La misma estructura permite describir un servomecanismo, un organismo o una organización.</p><p>Wiener da nombre a un campo deliberadamente interdisciplinar y formula preguntas técnicas y políticas sobre automatización mucho antes de que exista la IA como disciplina. La cibernética no es un sinónimo antiguo de IA: es una genealogía parcialmente rival que conecta control, comunicación, biología y conducta.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="08_ROBOTICA.html#1949-elmer-y-elsie-1948-49">08_ROBOTICA#1949 · ELMER y ELSIE (1948–49)</a>, teoría de control y agentes autónomos · <strong>Depende de:</strong> <a href="01_LOGICA.html#1948-teoria-de-la-informacion">01_LOGICA#1948 · Teoría de la Información</a> como desarrollo contemporáneo y de la ingeniería de servomecanismos</div>
     </div>
     <div class="chain-item" id="1948-turochamp">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">B</span>
+        <span class="badge" aria-hidden="true">C</span>
         <span class="chain-year">1948</span>
         <h3 class="chain-title">Turochamp&nbsp;<span class="chain-person">— Alan Turing / David Champernowne</span></h3>
       </div>
       <div class="chain-body"><p><strong>Alan Turing</strong> y <strong>David Champernowne</strong> diseñan hacia 1948 un programa completo para jugar al ajedrez. Ningún ordenador disponible podía ejecutarlo; Turing siguió las instrucciones a mano en una partida posterior, actuando él mismo como procesador.</p><p>Su importancia no es la fuerza de juego, sino la arquitectura intelectual: evaluación de posiciones, anticipación de jugadas y búsqueda limitada por recursos. Turochamp convierte la máquina universal en un agente que elige y abre la cadena que más tarde recorre Deep Blue, AlphaGo y los sistemas de información imperfecta.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Deep Blue (1997) · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a>, <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a></div>
     </div>
+    <div class="chain-item" id="1949-aprendizaje-hebbiano">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">D</span>
+        <span class="chain-year">1949</span>
+        <h3 class="chain-title">Aprendizaje hebbiano&nbsp;<span class="chain-person">— Donald O. Hebb</span></h3>
+      </div>
+      <div class="chain-body"><p>El neuropsicólogo <strong>Donald O. Hebb</strong> publica <em>The Organization of Behavior</em>. Propone que cuando una neurona participa repetidamente en la activación de otra, la conexión entre ambas se fortalece. La formulación popular “neuronas que se activan juntas se conectan juntas” no es una cita literal del libro, pero resume su principio de plasticidad asociativa.</p><p>Hebb no ofrece todavía un algoritmo de entrenamiento para ordenadores. Aporta algo anterior: una hipótesis sobre cómo la experiencia podría modificar una red. Ese puente entre neurociencia y cálculo reaparece en reglas de aprendizaje local, memorias asociativas y redes neuronales.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Perceptrón (1958) · <strong>Depende de:</strong> Neurona artificial de McCulloch-Pitts (1943) como antecedente formal</div>
+    </div>
     <div class="chain-item" id="1950-test-de-turing">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">C</span>
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">1950</span>
         <h3 class="chain-title">Test de Turing&nbsp;<span class="chain-person">— Alan Turing</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Alan Turing</strong> publica <em>Computing Machinery and Intelligence</em> en Mind. Propone el "juego de imitación": si un evaluador humano no puede distinguir la respuesta de una máquina de la de un humano, la máquina puede considerarse inteligente. El paper dedica más espacio a anticipar objeciones que a defender la idea.</p><p>Turing no pretende dar una definición de inteligencia. Propone un criterio operativo. La pregunta "¿pueden pensar las máquinas?" se convierte en "¿pueden engañar a los humanos?".</p></div>
+      <div class="chain-body"><p><strong>Alan Turing</strong> publica <em>Computing Machinery and Intelligence</em> en Mind. Propone el "juego de imitación": si un evaluador humano no puede distinguir la respuesta de una máquina de la de un humano, la máquina puede considerarse inteligente. El paper dedica más espacio a anticipar objeciones que a defender la idea.</p><p>Turing no pretende cerrar una definición de inteligencia. Sustituye la pregunta abstracta “¿pueden pensar las máquinas?” por un juego conversacional con condiciones y roles definidos. El criterio observa conducta lingüística bajo ese protocolo; no demuestra por sí solo comprensión, conciencia ni inteligencia general.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Logic Theorist (1955–56), Conferencia Dartmouth (1956)</div>
     </div>
     <div class="chain-item" id="1956-logic-theorist-1955-56">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">F</span>
         <span class="chain-year">1956</span>
         <h3 class="chain-title">Logic Theorist (1955–56)&nbsp;<span class="chain-person">— Newell, Simon y Shaw</span></h3>
       </div>
@@ -583,7 +601,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1956-conferencia-dartmouth">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">1956</span>
         <h3 class="chain-title">Conferencia Dartmouth&nbsp;<span class="chain-person">— McCarthy, Minsky, Shannon, Rochester</span></h3>
       </div>
@@ -592,16 +610,25 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1958-perceptron">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">1958</span>
         <h3 class="chain-title">Perceptrón&nbsp;<span class="chain-person">— Frank Rosenblatt</span></h3>
       </div>
       <div class="chain-body"><p><strong>Frank Rosenblatt</strong> (Cornell Aeronautical Laboratory) desarrolla el Perceptrón Mark I entre 1957 y 1958 y lo presenta públicamente en 1958: hardware dedicado que aprende a clasificar patrones mediante ajuste de pesos. La cobertura periodística extrapola capacidades muy por encima de la demostración real.</p><p>Rosenblatt demuestra el teorema de convergencia: si los datos son linealmente separables, el perceptrón aprende en tiempo finito.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> <em>Perceptrons</em> (1969), Backpropagation (1986) · <strong>Depende de:</strong> Neurona artificial (1943), Conferencia Dartmouth (1956)</div>
     </div>
+    <div class="chain-item" id="1959-samuel-checkers-machine-learning">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">I</span>
+        <span class="chain-year">1959</span>
+        <h3 class="chain-title">Samuel Checkers · machine learning&nbsp;<span class="chain-person">— Arthur Samuel</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Arthur L. Samuel</strong>, en IBM, publica <em>Some Studies in Machine Learning Using the Game of Checkers</em>. El programa combina búsqueda, una función que evalúa posiciones y procedimientos que ajustan esa evaluación a partir de partidas previas y autojuego. Con recursos modestos, mejora sin que el autor tenga que especificar el valor exacto de cada posición.</p><p>Samuel ayuda a fijar la expresión <strong>machine learning</strong> para distinguir sistemas que mejoran con experiencia de aquellos programados regla por regla. Su sistema no equivale al aprendizaje por refuerzo moderno, pero establece el laboratorio: juego, señal de resultado, autojuego y mejora acumulativa.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Deep Blue (1997), AlphaGo (2016) · <strong>Depende de:</strong> Turochamp (1948), <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a></div>
+    </div>
     <div class="chain-item" id="1965-dendral">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">1965</span>
         <h3 class="chain-title">DENDRAL&nbsp;<span class="chain-person">— Feigenbaum, Lederberg, Buchanan y equipo</span></h3>
       </div>
@@ -610,16 +637,16 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1966-eliza-1964-66">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">1966</span>
         <h3 class="chain-title">ELIZA (1964–66)&nbsp;<span class="chain-person">— Joseph Weizenbaum</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Joseph Weizenbaum</strong> desarrolla ELIZA en el MIT entre 1964 y 1966 y publica el sistema en <em>Communications of the ACM</em> en 1966. Su guion DOCTOR simula a un psicoterapeuta rogeriano mediante correspondencia de patrones y sustitución de palabras clave. La secuencia "Estoy triste" puede convertirse en "¿Por qué estás triste?" sin un modelo semántico de la conversación.</p><p>Weizenbaum queda perturbado por la reacción: su secretaria le pide privacidad para hablar con el programa. Su propia hija desarrolla apego emocional. El "efecto ELIZA" — antropomorfizar cualquier sistema que responde en lenguaje natural — tiene 60 años de antigüedad.</p></div>
+      <div class="chain-body"><p><strong>Joseph Weizenbaum</strong> desarrolla ELIZA en el MIT entre 1964 y 1966 y publica el sistema en <em>Communications of the ACM</em> en 1966. Su guion DOCTOR simula a un psicoterapeuta rogeriano mediante correspondencia de patrones y sustitución de palabras clave. La secuencia "Estoy triste" puede convertirse en "¿Por qué estás triste?" sin un modelo semántico de la conversación.</p><p>Weizenbaum queda preocupado por la facilidad con que algunos usuarios atribuyen comprensión al programa; su relato posterior sobre una secretaria que pidió privacidad se convirtió en la escena más citada. El “efecto ELIZA” designa esa tendencia a proyectar intención y comprensión sobre respuestas generadas mediante reglas.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Sistemas expertos (1980) · <strong>Depende de:</strong> Conferencia Dartmouth (1956)</div>
     </div>
     <div class="chain-item" id="1969-perceptrons-reves-conexionista">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">1969</span>
         <h3 class="chain-title">Perceptrons · revés conexionista&nbsp;<span class="chain-person">— Minsky y Papert</span></h3>
       </div>
@@ -628,7 +655,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1973-informe-lighthill-primer-invierno">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">J</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">1973</span>
         <h3 class="chain-title">Informe Lighthill · primer invierno&nbsp;<span class="chain-person">— James Lighthill</span></h3>
       </div>
@@ -637,16 +664,34 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1980-sistemas-expertos">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">1980</span>
         <h3 class="chain-title">Sistemas expertos&nbsp;<span class="chain-person">— XCON, MYCIN, Prolog</span></h3>
       </div>
       <div class="chain-body"><p>Pico comercial de la IA simbólica. <strong>R1/XCON</strong> (Digital Equipment Corporation) configura pedidos de minicomputadoras VAX: ahorra 40M USD/año a DEC. <strong>MYCIN</strong> (Stanford, <strong>Edward Shortliffe</strong> y <strong>Bruce Buchanan</strong>) diagnostica infecciones bacterianas con precisión superior a médicos junior. El proyecto japonés Fifth Generation Computer Systems (1982) inyecta 500M USD en Prolog.</p><p>El paradigma: si codificas el conocimiento experto en reglas, la máquina razona. Funciona en dominios cerrados. Fracasa en el mundo real: las reglas no escalan, el mantenimiento es insostenible. El mercado colapsa entre 1987 y 1993.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Backpropagation (1986) como alternativa y segundo invierno (1987) · <strong>Depende de:</strong> DENDRAL (1965), <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a> para implementación</div>
     </div>
+    <div class="chain-item" id="1980-neocognitron">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">O</span>
+        <span class="chain-year">1980</span>
+        <h3 class="chain-title">Neocognitron&nbsp;<span class="chain-person">— Kunihiko Fukushima</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Kunihiko Fukushima</strong> publica el <strong>Neocognitron</strong>, una red jerárquica inspirada en los campos receptivos de la corteza visual. Alterna capas que detectan rasgos locales con capas que toleran pequeños desplazamientos. Puede aprender a reconocer patrones aunque cambien de posición.</p><p>No contiene todavía todos los elementos de una CNN moderna ni se entrena con la retropropagación que después dominará el campo. Su importancia es arquitectónica: introduce la jerarquía espacial y la invariancia que LeNet convertirá en ingeniería práctica.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> LeNet-5 (1998) · <strong>Depende de:</strong> Perceptrón (1958) y trabajos neurofisiológicos sobre visión</div>
+    </div>
+    <div class="chain-item" id="1986-redes-bayesianas">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">P</span>
+        <span class="chain-year">1986</span>
+        <h3 class="chain-title">Redes bayesianas&nbsp;<span class="chain-person">— Judea Pearl</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Judea Pearl</strong> formaliza redes de creencias donde los nodos representan variables y las aristas dependencias probabilísticas. Su trabajo sobre fusión y propagación de evidencia muestra cuándo las probabilidades pueden actualizarse localmente en una red, en lugar de enumerar todas las combinaciones posibles.</p><p>La aportación editorial es decisiva: la IA no solo debe deducir verdadero o falso; debe revisar grados de creencia cuando llegan datos incompletos o ruidosos. Esta vía probabilística crece en diagnóstico, reconocimiento del habla, visión y robótica, y más tarde alimenta el trabajo de Pearl sobre causalidad.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> razonamiento probabilístico y causal · <strong>Depende de:</strong> Sistemas expertos (1980) como problema que amplía; ocurre en paralelo a <a href="08_ROBOTICA.html#1986-slam-mapa-estocastico">08_ROBOTICA#1986 · SLAM · mapa estocástico</a></div>
+    </div>
     <div class="chain-item" id="1986-backpropagation">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">L</span>
+        <span class="badge" aria-hidden="true">Q</span>
         <span class="chain-year">1986</span>
         <h3 class="chain-title">Backpropagation&nbsp;<span class="chain-person">— Rumelhart, Hinton, Williams</span></h3>
       </div>
@@ -655,16 +700,43 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1987-segundo-invierno-de-la-ia">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">M</span>
+        <span class="badge" aria-hidden="true">R</span>
         <span class="chain-year">1987</span>
         <h3 class="chain-title">Segundo invierno de la IA&nbsp;<span class="chain-person">— colapso del mercado experto</span></h3>
       </div>
       <div class="chain-body"><p>Desde 1987 se contraen el mercado de sistemas expertos, los fabricantes de máquinas Lisp y parte de la financiación pública. Las reglas resultan costosas de adquirir y mantener; los sistemas son frágiles cuando cambia el dominio; las estaciones de trabajo convencionales erosionan la ventaja del hardware especializado.</p><p>El segundo invierno se prolonga hasta mediados de los noventa, pero no congela todo el campo. Mientras cae la IA comercial simbólica, continúan la robótica probabilística, las redes entrenadas con backprop y métodos estadísticos que reaparecerán bajo otros nombres.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Deep Belief Nets (2006) como recuperación conexionista · <strong>Depende de:</strong> auge y límites de Sistemas expertos (1980); ocurre en paralelo a Backpropagation (1986)</div>
     </div>
+    <div class="chain-item" id="1992-q-learning">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">S</span>
+        <span class="chain-year">1992</span>
+        <h3 class="chain-title">Q-learning&nbsp;<span class="chain-person">— Christopher Watkins y Peter Dayan</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Christopher Watkins</strong> y <strong>Peter Dayan</strong> publican una prueba de convergencia para Q-learning. El agente actualiza el valor esperado de realizar una acción en un estado a partir de la recompensa observada y del mejor valor futuro estimado. No necesita conocer de antemano las probabilidades de transición del entorno.</p><p>Q-learning convierte la teoría de decisión secuencial en un procedimiento de aprendizaje sin modelo. AlphaGo no es una aplicación directa de Q-learning —utiliza otras técnicas de aprendizaje por refuerzo—, pero ambos pertenecen a la genealogía que une valor, política, recompensa y experiencia.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> aprendizaje por refuerzo profundo y AlphaGo (2016) como puente histórico · <strong>Depende de:</strong> <a href="02_ALGORITMOS.html#1957-bellman-decision-de-markov">02_ALGORITMOS#1957 · Bellman · decisión de Markov</a></div>
+    </div>
+    <div class="chain-item" id="1995-support-vector-machines">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">T</span>
+        <span class="chain-year">1995</span>
+        <h3 class="chain-title">Support Vector Machines&nbsp;<span class="chain-person">— Corinna Cortes y Vladimir Vapnik</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Corinna Cortes</strong> y <strong>Vladimir Vapnik</strong> publican las Support Vector Machines. El clasificador busca el hiperplano que separa clases con el margen máximo; mediante kernels puede construir fronteras no lineales sin representar explícitamente todas las dimensiones transformadas.</p><p>Durante los años noventa y buena parte de los dos mil, las SVM son una referencia en clasificación de texto, visión y bioinformática. Incluirlas evita una historia falsa en la que la IA salta directamente del segundo invierno al deep learning: el renacimiento inmediato fue, sobre todo, estadístico.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> consolidación del aprendizaje estadístico · <strong>Depende de:</strong> teoría del aprendizaje; sirve de contraste con Deep Belief Nets (2006)</div>
+    </div>
+    <div class="chain-item" id="1997-lstm">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">U</span>
+        <span class="chain-year">1997</span>
+        <h3 class="chain-title">LSTM&nbsp;<span class="chain-person">— Sepp Hochreiter y Jürgen Schmidhuber</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Sepp Hochreiter</strong> y <strong>Jürgen Schmidhuber</strong> presentan Long Short-Term Memory. Sus celdas incorporan compuertas que regulan qué información entra, permanece o se olvida, mitigando la dificultad de conservar gradientes a lo largo de secuencias extensas.</p><p>Las LSTM sostienen avances en reconocimiento de voz, escritura manuscrita, traducción y modelado del lenguaje. En 2017 el Transformer propone eliminar la recurrencia para paralelizar el entrenamiento; esa ruptura solo se entiende si se explica primero el paradigma secuencial que reemplaza.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> Transformer (2017) como ruptura y continuidad del modelado secuencial · <strong>Depende de:</strong> Backpropagation (1986)</div>
+    </div>
     <div class="chain-item" id="1997-deep-blue">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">N</span>
+        <span class="badge" aria-hidden="true">V</span>
         <span class="chain-year">1997</span>
         <h3 class="chain-title">Deep Blue&nbsp;<span class="chain-person">— IBM</span></h3>
       </div>
@@ -673,7 +745,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1998-lenet-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">O</span>
+        <span class="badge" aria-hidden="true">W</span>
         <span class="chain-year">1998</span>
         <h3 class="chain-title">LeNet-5&nbsp;<span class="chain-person">— Yann LeCun</span></h3>
       </div>
@@ -682,7 +754,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2006-deep-belief-nets">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">P</span>
+        <span class="badge" aria-hidden="true">X</span>
         <span class="chain-year">2006</span>
         <h3 class="chain-title">Deep Belief Nets&nbsp;<span class="chain-person">— Geoffrey Hinton</span></h3>
       </div>
@@ -691,7 +763,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2009-imagenet">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Q</span>
+        <span class="badge" aria-hidden="true">Y</span>
         <span class="chain-year">2009</span>
         <h3 class="chain-title">ImageNet&nbsp;<span class="chain-person">— Fei-Fei Li</span></h3>
       </div>
@@ -700,7 +772,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2011-ibm-watson-jeopardy">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">R</span>
+        <span class="badge" aria-hidden="true">Z</span>
         <span class="chain-year">2011</span>
         <h3 class="chain-title">IBM Watson · Jeopardy!&nbsp;<span class="chain-person">— IBM Research</span></h3>
       </div>
@@ -709,7 +781,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2012-alexnet">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">S</span>
+        <span class="badge" aria-hidden="true">A</span>
         <span class="chain-year">2012</span>
         <h3 class="chain-title">AlexNet&nbsp;<span class="chain-person">— Krizhevsky, Sutskever, Hinton</span></h3>
       </div>
@@ -718,7 +790,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2013-word2vec">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">T</span>
+        <span class="badge" aria-hidden="true">B</span>
         <span class="chain-year">2013</span>
         <h3 class="chain-title">Word2Vec&nbsp;<span class="chain-person">— Tomas Mikolov</span></h3>
       </div>
@@ -727,7 +799,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2014-gans">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">U</span>
+        <span class="badge" aria-hidden="true">C</span>
         <span class="chain-year">2014</span>
         <h3 class="chain-title">GANs&nbsp;<span class="chain-person">— Ian Goodfellow</span></h3>
       </div>
@@ -736,7 +808,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2016-alphago">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">V</span>
+        <span class="badge" aria-hidden="true">D</span>
         <span class="chain-year">2016</span>
         <h3 class="chain-title">AlphaGo&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
@@ -745,7 +817,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2017-transformer">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">W</span>
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">2017</span>
         <h3 class="chain-title">Transformer&nbsp;<span class="chain-person">— Vaswani et al.</span></h3>
       </div>
@@ -754,7 +826,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2018-alphafold-1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">X</span>
+        <span class="badge" aria-hidden="true">F</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">AlphaFold 1&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
@@ -763,7 +835,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2018-gpt-1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Y</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">GPT-1&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
@@ -772,7 +844,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2018-bert">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">Z</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">2018</span>
         <h3 class="chain-title">BERT&nbsp;<span class="chain-person">— Google</span></h3>
       </div>
@@ -781,7 +853,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2020-gpt-3-scaling">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">A</span>
+        <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">2020</span>
         <h3 class="chain-title">GPT-3 · scaling&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
@@ -790,7 +862,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2021-alphafold-2">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">B</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">2021</span>
         <h3 class="chain-title">AlphaFold 2&nbsp;<span class="chain-person">— DeepMind</span></h3>
       </div>
@@ -799,7 +871,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2022-chatgpt">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">C</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">2022</span>
         <h3 class="chain-title">ChatGPT&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
@@ -808,7 +880,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2022-diffusion">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2022</span>
         <h3 class="chain-title">Diffusion&nbsp;<span class="chain-person">— Stability AI, OpenAI, Midjourney</span></h3>
       </div>
@@ -817,7 +889,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2023-gpt-4">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">GPT-4&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
@@ -826,7 +898,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2023-llama">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">LLaMA&nbsp;<span class="chain-person">— Meta</span></h3>
       </div>
@@ -835,7 +907,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2023-mistral-open-eu">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">O</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">Mistral · open EU&nbsp;<span class="chain-person">— Mistral AI</span></h3>
       </div>
@@ -844,7 +916,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2023-gemini-ultra-2-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">P</span>
         <span class="chain-year">2023</span>
         <h3 class="chain-title">Gemini Ultra → 2.5&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
       </div>
@@ -853,7 +925,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2024-o1-reasoning">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">Q</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">o1 · reasoning&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
@@ -862,7 +934,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2024-nobel-ia-fisica-quimica">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">J</span>
+        <span class="badge" aria-hidden="true">R</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Nobel IA · Física + Química&nbsp;<span class="chain-person">— Hopfield, Hinton, Baker, Hassabis y Jumper</span></h3>
       </div>
@@ -871,7 +943,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2024-phi-3-small-models">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">S</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Phi-3 · small models&nbsp;<span class="chain-person">— Microsoft</span></h3>
       </div>
@@ -880,25 +952,34 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2025-deepseek-r1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">L</span>
+        <span class="badge" aria-hidden="true">T</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">DeepSeek-R1&nbsp;<span class="chain-person">— DeepSeek (China)</span></h3>
       </div>
-      <div class="chain-body"><p><strong>DeepSeek</strong> (Hangzhou, China — filial de High-Flyer Capital) libera R1 (ene 2025): primer reasoning model open-weights competitivo con OpenAI o1. El equipo de entrenamiento está liderado por <strong>Liang Wenfeng</strong>. Coste de entrenamiento declarado: ~6M USD frente a cientos de millones para modelos equivalentes.</p><p>El lanzamiento provoca una caída del 17% en la cotización de NVIDIA en un día (585.000M USD de capitalización evaporados). La hipótesis del mercado: si se puede entrenar tan barato, la demanda de GPUs cae.</p></div>
+      <div class="chain-body"><p><strong>DeepSeek</strong> (Hangzhou, China, vinculada a High-Flyer) libera R1 en enero de 2025: un modelo de razonamiento con pesos abiertos que obtiene resultados competitivos en varias evaluaciones. El lanzamiento muestra que la frontera de capacidades no pertenece solo a laboratorios estadounidenses ni exige distribuir el modelo exclusivamente mediante una API cerrada.</p><p>La cifra de unos 5,6 millones de dólares que dominó el debate público corresponde al cómputo estimado por DeepSeek para la fase final de entrenamiento de <strong>V3</strong>, su modelo base, bajo los precios y supuestos del informe. No es el coste total de investigar, adquirir infraestructura y desarrollar R1, ni permite una comparación directa con el presupuesto completo de otros laboratorios. El hito es técnico y geopolítico; la cifra necesita ese denominador.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 (2026), GPT-5 (2025) · <strong>Depende de:</strong> o1 (2024), LLaMA (2023), Mistral (2023)</div>
     </div>
     <div class="chain-item" id="2025-gpt-5">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">M</span>
+        <span class="badge" aria-hidden="true">U</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">GPT-5&nbsp;<span class="chain-person">— OpenAI</span></h3>
       </div>
       <div class="chain-body"><p><strong>OpenAI</strong> lanza GPT-5 (ago 2025): unifica el linaje 4o (multimodal) y el o-series (reasoning) en un solo modelo. Razonamiento adaptativo: el modelo decide cuánto tiempo de pensamiento dedicar según la dificultad de la pregunta.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> cierre del primer ciclo LLM moderno; próxima frontera: agentes autónomos persistentes · <strong>Depende de:</strong> o1 (2024), GPT-4 (2023)</div>
     </div>
+    <div class="chain-item" id="2026-alphagenome">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">V</span>
+        <span class="chain-year">2026</span>
+        <h3 class="chain-title">AlphaGenome&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>AlphaGenome</strong>, presentado públicamente en 2025 y publicado en <em>Nature</em> en enero de 2026, recibe hasta un millón de pares de bases de ADN y predice miles de señales funcionales: expresión génica, accesibilidad de cromatina, unión de factores de transcripción, contactos y empalme, entre otras.</p><p>El modelo iguala o supera a los mejores sistemas externos en 25 de 26 evaluaciones de efectos de variantes descritas en el artículo. Eso no convierte una predicción en diagnóstico ni reemplaza los experimentos: ordena hipótesis y extiende la IA científica desde la estructura de proteínas hacia el código regulador del genoma.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> modelos de secuencia para biología y priorización experimental · <strong>Depende de:</strong> <a href="10_DATA.html#1990-blast-bioinformatica">10_DATA#1990 · BLAST · bioinformática</a>, AlphaFold 2 (2021) como puente editorial y Transformer (2017) como infraestructura de modelado</div>
+    </div>
     <div class="chain-item" id="2026-claude-opus-4-7-agentes">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">N</span>
+        <span class="badge" aria-hidden="true">W</span>
         <span class="chain-year">2026</span>
         <h3 class="chain-title">Claude Opus 4.7 · agentes&nbsp;<span class="chain-person">— Anthropic</span></h3>
       </div>
@@ -935,9 +1016,21 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
         </tr>
         <tr>
           <td>1948</td>
+          <td>Norbert Wiener</td>
+          <td>Cibernética; control, comunicación y realimentación</td>
+          <td>MIT</td>
+        </tr>
+        <tr>
+          <td>1948</td>
           <td>David Champernowne</td>
           <td>Codiseño de Turochamp</td>
           <td>Reino Unido / Cambridge</td>
+        </tr>
+        <tr>
+          <td>1949</td>
+          <td>Donald O. Hebb</td>
+          <td>Plasticidad y aprendizaje asociativo</td>
+          <td>McGill University</td>
         </tr>
         <tr>
           <td>1950</td>
@@ -992,6 +1085,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Frank Rosenblatt</td>
           <td>Perceptrón Mark I</td>
           <td>Cornell Aeronautical Lab</td>
+        </tr>
+        <tr>
+          <td>1959</td>
+          <td>Arthur L. Samuel</td>
+          <td>Damas, autojuego y machine learning</td>
+          <td>IBM</td>
         </tr>
         <tr>
           <td>1965</td>
@@ -1054,6 +1153,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Stanford</td>
         </tr>
         <tr>
+          <td>1980</td>
+          <td>Kunihiko Fukushima</td>
+          <td>Neocognitron; precursor de las CNN</td>
+          <td>NHK Science &amp; Technology Research Laboratories</td>
+        </tr>
+        <tr>
           <td>1986</td>
           <td>David Rumelhart</td>
           <td>Popularización de backpropagation</td>
@@ -1070,6 +1175,48 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Ronald Williams</td>
           <td>Co-autor backpropagation</td>
           <td>Northeastern</td>
+        </tr>
+        <tr>
+          <td>1986</td>
+          <td>Judea Pearl</td>
+          <td>Redes bayesianas y propagación de creencias</td>
+          <td>UCLA</td>
+        </tr>
+        <tr>
+          <td>1992</td>
+          <td>Christopher Watkins</td>
+          <td>Q-learning</td>
+          <td>University of Cambridge</td>
+        </tr>
+        <tr>
+          <td>1992</td>
+          <td>Peter Dayan</td>
+          <td>Convergencia de Q-learning</td>
+          <td>University of Edinburgh</td>
+        </tr>
+        <tr>
+          <td>1995</td>
+          <td>Corinna Cortes</td>
+          <td>Support Vector Machines</td>
+          <td>AT&amp;T Bell Labs</td>
+        </tr>
+        <tr>
+          <td>1995</td>
+          <td>Vladimir Vapnik</td>
+          <td>Teoría estadística del aprendizaje y SVM</td>
+          <td>AT&amp;T Bell Labs</td>
+        </tr>
+        <tr>
+          <td>1997</td>
+          <td>Sepp Hochreiter</td>
+          <td>Long Short-Term Memory</td>
+          <td>TU München</td>
+        </tr>
+        <tr>
+          <td>1997</td>
+          <td>Jürgen Schmidhuber</td>
+          <td>Long Short-Term Memory</td>
+          <td>IDSIA</td>
         </tr>
         <tr>
           <td>1997</td>
@@ -1293,6 +1440,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>DeepSeek R1</td>
           <td>DeepSeek / High-Flyer</td>
         </tr>
+        <tr>
+          <td>2026</td>
+          <td>Žiga Avsec y Natasha Latysheva</td>
+          <td>AlphaGenome, coordinación científica</td>
+          <td>Google DeepMind</td>
+        </tr>
       </tbody>
     </table>
   </section>
@@ -1312,6 +1465,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↗</span>De <a href="12_PARALELISMO.html#2015-tpu-v1">12_PARALELISMO#2015 · TPU v1</a> → habilita escalar modelos de Google a partir de 2016</li>
       <li><span class="arrow">↗</span>De <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a> → lengua franca de la IA simbólica, sustrato de DENDRAL y sistemas expertos</li>
       <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1928-minimax">02_ALGORITMOS#1928 · Minimax</a> → lógica de búsqueda en árbol usada por Deep Blue y AlphaGo</li>
+      <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1957-bellman-decision-de-markov">02_ALGORITMOS#1957 · Bellman · decisión de Markov</a> → base de valor y política para Q-learning y aprendizaje por refuerzo</li>
       <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1968-a-busqueda-heuristica">02_ALGORITMOS#1968 · A* · búsqueda heurística</a> y <a href="02_ALGORITMOS.html#1971-strips-planificacion">02_ALGORITMOS#1971 · STRIPS · planificación</a> → navegación y planificación de Shakey</li>
       <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#2017-attention">02_ALGORITMOS#2017 · Attention</a> → algoritmo base del Transformer</li>
     </ul>
@@ -1323,6 +1477,8 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="15_SIMULACION.html#2024-world-models-sora">15_SIMULACION#2024 · World Models · Sora</a> (modelos generativos físicos)</li>
       <li><span class="arrow">↘</span>De AlphaFold 2 (2021) → habilita <a href="15_SIMULACION.html#2027-foundation-simulation-esp">15_SIMULACION#2027 · Foundation simulation (esp.)</a></li>
       <li><span class="arrow">↘</span>De Transformer (2017) → habilita <a href="08_ROBOTICA.html#2024-humanoides-comerciales">08_ROBOTICA#2024 · Humanoides comerciales</a></li>
+      <li><span class="arrow">↘</span>De Cibernética (1948) → habilita <a href="08_ROBOTICA.html#1949-elmer-y-elsie-1948-49">08_ROBOTICA#1949 · ELMER y ELSIE (1948–49)</a> mediante sensores y realimentación</li>
+      <li><span class="arrow">↘</span>De Redes bayesianas (1986) → ocurre en paralelo al giro probabilístico de <a href="08_ROBOTICA.html#1986-slam-mapa-estocastico">08_ROBOTICA#1986 · SLAM · mapa estocástico</a></li>
       <li><span class="arrow">↘</span>De Claude Opus 4.7 (2026) → habilita <a href="10_DATA.html#2027-agentic-memory-esp">10_DATA#2027 · Agentic memory (esp.)</a></li>
       <li><span class="arrow">↘</span>De Backpropagation (1986) y AlphaFold 2 (2021) → Nobel de Física y Química 2024 como doble reconocimiento institucional</li>
       <li><span class="arrow">↘</span>De AlexNet (2012) → habilita <a href="#2018-alphafold-1">#2018 · AlphaFold 1</a> como primera demostración científica</li>
@@ -1348,7 +1504,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">Fuente</h2>
     </div>
     <hr class="section-rule">
-    <p>Datos del grafo interactivo y auditoría de la cronología recibida el 18/07/2026. Las decisiones, correcciones de fecha y fuentes primarias quedan registradas en <a href="../data/research/ia-timeline-20260718.md">data/research/ia-timeline-20260718.md</a>.</p>
+    <p>Datos del grafo interactivo y auditorías documentales de 2026. Las decisiones de la cronología recibida quedan en <a href="../data/research/ia-timeline-20260718.md">ia-timeline-20260718.md</a>; el contraste histórico e interdisciplinar posterior, en <a href="../data/research/ai-history-crosscheck-20260719.md">ai-history-crosscheck-20260719.md</a>.</p>
   </section>
 
   <footer class="page-footer">

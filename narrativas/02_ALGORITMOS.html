@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>La columna ALGORITMOS no empieza con "algoritmos de ordenación" — empieza con la teoría de juegos de Von Neumann, que es la primera formulación matemática de la toma de decisiones bajo incertidumbre. De ahí la cadena avanza por la teoría de la complejidad (¿qué es tratable?), la criptografía (¿cómo proteger la información?), el big data distribuido (¿cómo procesar la web entera?), hasta los algoritmos agénticos de 2024 que combinan búsqueda clásica con LLMs. El patrón: cada era crea un cuello de botella computacional nuevo; la columna ALGORITMOS es la historia de cómo se rompe cada uno. La columna recibe impulsos de LÓGICA (Gödel → Cook-Levin), ELECTRÓNICA (ENIAC hace viable el Monte Carlo), IA (backprop → attention) y genera salidas hacia INTERNET (Dijkstra → routing), CRIPTOGRAFÍA (RSA bajo amenaza Shor) y la propia IA (attention → Transformer).</p>
+    <p>La columna ALGORITMOS no empieza con "algoritmos de ordenación": empieza con la teoría de juegos de von Neumann, una formulación matemática de decisiones estratégicas frente a un adversario. Bellman añade después decisiones secuenciales bajo incertidumbre. De ahí la cadena avanza por teoría de la complejidad, criptografía, big data distribuido y atención, hasta los agentes de 2024–2025 que combinan modelos de lenguaje con búsqueda, código y evaluación automática. El patrón: cada era crea un cuello de botella computacional nuevo y la columna registra cómo se intenta romper.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -563,9 +563,18 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>Edsger Dijkstra</strong> escribe el algoritmo del camino más corto en un café de Ámsterdam en 1956, en aproximadamente 20 minutos, sin papel ni lápiz ("lo diseñé sin papel, lo que creo que es una de las razones por las que es tan elegante"). Lo publica en 1959 en <em>Numerische Mathematik</em>. El algoritmo recorre un grafo dirigido con pesos y encuentra el camino de menor coste desde un nodo origen a todos los demás. Complejidad: O(V²) en la versión original, O(E + V log V) con heap de Fibonacci.</p><p>Sin el algoritmo de Dijkstra no hay routing de internet (OSPF, IS-IS), no hay GPS, no hay planificación de red de telecomunicaciones. Los grafos de redes neuronales también heredan su lógica de recorrido. Dijkstra trabajaba en el Mathematisch Centrum de Ámsterdam con un computador <strong>ARMAC</strong> — es el primer algoritmo diseñado con una aplicación real de computación en mente.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> A* (1968), ARPANET routing (1969) como aplicación · <strong>Depende de:</strong> teoría de grafos y optimización combinatoria.</div>
     </div>
-    <div class="chain-item" id="1962-quicksort">
+    <div class="chain-item" id="1957-bellman-decision-de-markov">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">C</span>
+        <span class="chain-year">1957</span>
+        <h3 class="chain-title">Bellman · decisión de Markov&nbsp;<span class="chain-person">— Richard Bellman</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Richard Bellman</strong> publica <em>A Markovian Decision Process</em> y consolida la <strong>programación dinámica</strong>: dividir una decisión secuencial en subproblemas donde el valor de un estado depende de recompensas inmediatas y valores futuros. Un proceso de decisión de Markov separa estados, acciones, transiciones y recompensas.</p><p>Bellman no inventa por sí solo el aprendizaje por refuerzo. Proporciona su gramática matemática: valor, política, horizonte y principio de optimalidad. Décadas después, Q-learning aprenderá esos valores a partir de experiencia sin disponer del modelo de transición.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> <a href="11_IA.html#1992-q-learning">11_IA#1992 · Q-learning</a>, AlphaGo como puente histórico · <strong>Depende de:</strong> optimización, probabilidad y control; conecta con <a href="11_IA.html#1948-cibernetica">11_IA#1948 · Cibernética</a></div>
+    </div>
+    <div class="chain-item" id="1962-quicksort">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">D</span>
         <span class="chain-year">1962</span>
         <h3 class="chain-title">Quicksort&nbsp;<span class="chain-person">— C. A. R. Hoare</span></h3>
       </div>
@@ -574,7 +583,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1968-a-busqueda-heuristica">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">D</span>
+        <span class="badge" aria-hidden="true">E</span>
         <span class="chain-year">1968</span>
         <h3 class="chain-title">A* · búsqueda heurística&nbsp;<span class="chain-person">— Peter Hart, Nils Nilsson, Bertram Raphael</span></h3>
       </div>
@@ -583,7 +592,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1968-knuth-taocp-vol-1">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">E</span>
+        <span class="badge" aria-hidden="true">F</span>
         <span class="chain-year">1968</span>
         <h3 class="chain-title">Knuth · TAOCP Vol 1&nbsp;<span class="chain-person">— Donald Knuth</span></h3>
       </div>
@@ -592,7 +601,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1971-strips-planificacion">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">F</span>
+        <span class="badge" aria-hidden="true">G</span>
         <span class="chain-year">1971</span>
         <h3 class="chain-title">STRIPS · planificación&nbsp;<span class="chain-person">— Richard Fikes / Nils Nilsson</span></h3>
       </div>
@@ -601,7 +610,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1971-cook-levin-np">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">G</span>
+        <span class="badge" aria-hidden="true">H</span>
         <span class="chain-year">1971</span>
         <h3 class="chain-title">Cook-Levin · NP&nbsp;<span class="chain-person">— Stephen Cook / Leonid Levin</span></h3>
       </div>
@@ -610,7 +619,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1976-diffie-hellman">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">H</span>
+        <span class="badge" aria-hidden="true">I</span>
         <span class="chain-year">1976</span>
         <h3 class="chain-title">Diffie-Hellman&nbsp;<span class="chain-person">— Whitfield Diffie / Martin Hellman</span></h3>
       </div>
@@ -619,7 +628,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1977-rsa">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">I</span>
+        <span class="badge" aria-hidden="true">J</span>
         <span class="chain-year">1977</span>
         <h3 class="chain-title">RSA&nbsp;<span class="chain-person">— Ron Rivest / Adi Shamir / Leonard Adleman</span></h3>
       </div>
@@ -628,7 +637,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1994-dna-computing">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">J</span>
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">1994</span>
         <h3 class="chain-title">DNA computing&nbsp;<span class="chain-person">— Leonard Adleman</span></h3>
       </div>
@@ -637,7 +646,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="1998-pagerank">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">1998</span>
         <h3 class="chain-title">PageRank&nbsp;<span class="chain-person">— Larry Page / Sergey Brin</span></h3>
       </div>
@@ -646,7 +655,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2004-mapreduce">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">L</span>
+        <span class="badge" aria-hidden="true">M</span>
         <span class="chain-year">2004</span>
         <h3 class="chain-title">MapReduce&nbsp;<span class="chain-person">— Jeffrey Dean / Sanjay Ghemawat</span></h3>
       </div>
@@ -655,7 +664,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2008-nakamoto-consensus">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">M</span>
+        <span class="badge" aria-hidden="true">N</span>
         <span class="chain-year">2008</span>
         <h3 class="chain-title">Nakamoto consensus&nbsp;<span class="chain-person">— Satoshi Nakamoto</span></h3>
       </div>
@@ -664,21 +673,30 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2017-attention">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">N</span>
+        <span class="badge" aria-hidden="true">O</span>
         <span class="chain-year">2017</span>
         <h3 class="chain-title">Attention&nbsp;<span class="chain-person">— Ashish Vaswani et al.</span></h3>
       </div>
-      <div class="chain-body"><p><strong>Ashish Vaswani</strong>, <strong>Noam Shazeer</strong>, <strong>Niki Parmar</strong>, <strong>Jakob Uszkoreit</strong>, <strong>Llion Jones</strong>, <strong>Aidan N. Gomez</strong>, <strong>Łukasz Kaiser</strong> y <strong>Illia Polosukhin</strong> (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolucioon y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.</p></div>
+      <div class="chain-body"><p><strong>Ashish Vaswani</strong>, <strong>Noam Shazeer</strong>, <strong>Niki Parmar</strong>, <strong>Jakob Uszkoreit</strong>, <strong>Llion Jones</strong>, <strong>Aidan N. Gomez</strong>, <strong>Łukasz Kaiser</strong> y <strong>Illia Polosukhin</strong> (Google Brain / Google Research) publican "Attention Is All You Need" en junio de 2017. El mecanismo de atención escalado por producto-punto ya existía en formas previas (Bahdanau 2015), pero este paper lo convierte en la primitiva central: reemplaza convolución y recurrencia por atención multi-cabeza, posibilitando paralelización completa durante el entrenamiento. Sin esto no hay Transformer; sin Transformer no hay GPT, Claude, Gemini ni Llama.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Transformer (2017) — el paper es simultáneo y sinónimo; Algoritmos agénticos (2024) · <strong>Depende de:</strong> Word2Vec (2013) — embeddings como representación que el attention opera; Nakamoto (2008) — cadena algorítmica formal.</div>
     </div>
     <div class="chain-item" id="2024-algoritmos-agenticos">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">O</span>
+        <span class="badge" aria-hidden="true">P</span>
         <span class="chain-year">2024</span>
         <h3 class="chain-title">Algoritmos agénticos&nbsp;<span class="chain-person">— Múltiples autores</span></h3>
       </div>
       <div class="chain-body"><p>La cadena que va de <strong>ReAct</strong> (Yao et al., Princeton/Google, 2022) a <strong>Tree-of-Thoughts</strong> (Yao et al., 2023), <strong>MCTS sobre LLMs</strong>, <strong>tool use estructurado</strong> (Anthropic, OpenAI, 2023-2024) y <strong>planning con verificación</strong> (múltiples equipos). El patrón que emerge: los LLMs actúan como heurísticas dentro de bucles de búsqueda clásica. Tree-of-Thoughts aplica búsqueda en árbol (el minimax de Von Neumann, 1928) pero con un LLM evaluando los nodos. MCTS (Monte Carlo Tree Search) — el mismo algoritmo que AlphaGo usó en Go — se combina con modelos de lenguaje para razonamiento complejo. La IA generativa regresa a los algoritmos de búsqueda clásica como estructura; el LLM aporta la heurística que antes tenía que programarse a mano.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> Claude Opus 4.7 y los agentes IA de 2025-2026 — aplicación directa · <strong>Depende de:</strong> Attention/Transformer (2017) — el LLM que actúa como heurística; AlphaGo (2016) — MCTS ya demostrado en juegos.</div>
+    </div>
+    <div class="chain-item" id="2025-alphaevolve-descubrimiento-algoritmico">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">Q</span>
+        <span class="chain-year">2025</span>
+        <h3 class="chain-title">AlphaEvolve · descubrimiento algorítmico&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>AlphaEvolve</strong> combina modelos Gemini que proponen cambios de código con evaluadores automáticos y un proceso evolutivo que conserva, recombina y refina las soluciones mejor puntuadas. El white paper describe optimizaciones desplegadas en infraestructura de Google y resultados matemáticos verificables, entre ellos procedimientos de multiplicación de matrices.</p><p>Su posición debe permanecer explícitamente <strong>provisional</strong>: la fuente principal es un white paper del propio desarrollador, no una evaluación independiente de todo el sistema. Aun así, representa una transición relevante: el agente deja de limitarse a escribir o ejecutar código y explora espacios de algoritmos donde cada propuesta puede comprobarse con una función objetiva.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> descubrimiento asistido por agentes con verificación automática · <strong>Depende de:</strong> Attention (2017), Algoritmos agénticos (2024) y <a href="05_SOFTWARE.html#2024-coding-agents">05_SOFTWARE#2024 · Coding agents</a></div>
     </div>
   </section>
 
@@ -707,6 +725,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Edsger Dijkstra</td>
           <td>Algoritmo de camino más corto en grafos</td>
           <td>Países Bajos / Mathematisch Centrum Ámsterdam</td>
+        </tr>
+        <tr>
+          <td>1957</td>
+          <td>Richard Bellman</td>
+          <td>Programación dinámica y procesos de decisión de Markov</td>
+          <td>EE.UU. / RAND</td>
         </tr>
         <tr>
           <td>1962</td>
@@ -840,6 +864,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Co-autor del mecanismo de atención</td>
           <td>EE.UU. / Google Brain</td>
         </tr>
+        <tr>
+          <td>2025</td>
+          <td>AlphaEvolve team</td>
+          <td>Búsqueda evolutiva de código y algoritmos</td>
+          <td>Google DeepMind</td>
+        </tr>
       </tbody>
     </table>
   </section>
@@ -855,6 +885,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1879-logica-de-predicados">01_LOGICA#1879 · Lógica de predicados</a> → Frege influye en Minimax y en Von Neumann</li>
       <li><span class="arrow">↗</span>De <a href="01_LOGICA.html#1931-incompletitud-entscheidungsproblem">01_LOGICA#1931 · Incompletitud · Entscheidungsproblem</a> → Gödel habilita Cook-Levin (los límites de lo demostrable inspiran los límites de lo computable)</li>
       <li><span class="arrow">↗</span>De <a href="04_ELECTRONICA.html#1946-eniac">04_ELECTRONICA#1946 · ENIAC</a> → ENIAC hace viable el Monte Carlo (simulación); hardware que ejecuta los algoritmos</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#1948-cibernetica">11_IA#1948 · Cibernética</a> → control y realimentación como puente hacia la decisión secuencial de Bellman</li>
       <li><span class="arrow">↗</span>De <a href="05_SOFTWARE.html#1958-lisp">05_SOFTWARE#1958 · LISP</a> → Word2Vec hereda representación simbólica; ecosistema que ejecuta algoritmos</li>
       <li><span class="arrow">↗</span>De <a href="11_IA.html#2013-word2vec">11_IA#2013 · Word2Vec</a> → embeddings que el mecanismo de atención opera</li>
       <li><span class="arrow">↗</span>De <a href="11_IA.html#2016-alphago">11_IA#2016 · AlphaGo</a> → MCTS demostrado, base de algoritmos agénticos</li>
@@ -869,6 +900,8 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↘</span>De MapReduce (2004) → habilita <a href="10_DATA.html#2007-nosql-bigtable-dynamo">10_DATA#2007 · NoSQL · BigTable · Dynamo</a>; <a href="09_INTERNET.html#2006-aws-cloud-publica">09_INTERNET#2006 · AWS · cloud pública</a></li>
       <li><span class="arrow">↘</span>De Attention (2017) → parallel con <a href="11_IA.html#2017-transformer">11_IA#2017 · Transformer</a> — mismo paper, primitiva algorítmica</li>
       <li><span class="arrow">↘</span>De Algoritmos agénticos (2024) → parallel con <a href="11_IA.html#2026-claude-opus-4-7-agentes">11_IA#2026 · Claude Opus 4.7 · agentes</a></li>
+      <li><span class="arrow">↘</span>De Bellman (1957) → habilita <a href="11_IA.html#1992-q-learning">11_IA#1992 · Q-learning</a> y la genealogía del aprendizaje por refuerzo</li>
+      <li><span class="arrow">↘</span>De AlphaEvolve (2025) → puente hacia <a href="05_SOFTWARE.html#2024-coding-agents">05_SOFTWARE#2024 · Coding agents</a> y el descubrimiento algorítmico verificable</li>
       <li><span class="arrow">↘</span>De TAOCP (1968) → habilita <a href="01_LOGICA.html#2021-lean-4-mathlib">01_LOGICA#2021 · Lean 4 + mathlib</a> (formalización como práctica)</li>
     </ul>
   </section>
@@ -893,7 +926,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">Fuente</h2>
     </div>
     <hr class="section-rule">
-    <p>Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html</p>
+    <p>Datos del grafo interactivo y del contraste documental registrado en <a href="../data/research/ai-history-crosscheck-20260719.md">ai-history-crosscheck-20260719.md</a>.</p>
   </section>
 
   <footer class="page-footer">

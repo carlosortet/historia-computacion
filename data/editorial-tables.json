@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "description": "Orden y metadatos de las tablas principales; las filas proceden de data/graph.json.",
+  "columns": [
+    {
+      "key": "year",
+      "label": "AÑO"
+    },
+    {
+      "key": "label",
+      "label": "HITO"
+    },
+    {
+      "key": "desc",
+      "label": "APORTACIÓN"
+    },
+    {
+      "key": "rel",
+      "label": "RELACIÓN CLAVE"
+    }
+  ],
+  "sections": [
+    {
+      "id": "main-log",
+      "order": 1,
+      "category": "LOG",
+      "summary": "1 · LÓGICA FORMAL — La base matemática",
+      "narrative": "narrativas/01_LOGICA.html"
+    },
+    {
+      "id": "main-arq",
+      "order": 2,
+      "category": "ARQ",
+      "summary": "2 · ARQUITECTURA — El concepto de \"ordenador\"",
+      "narrative": "narrativas/03_ARQUITECTURA.html"
+    },
+    {
+      "id": "main-ele",
+      "order": 3,
+      "category": "ELE",
+      "summary": "3 · ELECTRÓNICA — De válvulas a chips",
+      "narrative": "narrativas/04_ELECTRONICA.html"
+    },
+    {
+      "id": "main-sof",
+      "order": 4,
+      "category": "SOF",
+      "summary": "4 · SOFTWARE E INGENIERÍA DEL SOFTWARE",
+      "narrative": "narrativas/05_SOFTWARE.html"
+    },
+    {
+      "id": "main-poo",
+      "order": 5,
+      "category": "POO",
+      "summary": "5 · PARADIGMAS DE PROGRAMACIÓN",
+      "narrative": "narrativas/06_PARADIGMAS.html"
+    },
+    {
+      "id": "main-pc",
+      "order": 6,
+      "category": "PC",
+      "summary": "6 · MICROPROCESADOR Y PC",
+      "narrative": "narrativas/07_MICRO_PC.html"
+    },
+    {
+      "id": "main-ia",
+      "order": 7,
+      "category": "IA",
+      "summary": "7 · INTELIGENCIA ARTIFICIAL",
+      "narrative": "narrativas/11_IA.html"
+    },
+    {
+      "id": "main-gpu",
+      "order": 8,
+      "category": "GPU",
+      "summary": "8 · PARALELISMO — De GPUs a TPUs",
+      "narrative": "narrativas/12_PARALELISMO.html"
+    },
+    {
+      "id": "main-cua",
+      "order": 9,
+      "category": "CUA",
+      "summary": "9 · COMPUTACIÓN CUÁNTICA",
+      "narrative": "narrativas/13_CUANTICA.html"
+    },
+    {
+      "id": "main-sup",
+      "order": 10,
+      "category": "SUP",
+      "summary": "10 · SUPERCOMPUTACIÓN",
+      "narrative": "narrativas/14_SUPERCOMPUTACION.html"
+    },
+    {
+      "id": "main-data",
+      "order": 11,
+      "category": "DATA",
+      "summary": "11 · BASES DE DATOS — De Codd a la memoria agéntica",
+      "narrative": "narrativas/10_DATA.html"
+    },
+    {
+      "id": "main-net",
+      "order": 12,
+      "category": "NET",
+      "summary": "12 · INTERNET Y WEB — De ARPANET al edge",
+      "narrative": "narrativas/09_INTERNET.html"
+    },
+    {
+      "id": "main-robot",
+      "order": 13,
+      "category": "ROBOT",
+      "summary": "13 · ROBÓTICA — De las tortugas cibernéticas a los Foundation Models",
+      "narrative": "narrativas/08_ROBOTICA.html"
+    },
+    {
+      "id": "main-sim",
+      "order": 14,
+      "category": "SIM",
+      "summary": "14 · SIMULACIÓN — De Monte Carlo a los World Models",
+      "narrative": "narrativas/15_SIMULACION.html"
+    },
+    {
+      "id": "main-alg",
+      "order": 15,
+      "category": "ALG",
+      "summary": "15 · ALGORITMOS — De Minimax al razonamiento agéntico",
+      "narrative": "narrativas/02_ALGORITMOS.html"
+    }
+  ]
+}

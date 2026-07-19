@@ -11,7 +11,7 @@
 
 ## Qué es esto
 
-Una línea temporal interactiva con **226 hitos documentados** y **350 relaciones tipificadas** que recorre la historia de la computación, desde la Pascalina de Pascal (1642) hasta escenarios explícitamente marcados como esperados para 2027. Los nodos futuros no se presentan como hechos consumados.
+Una línea temporal interactiva con **239 hitos documentados**, **380 relaciones tipificadas** y **241 referencias** que recorre la historia de la computación, desde la Pascalina de Pascal (1642) hasta escenarios explícitamente marcados como esperados para 2027. Los nodos futuros no se presentan como hechos consumados.
 
 Está organizada en **15 columnas temáticas** en el grafo + **8 tablas extra** complementarias (no en grafo) accesibles desde la cabecera.
 
@@ -19,8 +19,8 @@ Está organizada en **15 columnas temáticas** en el grafo + **8 tablas extra** 
 
 | # | Columna | Cobertura |
 |---|---|---|
-| 1 | LÓGICA | Boole · Frege · Gödel · Shannon → HoTT · Lean 4 · AlphaProof |
-| 2 | ALGORITMOS | Minimax · Dijkstra · A* · STRIPS · Knuth · RSA · MapReduce · Attention · Agentic |
+| 1 | LÓGICA | Boole · Frege · Gödel · Shannon → HoTT · Lean 4 · AlphaProof · Gemini IMO |
+| 2 | ALGORITMOS | Minimax · Bellman · Dijkstra · A* · STRIPS · Knuth · RSA · MapReduce · Attention · agentes · AlphaEvolve |
 | 3 | ARQUITECTURA | Babbage · Turing · von Neumann · autómatas autoreplicantes |
 | 4 | ELECTRÓNICA | Z3 · ENIAC · transistor · IC · Moore · GAA · Project Silica |
 | 5 | SOFTWARE | Hopper · FORTRAN · COBOL · Unix · C · GNU · Linux · Git · Docker · Copilot · Coding agents |
@@ -29,11 +29,11 @@ Está organizada en **15 columnas temáticas** en el grafo + **8 tablas extra** 
 | 8 | ROBÓTICA | Grey Walter · Unimate · Shakey · SLAM · PROMETHEUS · Stanley · Roomba · DARPA UC · Spot · humanoides → Foundation Models |
 | 9 | INTERNET | ARPANET · TCP/IP · WWW · Mosaic · Google · AWS · Kubernetes · Edge+Web3 |
 | 10 | DATA | Codd · System R · Oracle · NoSQL · FAISS · vector DBs · pgvector · MCP · Agentic memory |
-| 11 | IA | McCulloch-Pitts · Turochamp · Logic Theorist · Dartmouth · perceptrón · DENDRAL · ELIZA · dos inviernos · backprop · Deep Blue · Watson · AlexNet · Transformer · AlphaFold · ChatGPT · Nobel Física+Química · Opus 4.7 |
+| 11 | IA | McCulloch-Pitts · cibernética · Hebb · IA simbólica · redes bayesianas · aprendizaje estadístico y por refuerzo · LSTM · AlexNet · Transformer · AlphaFold · ChatGPT · AlphaGenome |
 | 12 | PARALELISMO | GeForce 256 · CUDA · OpenCL · Tensor Cores · TPU v1→v8 · Cerebras · Etched · Rubin · Vera |
 | 13 | CUÁNTICA | Benioff · Feynman · Deutsch · Shor · QEC · Grover · 2 qubits · Sycamore · Heron · Willow · Majorana (en debate) · Loon · Estim. ruptura RSA · Cockatoo (esp.) |
 | 14 | SUPERCOMPUTACIÓN | Cray-1 · ASCI Red · Roadrunner · Fugaku · Frontier · Aurora · El Capitan · JUPITER |
-| 15 | SIMULACIÓN | Monte Carlo · ENIAC weather · SPICE · CFD · NKS · PhysX · Omniverse · World Models · Cosmos · Foundation Sim (hipótesis) |
+| 15 | SIMULACIÓN | Monte Carlo · ENIAC weather · SPICE · CFD · NKS · PhysX · Omniverse · World Models · Aardvark Weather · Cosmos · Foundation Sim (hipótesis) |
 
 ### 8 tablas extra (no en grafo · accesibles desde cabecera)
 
@@ -65,11 +65,18 @@ La página incluye un apéndice extenso sobre el **IBM System/23 Datamaster (198
 
 ## Archivos en este repo
 
-- `historia-computacion-hitos.html` — la página completa, autocontenida (CSS + JS + SVG inline)
-- `data/graph.json` — **fuente canónica** de los 226 nodos y 350 relaciones
+- `historia-computacion-hitos.html` — página pública autocontenida y **generada**; no se edita a mano
+- `src/historia-computacion.template.html` — plantilla canónica de estructura, diseño y textos no tabulares
+- `data/graph.json` — **fuente canónica** de los 239 nodos y 380 relaciones
 - `data/graph.schema.json` — contrato de estructura del grafo
+- `data/editorial-tables.json` — orden y metadatos de las 15 tablas principales; sus filas proceden del grafo
+- `data/extra-tables.json` — fuente canónica de las 7 tablas editoriales complementarias
+- `data/bibliography.json` — fuente canónica de las 241 referencias
+- `data/*.schema.json` — contratos versionados para todas las fuentes estructuradas
 - `data/research/ia-timeline-20260718.md` — registro de procedencia y decisiones de la auditoría IA
+- `data/research/ai-history-crosscheck-20260719.md` — contraste histórico ampliado, jerarquía de evidencia y decisiones de incorporación
 - `libro/fact-check-editorial-20260718.md` — hechos confirmados, riesgos y pendientes antes de circulación editorial
+- `libro/eje-editorial-ia-sociedad-20260719.md` — integración transversal de datos, evaluación y regulación
 - `narrativas/*.md` — fuentes editoriales de los 15 ensayos y su índice
 - `historia-computacion-hitos.md` — índice estructural y registro de versión
 - `SY34-0241-1_IBM_5324_Service_Manual.pdf` — manual técnico oficial IBM 5324 System/23 (May 1982, 17 MB · espejo de bitsavers.org)
@@ -77,11 +84,13 @@ La página incluye un apéndice extenso sobre el **IBM System/23 Datamaster (198
 
 ## Flujo de mantenimiento seguro
 
-1. Editar `data/graph.json`, no los arrays JavaScript incrustados en el HTML.
-2. Ejecutar `node scripts/sync-graph.mjs`; valida esquema, categorías, fechas, IDs, duplicados, huérfanos e inversiones temporales y sincroniza el HTML.
-3. Editar las narrativas en Markdown y ejecutar `python3 _generador_narrativas_html.py`.
-4. Ejecutar `node scripts/check-narrative-links.mjs` y `node scripts/check-content-consistency.mjs`.
-5. Revisar el diff y el registro de fact-check antes de publicar.
+1. Editar la fuente correspondiente: `data/graph.json`, `data/bibliography.json`, `data/extra-tables.json` o `src/historia-computacion.template.html`.
+2. Ejecutar `node scripts/build-site.mjs`; valida las fuentes y regenera de forma determinista el HTML público. `scripts/sync-graph.mjs` se conserva como alias compatible.
+3. Editar las narrativas en Markdown y ejecutar `python3 _generador_narrativas_html.py` cuando cambien.
+4. Ejecutar `node scripts/check-generated-site.mjs`, `node scripts/check-site-links.mjs`, `node scripts/check-narrative-links.mjs` y `node scripts/check-content-consistency.mjs`.
+5. Revisar el diff y el registro de fact-check antes de publicar. Nunca editar directamente `historia-computacion-hitos.html`.
+
+La arquitectura y las reglas para incorporar datos sin crear duplicidades están descritas en `docs/arquitectura-contenidos.md`.
 
 Los hitos previstos llevan `(esp.)` y un lenguaje probabilístico. Una fuente corporativa acredita lo que una empresa anuncia; no equivale por sí sola a consenso científico.
 
@@ -113,6 +122,7 @@ Contenido bajo **CC BY-SA 4.0** (ver `LICENSE`). El PDF del manual IBM es propie
 
 ## Versiones
 
+- **v0.12.0** (2026-07-19) — Contraste ampliado de IA: 239 nodos · 380 relaciones · 241 referencias. Incorpora cibernética, Hebb, Bellman, Samuel, Neocognitron, redes bayesianas, Q-learning, SVM, LSTM, Gemini IMO, Aardvark Weather, AlphaEvolve y AlphaGenome; añade un eje editorial de IA y sociedad. Las tablas y la bibliografía pasan a fuentes JSON canónicas y el HTML público se convierte en una salida reproducible con controles de paridad.
 - **v0.12.0-rc.1** (2026-07-18, local; no desplegada) — Auditoría IA: 226 nodos · 350 relaciones · 222 referencias. Añadidos Turochamp, tortugas de Grey Walter, Logic Theorist, DENDRAL, A*, STRIPS, informe Lighthill, segundo invierno, SLAM, PROMETHEUS, Stanley y Watson. Corregidos ELIZA, Nobel 2024, Cosmos/Genesis, Opus 4.7 y el grado de certeza de Majorana 1 y Foundation Simulation. Fuente canónica JSON y validadores reproducibles.
 - **v0.11.0** (2026-04-26) — **GitHub Pages mirror activado**: `https://carlosortet.github.io/historia-computacion/` sirve la última versión del repo automáticamente en cada `git push` (sin esperar TTL Cloudflare). `index.html` con redirección + URL canónica preservada hacia Zoopa para evitar conflicto SEO. Ventajas: backup público permanente · cache invalidation instantánea · URLs versionables por commit hash para citas académicas.
 - **v0.10.0** (2026-04-26) — **Accesibilidad WCAG 2.1 AA del grafo SVG**: cada nodo ahora es focuseable (`tabindex="0"`, `role="button"`, `aria-label` completo con año + hito + descripción + relación) · tooltip declarado como `role="tooltip"` con `aria-live="polite"` y `aria-hidden` sincronizado · navegación por teclado: `Tab` recorre nodos en orden cronológico, `Enter`/`Space` aísla relaciones, `Esc` resetea · tooltip se posiciona automáticamente bajo el nodo cuando se llega por focus · ring visual `:focus-visible` con outline amarillo IBM + glow drop-shadow.

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SIMULACIÓN · Del dado de von Neumann al mundo sintético · Narrativas Historia Computación · 498 Advance</title>
-<meta name="description" content="Desde la primera predicción meteorológica numérica hasta los modelos generativos que aprenden física al ver vídeos del mundo real: la simulación pasa de programarse a aprenderse.">
+<meta name="description" content="Desde la primera predicción meteorológica numérica hasta los modelos que aprenden a pronosticar a partir de observaciones: la simulación pasa de programarse por completo a combinar">
 <meta name="author" content="Carlos Ortet · 498 Advance">
 <link rel="canonical" href="https://zoopa.es/files/narrativas/narrativa-simulacion.html">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231A1A1A'/%3E%3Ctext x='50' y='62' font-family='IBM Plex Sans,sans-serif' font-size='52' font-weight='900' fill='%2333B1FF' text-anchor='middle' letter-spacing='-3'%3E498%3C/text%3E%3C/svg%3E">
@@ -526,7 +526,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     <span class="doc-num">SX-498A-V02 · CAP-15</span>
   </header>
   <h1 class="page-title">SIMULACIÓN · Del dado de von Neumann al mundo sintético</h1>
-  <p class="page-subtitle">Desde la primera predicción meteorológica numérica hasta los modelos generativos que aprenden física al ver vídeos del mundo real: la simulación pasa de programarse a aprenderse.</p>
+  <p class="page-subtitle">Desde la primera predicción meteorológica numérica hasta los modelos que aprenden a pronosticar a partir de observaciones: la simulación pasa de programarse por completo a combinar ecuaciones, datos y aprendizaje.</p>
   <hr class="title-rule">
 
 
@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar problemas que no tienen una solución analítica manejable. En ocho décadas recorre meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en ingeniería aeronáutica, física en tiempo real para videojuegos, gemelos digitales industriales y modelos generativos que proponen escenarios aprendidos de datos. Estos últimos no sustituyen una simulación científica validada: amplían el repertorio, con fidelidad y causalidad todavía limitadas. El patrón: cuando aumenta la potencia de cómputo, nuevos fenómenos pasan de “imposibles de simular” a “simulables en tiempo útil”.</p>
+    <p>La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar problemas que no tienen una solución analítica manejable. En ocho décadas recorre meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en ingeniería aeronáutica, física en tiempo real para videojuegos, gemelos digitales industriales y modelos aprendidos de datos. Aardvark Weather (2025) cierra aquí un arco preciso: de una previsión de 24 horas que ocupaba 24 horas de ENIAC a un sistema de aprendizaje que transforma observaciones en pronósticos globales y locales. Estos modelos no invalidan la simulación científica ni su verificación: cambian la composición de la cadena y abren nuevas preguntas sobre generalización, trazabilidad y operación. El patrón: cuando mejoran el cómputo y los métodos, nuevos fenómenos pasan de “imposibles de simular” a “simulables en tiempo útil”.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -626,9 +626,18 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>OpenAI</strong> presenta Sora (15 feb 2024): modelo generativo de vídeo capaz de producir clips de hasta un minuto en la demostración de investigación. Capta regularidades de movimiento y espacio a partir de datos, pero el propio informe reconoce fallos de física, causalidad y continuidad.</p><p><strong>Google DeepMind</strong> publica Genie (paper arXiv, 23 feb 2024): modelo generativo entrenado en vídeos de plataformas 2D que produce entornos interactivos a partir de una imagen o una descripción, sin etiquetas de acciones durante el entrenamiento.</p><p>La transición conceptual no sustituye la simulación numérica: añade modelos aprendidos capaces de proponer escenarios o aproximar dinámicas donde escribir todas las reglas resulta costoso.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> NVIDIA Cosmos (2025) · <strong>Depende de:</strong> Digital Twins (2022), <a href="11_IA.html#2023-gpt-4">11_IA#2023 · GPT-4</a> y Transformer como motor generativo</div>
     </div>
-    <div class="chain-item" id="2025-nvidia-cosmos">
+    <div class="chain-item" id="2025-aardvark-weather">
       <div class="chain-head">
         <span class="badge" aria-hidden="true">J</span>
+        <span class="chain-year">2025</span>
+        <h3 class="chain-title">Aardvark Weather&nbsp;<span class="chain-person">— Allen, Markou y equipo</span></h3>
+      </div>
+      <div class="chain-body"><p><strong>Aardvark Weather</strong>, publicado en <em>Nature</em> el 20 de marzo de 2025, integra en un único sistema de aprendizaje tareas que la predicción meteorológica convencional distribuye entre asimilación de observaciones, modelos numéricos y posprocesado. El trabajo transforma observaciones en pronósticos globales y locales y demuestra predicciones locales útiles de hasta diez días en las variables evaluadas.</p><p>La novedad no equivale a haber sustituido toda la meteorología operacional. El artículo presenta un sistema de investigación, con evaluaciones y dominios concretos; desplegar una predicción pública exige además calibración, vigilancia de extremos, infraestructura y responsabilidad institucional. Su importancia histórica reside en mostrar que una cadena científica construida durante setenta y cinco años puede reformularse de extremo a extremo mediante aprendizaje.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> sistemas híbridos de previsión científica · <strong>Depende de:</strong> Weather/ENIAC (1950), CFD industrial (1989) y World Models (2024) en paralelo metodológico</div>
+    </div>
+    <div class="chain-item" id="2025-nvidia-cosmos">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">K</span>
         <span class="chain-year">2025</span>
         <h3 class="chain-title">NVIDIA Cosmos&nbsp;<span class="chain-person">— NVIDIA</span></h3>
       </div>
@@ -637,7 +646,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
     </div>
     <div class="chain-item" id="2027-foundation-simulation-esp">
       <div class="chain-head">
-        <span class="badge" aria-hidden="true">K</span>
+        <span class="badge" aria-hidden="true">L</span>
         <span class="chain-year">2027</span>
         <h3 class="chain-title">Foundation simulation (esp.)&nbsp;<span class="chain-person">— hipótesis editorial</span></h3>
       </div>
@@ -702,6 +711,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Bullet Physics (open source)</td>
           <td>Sony / Google</td>
         </tr>
+        <tr>
+          <td>2025</td>
+          <td>Anna Allen, Stratis Markou y Richard Turner</td>
+          <td>Aardvark Weather, predicción aprendida de extremo a extremo</td>
+          <td>University of Cambridge / Alan Turing Institute</td>
+        </tr>
       </tbody>
     </table>
   </section>
@@ -729,6 +744,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↘</span>De NVIDIA Cosmos (2025) → habilita <a href="08_ROBOTICA.html#2027-robot-fm-cross-embodiment-esp">08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)</a> (datos sintéticos a escala)</li>
       <li><span class="arrow">↘</span>De Foundation Simulation (2027) → paralelo con <a href="08_ROBOTICA.html#2027-robot-fm-cross-embodiment-esp">08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)</a> (misma frontera)</li>
       <li><span class="arrow">↘</span>De PhysX/Bullet → motores de juego como infraestructura de simulación física general</li>
+      <li><span class="arrow">↘</span>De Aardvark Weather (2025) → caso de estudio para <a href="11_IA.html">11_IA</a> sobre sistemas científicos de extremo a extremo</li>
     </ul>
   </section>
 
@@ -751,7 +767,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">Fuente</h2>
     </div>
     <hr class="section-rule">
-    <p>Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html</p>
+    <p>Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html y contrastados en <code>data/research/ai-history-crosscheck-20260719.md</code>.</p>
   </section>
 
   <footer class="page-footer">

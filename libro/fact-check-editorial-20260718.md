@@ -1,4 +1,4 @@
-# Registro de fact-check editorial · 18/07/2026
+# Registro de fact-check editorial · abierto el 18/07/2026 · actualizado el 19/07/2026
 
 ## Propósito
 
@@ -15,10 +15,10 @@ Estados:
 
 | Afirmación | Estado | Evidencia o control |
 |---|---|---|
-| El grafo contiene 226 nodos y 350 relaciones | Confirmado | `data/graph.json` y `node scripts/sync-graph.mjs` |
-| No hay IDs duplicados, extremos inexistentes, nodos huérfanos ni inversiones temporales injustificadas | Confirmado | Validador del grafo, revisión 18/07/2026 |
-| Las 16 narrativas declaran el mismo número de hitos que contienen | Confirmado | `node scripts/check-content-consistency.mjs` |
-| La bibliografía de la web contiene 222 IDs únicos | Confirmado | `node scripts/check-content-consistency.mjs` |
+| El grafo contiene 239 nodos y 380 relaciones | Confirmado | `data/graph.json` y `node scripts/sync-graph.mjs` |
+| No hay IDs duplicados, extremos inexistentes, nodos huérfanos ni inversiones temporales injustificadas | Confirmado | Validador del grafo, revisión 19/07/2026 |
+| Las 15 narrativas declaran el mismo número de hitos que su categoría del grafo | Confirmado | `node scripts/check-content-consistency.mjs` |
+| La bibliografía de la web contiene 241 IDs únicos | Confirmado | `node scripts/check-content-consistency.mjs` |
 | El contenido se publica bajo CC BY-SA 4.0 | Confirmado | `LICENSE`; los materiales de terceros conservan sus derechos y excepciones |
 
 ## Hechos de alta sensibilidad revisados
@@ -34,14 +34,18 @@ Estados:
 | Las GAN están detrás de toda imagen sintética | Matizado | Se limita su papel histórico y se distingue de la posterior hegemonía de los modelos de difusión |
 | Linux ocupa porcentajes fijos de servidores y móviles | Matizado | Se eliminan porcentajes volátiles. Para supercomputación se usa la estadística reproducible de la familia Linux en TOP500. [TOP500](https://www.top500.org/statistics/details/osfam/1/) |
 | ELIZA es de 1965 | Matizado | Se documenta desarrollo 1964–66 y publicación de 1966. [Weizenbaum, 1966](https://doi.org/10.1145/365153.365168) |
+| La apertura doméstica de McCulloch y Pitts puede narrarse como una escena reconstruida | Matizado | Se retiran sofá, convivencia, diálogos y cocina no documentados del prólogo y de la campaña; la apertura se apoya en el artículo de 1943 y en el cruce intelectual verificable |
+| Gemini Deep Think obtuvo oro IMO mediante prueba formal verificada | Matizado | Alcanzó 35/42 puntos y cinco de seis problemas en lenguaje natural, evaluados con criterios de la IMO; no se presenta como verificación mecánica. [Google DeepMind](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/) |
+| Aardvark sustituye toda la meteorología operacional | Matizado | El artículo demuestra una cadena aprendida de extremo a extremo en tareas evaluadas; el despliegue operacional añade calibración, extremos, infraestructura y responsabilidad. [Nature](https://doi.org/10.1038/s41586-025-08897-0) |
+| AlphaEvolve es un resultado científico consolidado | Matizado | Se incorpora como hito provisional respaldado por informe técnico y preprint, no con el peso de un resultado revisado por pares. [arXiv](https://arxiv.org/abs/2506.13131) |
+| El Reglamento europeo de IA se aplicó íntegramente el 1/08/2024 | Matizado | Esa fecha corresponde a su entrada en vigor; las obligaciones se aplican por fases. [Comisión Europea](https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en) |
 
-La auditoría completa de los 39 hechos recibidos y sus fuentes está en `data/research/ia-timeline-20260718.md`.
+La auditoría de los 39 hechos recibidos está en `data/research/ia-timeline-20260718.md`; el contraste histórico ampliado y sus decisiones de evidencia están en `data/research/ai-history-crosscheck-20260719.md`.
 
 ## Pendientes antes de circulación editorial
 
 | Prioridad | Afirmación o activo | Acción necesaria |
 |---|---|---|
-| Alta | Escena doméstica de McCulloch y Pitts; infancia, alojamiento y relación personal | Citar una biografía o archivo fiable por cada detalle. Si no se consigue, convertir la escena en apertura documental sin reconstrucción íntima |
 | Alta | Frases textuales atribuidas a protagonistas | Exigir fuente con página, audio o transcripción. No reconstruir citas de memoria |
 | Alta | Biografía profesional del autor, clientes y cargos | Adjuntar CV abreviado, enlaces corporativos y, cuando proceda, autorización para citar clientes |
 | Alta | Tráfico, audiencia, newsletter, preventa y conferencias | Anexar analítica con fecha, definición de cada métrica y periodo. Hasta entonces se describen como canales o pilotos, no como tracción |

@@ -536,7 +536,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">El arco</h2>
     </div>
     <hr class="section-rule">
-    <p>La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamiento en cálculo. Durante dos siglos, la lógica avanza dentro de la filosofía y las matemáticas puras, sin tocar ninguna máquina. El giro llega en 1937, cuando Shannon demuestra que los operadores de Boole son el plano eléctrico de un circuito. A partir de ahí, la lógica deja de ser abstracción y se convierte en ingeniería. El segundo arco, que empieza en Gödel y Turing, traza los límites de lo que puede demostrarse: y esos límites fuerzan la aparición del ordenador. El tercer arco, abierto en 2013 con HoTT, pregunta si las máquinas pueden hacer matemáticas formales por sí solas. En 2024, AlphaProof responde que sí, al nivel de olimpiada.</p>
+    <p>La columna LÓGICA arranca con Leibniz y su obsesión de convertir el pensamiento en cálculo. Durante dos siglos, la lógica avanza dentro de la filosofía y las matemáticas puras, sin tocar ninguna máquina. El giro llega en 1937, cuando Shannon demuestra que los operadores de Boole son el plano eléctrico de un circuito. A partir de ahí, la lógica deja de ser abstracción y se convierte en ingeniería. El segundo arco, que empieza en Gödel y Turing, traza los límites de lo que puede demostrarse: y esos límites fuerzan la aparición del ordenador. El tercer arco, abierto en 2013 con HoTT, pregunta hasta dónde pueden ayudar las máquinas a construir y verificar matemáticas. AlphaProof alcanza nivel de plata en 2024 con prueba formal; Gemini Deep Think obtiene estándar de oro en 2025 con soluciones evaluadas en lenguaje natural. Son logros distintos y no deben confundirse.</p>
   </section>
 
   <section class="section" id="la-cadena">
@@ -635,6 +635,15 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <div class="chain-body"><p><strong>DeepMind</strong> publica AlphaProof y AlphaGeometry en julio de 2024. En la IMO 2024 (International Mathematical Olympiad), el sistema resuelve 4 de 6 problemas, incluyendo dos de los tres más difíciles. Medalla de plata equivalente — el primer resultado de plata para un sistema automatizado en la olimpiada más exigente del mundo. AlphaProof combina un modelo de lenguaje con el asistente de pruebas Lean: el LLM propone pasos de prueba, Lean verifica cada uno formalmente. AlphaGeometry usa un sistema diferente (cálculo simbólico + LLM) para los problemas de geometría.</p></div>
       <div class="chain-rel"><strong>Conduce a:</strong> era de formalización matemática asistida por IA — el círculo Boole → Hilbert → Gödel → Turing → IA razonando en lógica formal se cierra. · <strong>Depende de:</strong> Lean 4 (2021) — motor de verificación; Transformer (2017) — LLM que propone los pasos.</div>
     </div>
+    <div class="chain-item" id="2025-gemini-deep-think-oro-imo">
+      <div class="chain-head">
+        <span class="badge" aria-hidden="true">K</span>
+        <span class="chain-year">2025</span>
+        <h3 class="chain-title">Gemini Deep Think · oro IMO&nbsp;<span class="chain-person">— Google DeepMind</span></h3>
+      </div>
+      <div class="chain-body"><p>Una versión avanzada de <strong>Gemini Deep Think</strong> obtiene <strong>35 de 42 puntos</strong> en la International Mathematical Olympiad de 2025, suficiente para el estándar de medalla de oro. Resuelve cinco de los seis problemas dentro del límite oficial de cuatro horas y media y redacta las soluciones en lenguaje natural; coordinadores de la IMO las califican con los mismos criterios que las de los participantes.</p><p>El cambio frente a 2024 es metodológico. AlphaProof dependía de formalización en Lean y AlphaGeometry de un sistema especializado; Gemini trabaja de extremo a extremo sobre el enunciado natural. Eso amplía el alcance, pero no equivale a una demostración formal verificada por máquina ni elimina la inteligencia irregular que muestran estos modelos en tareas sencillas.</p></div>
+      <div class="chain-rel"><strong>Conduce a:</strong> nueva generación de asistentes matemáticos híbridos · <strong>Depende de:</strong> AlphaProof / AlphaGeometry (2024), Transformer y aprendizaje por refuerzo para razonamiento</div>
+    </div>
   </section>
 
   <section class="section" id="personas-clave">
@@ -717,6 +726,12 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
           <td>Formalización del liquid tensor experiment en Lean</td>
           <td>Alemania / Universidad de Bonn</td>
         </tr>
+        <tr>
+          <td>2025</td>
+          <td>Google DeepMind, equipo Gemini Deep Think</td>
+          <td>Soluciones en lenguaje natural con estándar de oro IMO</td>
+          <td>Reino Unido / EE.UU.</td>
+        </tr>
       </tbody>
     </table>
   </section>
@@ -733,6 +748,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↗</span>De <a href="03_ARQUITECTURA.html#1936-maquina-universal">03_ARQUITECTURA#1936 · Máquina universal</a> → Turing responde directamente al Entscheidungsproblem (paralelo a Church 1936)</li>
       <li><span class="arrow">↗</span>De <a href="02_ALGORITMOS.html#1968-knuth-taocp-vol-1">02_ALGORITMOS#1968 · Knuth · TAOCP Vol 1</a> → antecedente cultural de la formalización algorítmica que habilita Lean 4</li>
       <li><span class="arrow">↗</span>De <a href="05_SOFTWARE.html#2021-github-copilot">05_SOFTWARE#2021 · GitHub Copilot</a> / <a href="03_ARQUITECTURA.html">03_ARQUITECTURA</a> Transformer → AlphaProof usa un LLM como generador de pasos de prueba</li>
+      <li><span class="arrow">↗</span>De <a href="11_IA.html#2024-o1-reasoning">11_IA#2024 · o1 · reasoning</a> → contexto del aprendizaje por refuerzo aplicado a razonamiento matemático prolongado</li>
     </ul>
     <p>Lo que esta columna <strong>aporta</strong> a otras columnas:</p>
     <ul class="cross-list">
@@ -741,6 +757,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <li><span class="arrow">↘</span>De Gödel → habilita <a href="02_ALGORITMOS.html#1971-cook-levin-np">02_ALGORITMOS#1971 · Cook-Levin · NP</a> (vía cadena Gödel → Turing → complejidad)</li>
       <li><span class="arrow">↘</span>De Shannon 1948 → habilita TCP/IP y toda la comunicación digital — sustrato matemático de <a href="09_INTERNET.html">09_INTERNET</a></li>
       <li><span class="arrow">↘</span>De Lean 4 → habilita <a href="#2024-alphaproof-alphageometry">#2024 · AlphaProof / AlphaGeometry</a></li>
+      <li><span class="arrow">↘</span>De AlphaProof (2024) → continúa en <a href="#2025-gemini-deep-think-oro-imo">#2025 · Gemini Deep Think · oro IMO</a>, con el paso de sistemas especializados a soluciones de extremo a extremo</li>
     </ul>
   </section>
 
@@ -764,7 +781,7 @@ a:hover{color:var(--tab-color);text-decoration-color:var(--tab-color)}
       <h2 class="section-title">Fuente</h2>
     </div>
     <hr class="section-rule">
-    <p>Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html</p>
+    <p>Datos del grafo interactivo y del contraste documental registrado en <a href="../data/research/ai-history-crosscheck-20260719.md">ai-history-crosscheck-20260719.md</a>.</p>
   </section>
 
   <footer class="page-footer">

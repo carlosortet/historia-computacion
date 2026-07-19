@@ -917,7 +917,7 @@
       "cat": "IA",
       "year": 2022,
       "label": "ChatGPT",
-      "desc": "OpenAI lanza ChatGPT (30 nov 2022). Producto masivo del primer LLM conversacional. 100M usuarios en 2 meses.",
+      "desc": "OpenAI lanza ChatGPT (30 nov 2022): una interfaz conversacional basada en un LLM que alcanza una adopción global extraordinariamente rápida.",
       "rel": "Cambio cultural y económico a escala global. Abre la era IA generativa de consumo."
     },
     {
@@ -1013,8 +1013,8 @@
       "cat": "IA",
       "year": 2025,
       "label": "DeepSeek-R1",
-      "desc": "DeepSeek (China) libera R1 (ene 2025): primer reasoning model open-weights competitivo con OpenAI o1. Demuestra que el extended thinking se puede entrenar con presupuesto modesto.",
-      "rel": "Recalibra la estrategia global: open-weights ya no quedan atrás. Provoca caída del 16% de NVIDIA en un día."
+      "desc": "DeepSeek (China) libera R1 (ene 2025): modelo de razonamiento con pesos abiertos competitivo en varias evaluaciones. Reaviva el debate sobre coste, eficiencia y apertura.",
+      "rel": "Recalibra la estrategia global de modelos abiertos. Las cifras publicadas para el entrenamiento final de V3 no equivalen al coste total de desarrollar R1."
     },
     {
       "id": "gpt5",
@@ -1807,6 +1807,110 @@
       "label": "Algoritmos agénticos",
       "desc": "ReAct (2022) → Tree-of-Thoughts (2023) → MCTS sobre LLMs → tool use estructurado → planning con verificación. Base operativa de los agentes IA.",
       "rel": "La inteligencia artificial vuelve a abrazar la búsqueda algorítmica clásica — pero con LLMs como heurística. Cierra el círculo Minimax → MCTS → Tree-of-Thoughts."
+    },
+    {
+      "id": "wienerCybernetics",
+      "cat": "IA",
+      "year": 1948,
+      "label": "Cibernética · Wiener",
+      "desc": "Norbert Wiener publica Cybernetics y formaliza el control y la comunicación mediante realimentación en animales, máquinas y sistemas sociales.",
+      "rel": "Une información, control y conducta; abre una genealogía distinta de la IA simbólica que desemboca en robótica, autonomía y agentes."
+    },
+    {
+      "id": "hebb",
+      "cat": "IA",
+      "year": 1949,
+      "label": "Aprendizaje hebbiano",
+      "desc": "Donald O. Hebb propone que la activación repetida entre neuronas refuerza sus conexiones: una hipótesis neuropsicológica de aprendizaje por asociación.",
+      "rel": "Aporta el principio de plasticidad que enlaza la neurona formal de McCulloch-Pitts con perceptrones y redes que ajustan pesos."
+    },
+    {
+      "id": "samuelCheckers",
+      "cat": "IA",
+      "year": 1959,
+      "label": "Samuel Checkers · machine learning",
+      "desc": "Arthur Samuel publica su sistema de damas, capaz de mejorar mediante autojuego y ajuste de una función de evaluación; el trabajo ayuda a fijar el término machine learning.",
+      "rel": "Convierte los juegos en laboratorio de aprendizaje y conecta Turochamp con Deep Blue, AlphaGo y el aprendizaje por refuerzo."
+    },
+    {
+      "id": "bellmanMDP",
+      "cat": "ALG",
+      "year": 1957,
+      "label": "Bellman · decisión de Markov",
+      "desc": "Richard Bellman formula la programación dinámica y los procesos de decisión de Markov para optimizar secuencias de acciones bajo incertidumbre.",
+      "rel": "Proporciona la base matemática del valor, la política y la recompensa que heredará el aprendizaje por refuerzo."
+    },
+    {
+      "id": "neocognitron",
+      "cat": "IA",
+      "year": 1980,
+      "label": "Neocognitron",
+      "desc": "Kunihiko Fukushima presenta una red jerárquica con campos receptivos locales y tolerancia a desplazamientos para reconocer patrones visuales.",
+      "rel": "Es el puente arquitectónico entre el perceptrón y las redes convolucionales de LeNet y AlexNet."
+    },
+    {
+      "id": "bayesNets",
+      "cat": "IA",
+      "year": 1986,
+      "label": "Redes bayesianas · Pearl",
+      "desc": "Judea Pearl sistematiza las redes de creencias y la propagación local de probabilidades para razonar con evidencia incompleta e incertidumbre.",
+      "rel": "Corrige la rigidez del verdadero/falso en la IA simbólica y conecta con diagnóstico, percepción, robótica probabilística y causalidad."
+    },
+    {
+      "id": "qlearning",
+      "cat": "IA",
+      "year": 1992,
+      "label": "Q-learning",
+      "desc": "Christopher Watkins y Peter Dayan publican la prueba de convergencia de Q-learning: un agente aprende el valor de actuar en cada estado sin conocer el modelo del entorno.",
+      "rel": "Hace operativo el aprendizaje por refuerzo sin modelo y enlaza Bellman con la posterior era de autojuego y agentes."
+    },
+    {
+      "id": "svm",
+      "cat": "IA",
+      "year": 1995,
+      "label": "Support Vector Machines",
+      "desc": "Corinna Cortes y Vladimir Vapnik publican las redes de vectores soporte, que maximizan el margen de separación y usan kernels para fronteras no lineales.",
+      "rel": "Representa la hegemonía del aprendizaje estadístico en los años noventa y dos mil, antes del retorno del deep learning."
+    },
+    {
+      "id": "lstm",
+      "cat": "IA",
+      "year": 1997,
+      "label": "LSTM",
+      "desc": "Sepp Hochreiter y Jürgen Schmidhuber introducen Long Short-Term Memory para conservar y olvidar información mediante compuertas en secuencias largas.",
+      "rel": "Sostiene una generación de reconocimiento de voz, traducción y modelado secuencial antes de que el Transformer elimine la recurrencia."
+    },
+    {
+      "id": "geminiIMO",
+      "cat": "LOG",
+      "year": 2025,
+      "label": "Gemini Deep Think · oro IMO",
+      "desc": "Una versión avanzada de Gemini Deep Think obtiene 35 de 42 puntos y estándar de medalla de oro en la IMO 2025, resolviendo cinco de seis problemas en lenguaje natural dentro del tiempo oficial.",
+      "rel": "Continúa AlphaProof, pero cambia pruebas formalizadas por soluciones de extremo a extremo evaluadas por los jueces de la olimpiada."
+    },
+    {
+      "id": "aardvark",
+      "cat": "SIM",
+      "year": 2025,
+      "label": "Aardvark Weather",
+      "desc": "Aardvark Weather demuestra en Nature una predicción meteorológica basada en aprendizaje que transforma observaciones en pronósticos globales y locales sin depender de la cadena numérica convencional durante el despliegue.",
+      "rel": "Setenta y cinco años después de ENIAC, la IA aprende de extremo a extremo una cadena científica antes compuesta por múltiples modelos y supercomputadores."
+    },
+    {
+      "id": "alphaGenome",
+      "cat": "IA",
+      "year": 2026,
+      "label": "AlphaGenome",
+      "desc": "AlphaGenome, presentado en 2025 y publicado en Nature en 2026, predice miles de señales regulatorias y efectos de variantes a partir de secuencias de ADN de hasta un millón de pares de bases.",
+      "rel": "Amplía la IA para biología desde estructuras de proteínas hacia regulación genética y conecta datos genómicos, modelos de secuencia y validación experimental."
+    },
+    {
+      "id": "alphaEvolve",
+      "cat": "ALG",
+      "year": 2025,
+      "label": "AlphaEvolve · descubrimiento algorítmico",
+      "desc": "Google DeepMind presenta AlphaEvolve, un agente evolutivo que combina modelos de lenguaje, generación de código y evaluadores automáticos para buscar y optimizar algoritmos.",
+      "rel": "Candidato provisional documentado por un white paper: extiende los agentes de programación desde ejecutar tareas hacia descubrir procedimientos verificables."
     }
   ],
   "edges": [
@@ -3559,6 +3663,156 @@
       "a": "alphafold",
       "b": "nobel2024",
       "t": "bridges"
+    },
+    {
+      "a": "shannon48",
+      "b": "wienerCybernetics",
+      "t": "parallel"
+    },
+    {
+      "a": "mcp",
+      "b": "hebb",
+      "t": "continues"
+    },
+    {
+      "a": "wienerCybernetics",
+      "b": "turtles",
+      "t": "enables"
+    },
+    {
+      "a": "wienerCybernetics",
+      "b": "bellmanMDP",
+      "t": "bridges"
+    },
+    {
+      "a": "hebb",
+      "b": "perceptron",
+      "t": "enables"
+    },
+    {
+      "a": "turochamp",
+      "b": "samuelCheckers",
+      "t": "continues"
+    },
+    {
+      "a": "minimax",
+      "b": "samuelCheckers",
+      "t": "enables"
+    },
+    {
+      "a": "samuelCheckers",
+      "b": "deepblue",
+      "t": "continues"
+    },
+    {
+      "a": "bellmanMDP",
+      "b": "qlearning",
+      "t": "enables"
+    },
+    {
+      "a": "bellmanMDP",
+      "b": "alphago",
+      "t": "bridges"
+    },
+    {
+      "a": "perceptron",
+      "b": "neocognitron",
+      "t": "continues"
+    },
+    {
+      "a": "neocognitron",
+      "b": "lenet",
+      "t": "continues"
+    },
+    {
+      "a": "expertSys",
+      "b": "bayesNets",
+      "t": "bridges"
+    },
+    {
+      "a": "bayesNets",
+      "b": "slam",
+      "t": "parallel"
+    },
+    {
+      "a": "qlearning",
+      "b": "alphago",
+      "t": "bridges"
+    },
+    {
+      "a": "winter2",
+      "b": "svm",
+      "t": "bridges"
+    },
+    {
+      "a": "svm",
+      "b": "dbn",
+      "t": "bridges"
+    },
+    {
+      "a": "backprop",
+      "b": "lstm",
+      "t": "continues"
+    },
+    {
+      "a": "lstm",
+      "b": "transformer",
+      "t": "bridges"
+    },
+    {
+      "a": "alphaproof",
+      "b": "geminiIMO",
+      "t": "continues"
+    },
+    {
+      "a": "o1",
+      "b": "geminiIMO",
+      "t": "bridges"
+    },
+    {
+      "a": "enWeather",
+      "b": "aardvark",
+      "t": "continues"
+    },
+    {
+      "a": "cfd",
+      "b": "aardvark",
+      "t": "bridges"
+    },
+    {
+      "a": "worldModels",
+      "b": "aardvark",
+      "t": "parallel"
+    },
+    {
+      "a": "blast",
+      "b": "alphaGenome",
+      "t": "bridges"
+    },
+    {
+      "a": "alphafold",
+      "b": "alphaGenome",
+      "t": "bridges"
+    },
+    {
+      "a": "transformer",
+      "b": "alphaGenome",
+      "t": "enables"
+    },
+    {
+      "a": "algAgents",
+      "b": "alphaEvolve",
+      "t": "continues"
+    },
+    {
+      "a": "codingAgents",
+      "b": "alphaEvolve",
+      "t": "bridges"
+    },
+    {
+      "a": "attentionAlg",
+      "b": "alphaEvolve",
+      "t": "enables"
     }
   ]
 }

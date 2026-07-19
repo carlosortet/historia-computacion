@@ -1,17 +1,17 @@
 ---
 columna: SIMULACION
 cat: SIM
-nodos_cubiertos: 11
+nodos_cubiertos: 12
 periodo: 1947 → 2027
 ---
 
 # SIMULACIÓN · Del dado de von Neumann al mundo sintético
 
-> Desde la primera predicción meteorológica numérica hasta los modelos generativos que aprenden física al ver vídeos del mundo real: la simulación pasa de programarse a aprenderse.
+> Desde la primera predicción meteorológica numérica hasta los modelos que aprenden a pronosticar a partir de observaciones: la simulación pasa de programarse por completo a combinar ecuaciones, datos y aprendizaje.
 
 ## El arco
 
-La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar problemas que no tienen una solución analítica manejable. En ocho décadas recorre meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en ingeniería aeronáutica, física en tiempo real para videojuegos, gemelos digitales industriales y modelos generativos que proponen escenarios aprendidos de datos. Estos últimos no sustituyen una simulación científica validada: amplían el repertorio, con fidelidad y causalidad todavía limitadas. El patrón: cuando aumenta la potencia de cómputo, nuevos fenómenos pasan de “imposibles de simular” a “simulables en tiempo útil”.
+La simulación como disciplina computacional nace en el Manhattan Project con Monte Carlo: usar la aleatoriedad para aproximar problemas que no tienen una solución analítica manejable. En ocho décadas recorre meteorología (1950), diseño de circuitos (1973), dinámica de fluidos en ingeniería aeronáutica, física en tiempo real para videojuegos, gemelos digitales industriales y modelos aprendidos de datos. Aardvark Weather (2025) cierra aquí un arco preciso: de una previsión de 24 horas que ocupaba 24 horas de ENIAC a un sistema de aprendizaje que transforma observaciones en pronósticos globales y locales. Estos modelos no invalidan la simulación científica ni su verificación: cambian la composición de la cadena y abren nuevas preguntas sobre generalización, trazabilidad y operación. El patrón: cuando mejoran el cómputo y los métodos, nuevos fenómenos pasan de “imposibles de simular” a “simulables en tiempo útil”.
 
 ## La cadena
 
@@ -113,6 +113,16 @@ La transición conceptual no sustituye la simulación numérica: añade modelos 
 
 ---
 
+### 2025 · Aardvark Weather — Allen, Markou y equipo
+
+**Aardvark Weather**, publicado en *Nature* el 20 de marzo de 2025, integra en un único sistema de aprendizaje tareas que la predicción meteorológica convencional distribuye entre asimilación de observaciones, modelos numéricos y posprocesado. El trabajo transforma observaciones en pronósticos globales y locales y demuestra predicciones locales útiles de hasta diez días en las variables evaluadas.
+
+La novedad no equivale a haber sustituido toda la meteorología operacional. El artículo presenta un sistema de investigación, con evaluaciones y dominios concretos; desplegar una predicción pública exige además calibración, vigilancia de extremos, infraestructura y responsabilidad institucional. Su importancia histórica reside en mostrar que una cadena científica construida durante setenta y cinco años puede reformularse de extremo a extremo mediante aprendizaje.
+
+**Conduce a:** sistemas híbridos de previsión científica · **Depende de:** Weather/ENIAC (1950), CFD industrial (1989) y World Models (2024) en paralelo metodológico
+
+---
+
 ### 2025 · NVIDIA Cosmos — NVIDIA
 
 **NVIDIA** anuncia Cosmos en CES (6 ene 2025): una plataforma de modelos fundacionales de mundo, tokenizadores, filtros de seguridad y preparación acelerada de vídeo para desarrollar robots y vehículos autónomos. Sus modelos pueden generar o transformar vídeo condicionado por texto, imágenes y controles.
@@ -146,6 +156,7 @@ La cautela es parte del argumento. Sora genera vídeo, AlphaFold predice estruct
 | 1973 | Donald Pederson | Creó SPICE, simulación de circuitos | UC Berkeley |
 | 2002 | Stephen Wolfram | A New Kind of Science, autómatas y complejidad | Wolfram Research |
 | 2008 | Erwin Coumans | Bullet Physics (open source) | Sony / Google |
+| 2025 | Anna Allen, Stratis Markou y Richard Turner | Aardvark Weather, predicción aprendida de extremo a extremo | University of Cambridge / Alan Turing Institute |
 
 ## Cross-column dependencies
 
@@ -164,6 +175,7 @@ Lo que esta columna **aporta** a otras columnas:
 - ↘ De NVIDIA Cosmos (2025) → habilita [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] (datos sintéticos a escala)
 - ↘ De Foundation Simulation (2027) → paralelo con [[08_ROBOTICA#2027 · Robot FM cross-embodiment (esp.)]] (misma frontera)
 - ↘ De PhysX/Bullet → motores de juego como infraestructura de simulación física general
+- ↘ De Aardvark Weather (2025) → caso de estudio para [[11_IA]] sobre sistemas científicos de extremo a extremo
 
 ## Lectura siguiente
 
@@ -173,4 +185,4 @@ Lo que esta columna **aporta** a otras columnas:
 
 ## Fuente
 
-Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html
+Datos extraídos del grafo interactivo en https://zoopa.es/files/historia-computacion-hitos-20260423.html y contrastados en `data/research/ai-history-crosscheck-20260719.md`.

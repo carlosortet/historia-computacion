@@ -1,13 +1,13 @@
 ---
 titulo: Narrativas de la Historia de la Computación · Índice
 fecha_creacion: 2026-04-26
-fecha_actualizacion: 2026-07-18
+fecha_actualizacion: 2026-07-19
 autor: Carlos Ortet
 tipo: knowledge / índice de ensayos narrativos
 companion_html: ../historia-computacion-hitos.html
 companion_md: ../historia-computacion-hitos.md
-total_nodos: 226
-total_aristas: 350
+total_nodos: 239
+total_aristas: 380
 total_archivos: 16
 periodo: 1642 → 2027
 licencia: CC BY-SA 4.0
@@ -15,11 +15,11 @@ licencia: CC BY-SA 4.0
 
 # Narrativas de la Historia de la Computación
 
-> 15 ensayos narrativos · uno por columna del grafo · 226 hitos documentados · de Pascal (1642) a Vera Rubin Ultra (2027)
+> 15 ensayos narrativos · uno por columna del grafo · 239 hitos documentados · de Pascal (1642) a Vera Rubin Ultra (2027)
 
 ## El proyecto
 
-Existe una [línea temporal interactiva](https://zoopa.es/files/historia-computacion-hitos-20260423.html) con 226 hitos y 350 relaciones tipificadas que recorre la historia de la computación. Sirve para navegar visualmente. Pero el grafo no cuenta una historia por sí solo: la insinúa.
+Existe una [línea temporal interactiva](https://zoopa.es/files/historia-computacion-hitos-20260423.html) con 239 hitos y 380 relaciones tipificadas que recorre la historia de la computación. Sirve para navegar visualmente. Pero el grafo no cuenta una historia por sí solo: la insinúa.
 
 Este directorio contiene la versión narrativa: 15 ensayos en markdown, uno por cada columna temática del grafo. Cada ensayo recorre su cadena causal en orden cronológico, conectando personas, fechas, contextos y consecuencias. Pueden leerse independientemente o como un todo.
 
@@ -29,7 +29,7 @@ Este directorio contiene la versión narrativa: 15 ensayos en markdown, uno por 
 narrativas-historia-computacion/
 ├── 00_INDICE.md             ← estás aquí
 ├── 01_LOGICA.md             ← Boole → Lean 4
-├── 02_ALGORITMOS.md         ← Minimax → A* + STRIPS → Agentic
+├── 02_ALGORITMOS.md         ← Minimax + Bellman → A* + STRIPS → AlphaEvolve
 ├── 03_ARQUITECTURA.md       ← Babbage → autómatas autoreplicantes
 ├── 04_ELECTRONICA.md        ← Z3 → Project Silica
 ├── 05_SOFTWARE.md           ← Hopper → coding agents
@@ -38,7 +38,7 @@ narrativas-historia-computacion/
 ├── 08_ROBOTICA.md           ← Tortugas de Grey Walter → Stanley → Foundation Models
 ├── 09_INTERNET.md           ← ARPANET → Edge + Web3
 ├── 10_DATA.md               ← Codd → agentic memory
-├── 11_IA.md                 ← McCulloch-Pitts → Opus 4.7
+├── 11_IA.md                 ← McCulloch-Pitts + cibernética → AlphaGenome
 ├── 12_PARALELISMO.md        ← GeForce 256 → Vera Rubin Ultra
 ├── 13_CUANTICA.md           ← Benioff → Cockatoo
 ├── 14_SUPERCOMPUTACION.md   ← Cray-1 → JUPITER
@@ -49,13 +49,13 @@ narrativas-historia-computacion/
 
 ### 1. [[01_LOGICA|LÓGICA]] · Del razonamiento al código
 
-Cómo se descubrió que el pensamiento podía reducirse a operaciones formales. **Boole** (1847) algebraiza la lógica. **Frege** (1879) la cuantifica. **Gödel** (1931) marca sus límites. **Turing** (1936) la mecaniza. **Shannon** (1937) la convierte en circuito. Hoy: **Lean 4** verifica matemáticas formalmente y **AlphaProof** (2024) demuestra teoremas con IA.
+Cómo se descubrió que el pensamiento podía reducirse a operaciones formales. **Boole** (1847) algebraiza la lógica. **Frege** (1879) la cuantifica. **Gödel** (1931) marca sus límites. **Turing** (1936) la mecaniza. **Shannon** (1937) la convierte en circuito. Hoy: **Lean 4** verifica matemáticas, **AlphaProof** (2024) trabaja con prueba formal y **Gemini Deep Think** (2025) resuelve problemas olímpicos en lenguaje natural bajo evaluación humana.
 
 > Sin esta cadena no existe ni un transistor digital ni una línea de código.
 
 ### 2. [[02_ALGORITMOS|ALGORITMOS]] · Los pasos para resolver
 
-De la teoría de juegos de **von Neumann** (1928) a los algoritmos de búsqueda y planificación que dieron autonomía a Shakey: **Dijkstra** (1959), **A\*** (1968) y **STRIPS** (1971). La cadena continúa por la criptografía (**RSA**, 1977), los pilares del cloud (**MapReduce**, 2004), **Attention** (2017) y los algoritmos agénticos (2024), que orquestan acciones además de respuestas.
+De la teoría de juegos de **von Neumann** (1928) y la decisión secuencial de **Bellman** (1957) a los algoritmos de búsqueda y planificación que dieron autonomía a Shakey: **Dijkstra** (1959), **A\*** (1968) y **STRIPS** (1971). La cadena continúa por la criptografía (**RSA**, 1977), los pilares del cloud (**MapReduce**, 2004), **Attention** (2017), los algoritmos agénticos (2024) y **AlphaEvolve** (2025), conservado como resultado provisional mientras madura su evidencia.
 
 > Cada salto de algoritmo es un salto de lo que un ordenador puede *hacer útilmente*.
 
@@ -109,7 +109,7 @@ Las tortugas **ELMER y ELSIE** de Grey Walter (1948–49) muestran conducta aut�
 
 ### 11. [[11_IA|IA]] · La cadena más larga
 
-Más de 80 años de avances y retrocesos. **McCulloch-Pitts** (1943) formalizan la neurona; **Turochamp** (1948), el test de **Turing** (1950) y **Logic Theorist** (1955–56) anticipan distintas vías. **Dartmouth** (1956) da nombre al campo; **DENDRAL** (1965) inaugura los sistemas expertos y **ELIZA** (1964–66) revela nuestra tendencia a antropomorfizar. El informe **Lighthill** (1973) ayuda a explicar el primer invierno y el colapso del mercado experto (1987) el segundo. Después llegan **backprop** (1986), **Deep Blue** (1997), **Watson** (2011), **AlexNet** (2012), **AlphaGo** (2016), **Transformer** (2017), **ChatGPT** (2022), el doble reconocimiento Nobel en Física y Química (2024) y **Claude Opus 4.7** (2026).
+Más de 80 años de avances y retrocesos. **McCulloch-Pitts** (1943), la **cibernética** de Wiener (1948) y **Hebb** (1949) abren tradiciones que conviven con la IA simbólica bautizada en Dartmouth. **Samuel** muestra aprendizaje en juegos; **Neocognitron**, las redes bayesianas, **Q-learning**, las SVM y **LSTM** explican por qué el campo no se detuvo durante sus inviernos. Después llegan **AlexNet** (2012), **AlphaGo** (2016), **Transformer** (2017), **ChatGPT** (2022), el reconocimiento Nobel de 2024 y **AlphaGenome** (2026). La historia deja de ser un duelo entre símbolos y redes para mostrar una ecología de métodos.
 
 > 80 años de altibajos hasta que la economía y el cómputo alinearon. Hoy define la frontera.
 
@@ -133,7 +133,7 @@ Más de 80 años de avances y retrocesos. **McCulloch-Pitts** (1943) formalizan 
 
 ### 15. [[15_SIMULACION|SIMULACIÓN]] · Modelar la realidad
 
-**Monte Carlo** (Ulam y von Neumann, 1947), meteorología en ENIAC (1950), **SPICE** (1973), CFD industrial, motores físicos y **Omniverse** trazan la tradición de simulación programada. **Sora** y **Genie** (2024) añaden entornos generados a partir de datos, con limitaciones físicas explícitas. **NVIDIA Cosmos** (2025) amplía datos sintéticos para IA física y complementa los simuladores. “Foundation simulation” (2027) se conserva como hipótesis editorial de orquestación, no como modelo universal anunciado.
+**Monte Carlo** (Ulam y von Neumann, 1947), meteorología en ENIAC (1950), **SPICE** (1973), CFD industrial, motores físicos y **Omniverse** trazan la tradición de simulación programada. **Sora** y **Genie** (2024) añaden entornos generados a partir de datos. **Aardvark Weather** (2025) transforma observaciones en pronósticos globales y locales mediante aprendizaje, mientras **NVIDIA Cosmos** amplía datos sintéticos para IA física. “Foundation simulation” (2027) se conserva como hipótesis editorial de orquestación, no como modelo universal anunciado.
 
 > La simulación es la inversa del cómputo: en vez de procesar el mundo, lo crea. Es el futuro del entrenamiento de IA y robots.
 
@@ -194,6 +194,7 @@ Las "autopistas" cross-column principales:
 |---|---|---|
 | **v1.0** | 2026-04-26 | Generación inicial · 15 narrativas + índice |
 | **v1.1** | 2026-07-18 | Auditoría IA · 226 nodos · 350 relaciones · nuevos hitos, fuentes y cautelas editoriales |
+| **v1.2** | 2026-07-19 | Contraste ampliado · 239 nodos · 380 relaciones · fundamentos, ciencia reciente y eje sociotécnico |
 
 ## Mantenimiento
 

@@ -1,7 +1,7 @@
 ---
 titulo: One-pager · El Hilo Invisible de la IA
 fecha_creacion: 2026-04-28
-fecha_actualizacion: 2026-07-18
+fecha_actualizacion: 2026-07-19
 autor: Carlos Ortet
 empresa: Zoopa · 498 Advance
 tipo: one-pager editorial
@@ -24,7 +24,7 @@ tags:
 
 En 1847, George Boole intentó convertir el razonamiento en álgebra. **Noventa años después**, Claude Shannon, estudiante de máster de 21 años en el MIT, mostró que esa lógica podía describir circuitos de relés. Una idea del siglo XIX se convirtió en lenguaje de la ingeniería digital.
 
-**El Hilo Invisible de la IA** recorre, mediante **226 hitos, 350 relaciones tipificadas y 222 referencias**, la historia colectiva que conduce a la IA actual. No empieza en 2022: conecta casi cuatro siglos de lógica, electrónica, software, datos, robótica e instituciones.
+**El Hilo Invisible de la IA** recorre, mediante **239 hitos, 380 relaciones tipificadas y 241 referencias**, la historia colectiva que conduce a la IA actual. No empieza en 2022: conecta casi cuatro siglos de lógica, electrónica, software, datos, robótica e instituciones.
 
 ## La tesis
 
@@ -36,9 +36,9 @@ En 1847, George Boole intentó convertir el razonamiento en álgebra. **Noventa 
 
 Mentes separadas por siglos, océanos y disciplinas, persiguiendo preguntas casi siempre equivocadas, terminaron tejiendo —sin saberlo— la inteligencia artificial que hoy transforma el mundo.
 
-Si Boole no hubiera intentado leer la mente de Dios, no habría transistor. Si Pitts no hubiera huido de casa a los 15 años, no habría redes neuronales. Si Shannon no hubiera leído a Boole noventa años después, todo se habría detenido ahí.
+Boole no podía anticipar los circuitos digitales; Wiener no fundó la cibernética pensando en robots domésticos; las GPU no se diseñaron para entrenar redes profundas. Los avances se acumulan colectivamente, pero dependen de decisiones sobre financiación, apertura, datos y poder.
 
-El Hilo Invisible no es una tesis, es una observación: cada vez que la humanidad ha avanzado de verdad, ha sido **por accidente, colectivamente, persiguiendo otra cosa**.
+El Hilo Invisible convierte esa observación en una tesis contrastable: **el progreso técnico es una red humana, no una secuencia inevitable de genios y productos**.
 
 Un hilo que no se teje en los nombres, sino entre ellos: una única conversación de la especie, sostenida durante casi cuatro siglos sin saberlo. **Reconocerla puede cambiar lo que viene.**
 
@@ -58,6 +58,7 @@ Un hilo que no se teje en los nombres, sino entre ellos: una única conversació
 - **Vacío editorial**: entre las grandes historias pre-IA, los manuales prácticos y las síntesis breves recientes, falta una narrativa coral con grafo y datos abiertos
 - **Tesis cultural relevante**: sustituye el mito del genio aislado por redes de colaboración comprobables
 - **Vocación duradera**: explica la infraestructura histórica detrás de productos que cambian cada pocos meses
+- **Perspectiva sociotécnica**: integra evaluación, procedencia de datos y regulación mediante Gender Shades, Datasheets y el Reglamento europeo de IA
 
 ## El delta vs competencia
 
@@ -75,7 +76,7 @@ Un hilo que no se teje en los nombres, sino entre ellos: una única conversació
 
 ## Activos ya construidos · diferenciador clave
 
-✓ **[Página interactiva en vivo](https://zoopa.es/files/historia-computacion-hitos-20260423.html)** · 226 hitos · 350 relaciones · 16 narrativas · 222 referencias · diseño IBM × Silicon Graphics
+✓ **[Página interactiva en vivo](https://zoopa.es/files/historia-computacion-hitos-20260423.html)** · 239 hitos · 380 relaciones · 16 narrativas · 241 referencias · diseño IBM × Silicon Graphics
 ✓ **[Repo open-source GitHub](https://github.com/carlosortet/historia-computacion)** CC BY-SA 4.0
 ✓ Responsive y navegable por teclado · auditoría WCAG formal pendiente
 ✓ Investigación, estructura y material narrativo de base ya disponibles

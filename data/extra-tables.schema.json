@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "El Hilo Invisible — tablas editoriales complementarias",
+  "type": "object",
+  "required": ["version", "description", "tables"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "tables": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": ["id", "sectionId", "order", "summary", "columns", "rows"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]+$" },
+          "sectionId": { "type": "string", "pattern": "^sec-[a-z][a-z0-9-]+$" },
+          "order": { "type": "integer", "minimum": 16, "maximum": 22 },
+          "summary": { "type": "string", "minLength": 1 },
+          "columns": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "$ref": "#/$defs/column" }
+          },
+          "rows": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/row" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "column": {
+      "type": "object",
+      "required": ["key", "label"],
+      "additionalProperties": false,
+      "properties": {
+        "key": { "enum": ["year", "milestone", "contribution", "relationship"] },
+        "label": { "type": "string", "minLength": 1 }
+      }
+    },
+    "row": {
+      "type": "object",
+      "required": ["year", "milestone", "contribution", "relationship"],
+      "additionalProperties": false,
+      "properties": {
+        "year": { "type": "string", "minLength": 1 },
+        "milestone": { "type": "string", "minLength": 1 },
+        "contribution": { "type": "string", "minLength": 1 },
+        "relationship": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -1,22 +1,18 @@
 # Prólogo
 
-## Una cocina de Chicago, 1943
+## Chicago, 1943: una neurona hecha de lógica
 
 ---
 
-Walter Pitts tenía veinte años aquel mes de marzo. Dormía en el salón de los McCulloch, una casa modesta en el lado norte de Chicago, sobre un sofá que le quedaba corto y que la familia le había cedido sin pedir explicaciones. No las pidieron porque ya las tenían: Pitts había aparecido un par de años antes en la puerta de Warren McCulloch huyendo —de su padre, de Detroit, de algo que nunca terminó de contar—, y McCulloch, neurofisiólogo y poeta, padre de cuatro hijos y profesor en la universidad, lo había dejado entrar.
+En 1943, el neurofisiólogo **Warren McCulloch** y el joven matemático autodidacta **Walter Pitts** publicaron un artículo que adquiriría una influencia duradera: *A Logical Calculus of the Ideas Immanent in Nervous Activity*. El trabajo nació en el entorno intelectual de Chicago donde neurofisiología, lógica y biofísica matemática empezaban a compartir preguntas.
 
-Pitts era extraño. Hablaba poco. Leía con una intensidad que parecía dolerle. A los doce años, escondido tres días en una biblioteca pública para escapar de unos chicos que le pegaban, había leído los tres volúmenes de los *Principia Mathematica* de Bertrand Russell y le había escrito una carta señalándole errores. Russell le contestó. Le ofreció una plaza en Cambridge. Pitts no fue: no tenía cómo ir. Cuatro años más tarde, sin haber pisado nunca un instituto, se presentó solo en la Universidad de Chicago, asistió a clases sin estar matriculado, y un día Rudolf Carnap —uno de los lógicos más importantes del siglo— le encontró en su despacho y se quedó hablando con él toda la tarde. Carnap intentó que la universidad le contratara. No lo consiguió. Pitts seguía durmiendo en la calle.
+McCulloch y Pitts propusieron idealizar las neuronas como unidades binarias —disparar o no disparar— y estudiar redes de esas unidades mediante el cálculo proposicional. La simplificación era extrema y no describía toda la biología de una neurona. Precisamente por eso resultaba fértil: convertía una pregunta sobre el sistema nervioso en otra sobre lo que una red formal podía computar.
 
-Entonces apareció McCulloch.
-
-Esa primavera de 1943, Pitts y McCulloch terminaban de escribir un artículo que adquiriría una influencia duradera. El artículo se titulaba *A Logical Calculus of the Ideas Immanent in Nervous Activity* y proponía que las neuronas podían idealizarse como unidades lógicas binarias —disparar o no disparar— y que redes de esas unidades podían representar operaciones del cálculo proposicional.
-
-Lo enviaron al *Bulletin of Mathematical Biophysics*, una revista oscura, de tirada modesta, que casi nadie leía fuera del círculo de la biofísica matemática. Lo aceptaron. El artículo se publicó ese mismo año.
+El artículo apareció ese mismo año en el *Bulletin of Mathematical Biophysics*, una revista especializada en el cruce que lo había hecho posible.
 
 Ochenta y tres años después, el artículo ocupa un lugar reconocible en la genealogía de las redes neuronales. No contiene el aprendizaje profundo actual ni conduce a él por una sola línea, pero ayuda a establecer una idea decisiva: una red de unidades simples puede estudiarse como un sistema de cómputo.
 
-McCulloch, el psiquiatra-poeta de cuarenta y cinco años. Pitts, el chico sin techo de veinte. Sin saberlo. Sin proponérselo. Sin imaginar siquiera que existiría algo parecido a un ordenador personal, no digamos a internet o a un teléfono móvil.
+McCulloch y Pitts no podían imaginar un ordenador personal, internet o un teléfono móvil. Tampoco estaban escribiendo un plano del aprendizaje profundo. Estaban construyendo un puente conceptual entre disciplinas, uno que otros transformarían durante décadas.
 
 ---
 
@@ -24,7 +20,7 @@ Si te detienes a pensarlo, hay algo en esta historia que no encaja.
 
 Estamos acostumbrados a contarnos el progreso como si fuera obra de visionarios: gente que vio el futuro antes que nadie y se puso a construirlo. Edison vio la electricidad doméstica. Ford vio el coche para todos. Jobs vio el smartphone. Todos los relatos importantes de la innovación tienen, al final, un héroe con un plan.
 
-Pero McCulloch y Pitts no tenían ningún plan. Ni siquiera tenían ordenador. La palabra *computadora* aún se refería, en 1943, a las personas —generalmente mujeres— que hacían cálculos a mano para los proyectos científicos del esfuerzo bélico. McCulloch quería entender por qué la gente alucinaba. Pitts quería entender por qué la lógica funcionaba. Ninguno de los dos pensaba en máquinas pensantes. Estaban resolviendo problemas distintos. Estaban persiguiendo preguntas equivocadas. Y el resultado de aquellas preguntas equivocadas, ochenta años más tarde, está reorganizando la economía mundial.
+Pero McCulloch y Pitts no tenían un plan para construir la IA actual. Ni siquiera disponían de un ordenador electrónico de propósito general. La palabra *computadora* aún designaba también a las personas —muchas de ellas mujeres— que hacían cálculos para la ciencia y el esfuerzo bélico. McCulloch estudiaba el sistema nervioso; Pitts aportaba herramientas lógicas. Perseguían preguntas propias de su tiempo. Décadas de trabajo posterior convertirían parte de aquella abstracción en una genealogía técnica mucho más amplia.
 
 Esto no es una excepción. Es el patrón.
 
@@ -68,7 +64,7 @@ Lo que vas a leer no es un manual técnico de inteligencia artificial. Hay conce
 
 Y, sin embargo, juntas —separadas por siglos, océanos y disciplinas, persiguiendo preguntas propias— terminaron tejiendo parte de la infraestructura intelectual y material de la inteligencia artificial actual.
 
-Esa es la historia que tienes en las manos. La cuento después de reconstruirla pieza por pieza en un grafo abierto: 226 hitos documentados, 350 relaciones tipificadas y 222 referencias en la revisión de julio de 2026. No todas las conexiones tienen la misma fuerza; hacer visible esa diferencia forma parte del método.
+Esa es la historia que tienes en las manos. La cuento después de reconstruirla pieza por pieza en un grafo abierto: 239 hitos documentados, 380 relaciones tipificadas y 241 referencias en la revisión de julio de 2026. No todas las conexiones tienen la misma fuerza; hacer visible esa diferencia forma parte del método.
 
 Importa porque, si entendemos cómo se construyó esta tecnología, podemos dejar de verla como un objeto venido de fuera. Es trabajo humano acumulado y entrelazado, convertido en sistemas que también reflejan nuestras decisiones, datos y conflictos.
 
@@ -80,9 +76,7 @@ Reconocerlo —decidir mirarlo de frente— puede cambiar lo que viene.
 
 ---
 
-Walter Pitts y Warren McCulloch murieron en 1969. La trayectoria de Pitts quedó marcada por el aislamiento, el alcoholismo y la pérdida de buena parte de sus papeles; las reconstrucciones biográficas no permiten reducir ese final a una sola causa ni convertirlo en una moraleja limpia. Su trabajo conjunto, mientras tanto, siguió circulando y siendo reinterpretado.
-
-Pero allí, en aquella cocina del lado norte de Chicago, en el invierno frío de 1943, mientras el resto del mundo se mataba en una guerra y mientras los relojes marcaban una de las muchas horas insignificantes del siglo XX, los dos terminaron de escribir el artículo. Lo metieron en un sobre. Lo enviaron al correo. Y volvieron, supongo, a hacer la cena.
+Walter Pitts y Warren McCulloch murieron en 1969. Su trabajo conjunto siguió circulando y siendo reinterpretado. La escena que podemos documentar no necesita una cocina reconstruida ni un diálogo imaginado: está en las páginas del artículo, donde una neurona biológica se convierte, con todas las cautelas de una abstracción, en una unidad de cálculo.
 
 Esto es lo que viene a contarte este libro: cómo aquella colaboración, y muchas otras, repartidas entre centenares de personas, equipos e instituciones a lo largo de casi cuatro siglos, contribuyeron a escribir el capítulo actual de la inteligencia artificial.
 

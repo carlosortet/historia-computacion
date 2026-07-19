@@ -37,7 +37,7 @@
 
 | Fecha | Título | Anécdota central | Personajes | Imagen cabecera |
 |-------|--------|--------------------|------------|------------------|
-| **Mié 6 mayo** | *Una cocina de Chicago, 1943: el día en que la inteligencia artificial nació sin saberlo* | McCulloch + Pitts conviviendo en familia, paper publicado el mismo año que Bombay-Calcuta | McCulloch (45), Pitts (20), Rashevsky | Acuarela cocina años 40 (✅ ya generada) |
+| **Mié 6 mayo** | *Chicago, 1943: una neurona hecha de lógica* | Cruce documentado entre neurofisiología, lógica y biofísica matemática en el trabajo de McCulloch y Pitts | McCulloch, Pitts, Rashevsky | Manuscrito, pizarra lógica y archivo universitario |
 | **Mié 13 mayo** | *Boole en una colina de Yorkshire (90 años antes de ChatGPT)* | Boole, 17 años, idea visión, 90 años después Shannon la convierte en circuitos | Boole, Shannon, Wittgenstein | Joven en colina, luz divina |
 | **Mié 20 mayo** | *La polilla que entró en la historia: Grace Hopper y el primer "bug"* | 9 sept 1947, 15:45h, Hopper pega la polilla en el cuaderno con cinta adhesiva | Grace Hopper, Mark II Aiken | Cuaderno de bitácora con polilla |
 | **Mié 27 mayo** | *Ada Lovelace murió a los 36 años convencida de que nadie había entendido nada* | Carta final a su madre, "no me han comprendido", 100 años antes de ENIAC | Ada Lovelace, Babbage, Menabrea | Retrato dramático, pluma y manuscrito |
@@ -121,7 +121,7 @@
 
 | # | Capítulo | Eje | Origen material | Estado |
 |---|----------|-----|------------------|--------|
-| **Prólogo** | *Una cocina de Chicago, 1943* | Hook + tesis | Nuevo (basado en art. 6 mayo) | Por escribir |
+| **Prólogo** | *Chicago, 1943: una neurona hecha de lógica* | Hook + tesis | Nuevo (basado en art. 6 mayo) | Por escribir |
 | 1 | *El sueño de Pascal* | 1642-1837 / mecánica | Narrativa Col 1 | 70% listo |
 | 2 | *Babbage y la condesa que vio el futuro* | 1837-1900 / abstracción | Narrativa Col 2 | 80% listo |
 | 3 | *Boole, Frege, Russell: la lógica como motor* | 1854-1930 / lógica | Narrativa Col 3 | 75% listo |
@@ -139,7 +139,7 @@
 | 15 | *Robots, agentes, mundo físico* | 2024-2026 / encarnación | Narrativa Col 15 | 60% listo |
 | 16 | *El Hilo continúa* | Síntesis + futuro | Narrativa Col 16 + epílogo | 50% listo |
 | **Epílogo** | *Catalunya, los recomendadores, el azar* | Personal + cierre | Nuevo | Por escribir |
-| **Apéndices** | Cronología · 226 hitos · 350 relaciones · 222 referencias | Referencia | Extracto del grafo | Base estructurada disponible |
+| **Apéndices** | Cronología · 239 hitos · 380 relaciones · 241 referencias | Referencia | Extracto del grafo | Base estructurada disponible |
 
 ### Calendario de escritura original (mayo–15 julio · no vigente)
 
@@ -223,12 +223,12 @@
 
 #### Fase C · Escenas-cabecera (junio, 18 escenas)
 
-**Estilo:** acuarela narrativa-poética, 16:9, evocando el momento clave del capítulo (cocina 1943, café Bell Labs, demo Engelbart, etc.).
+**Estilo:** acuarela narrativa-poética, 16:9, evocando un momento documentable del capítulo (archivo de 1943, Bell Labs, demo Engelbart, etc.).
 
 #### Fase D · Lámina central + endpapers (junio-julio)
 
 **Lámina A2 desplegable:**
-- Mapa del Hilo Invisible: 226 hitos y 350 relaciones tipificadas
+- Mapa del Hilo Invisible: 239 hitos y 380 relaciones tipificadas
 - Cronología visual 1642-2026
 - Encargo a ilustrador profesional (briefing: "Joan Miró meets Edward Tufte meets Stefan Sagmeister")
 - Presupuesto estimado: 2.500-4.000€
@@ -306,7 +306,7 @@
 
 #### Pitch elevator (30 segundos)
 
-> "*El Hilo Invisible de la IA* cuenta casi cuatro siglos de computación como una historia coral. Un mapa abierto de 226 hitos, 350 relaciones y 222 referencias conecta a Pascal, Boole, Shannon, McCulloch, Pitts y cientos de equipos posteriores. La propuesta combina relato, una lámina desplegable y un companion interactivo que permite revisar cada conexión."
+> "*El Hilo Invisible de la IA* cuenta casi cuatro siglos de computación como una historia coral. Un mapa abierto de 239 hitos, 380 relaciones y 241 referencias conecta a Pascal, Boole, Shannon, McCulloch, Pitts y cientos de equipos posteriores. La propuesta combina relato, una lámina desplegable y un companion interactivo que permite revisar cada conexión."
 
 ### Escenario B · Híbrido / Auto-publicación de lujo (plan de contingencia)
 

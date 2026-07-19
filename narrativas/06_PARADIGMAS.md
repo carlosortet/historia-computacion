@@ -1,7 +1,7 @@
 ---
 columna: PARADIGMAS
 cat: POO
-nodos_cubiertos: 13
+nodos_cubiertos: 12
 periodo: 1967 → 2025
 ---
 
@@ -127,9 +127,9 @@ Ambos modernizan plataformas masivas sin romperlas: Swift convive con Objective-
 
 ---
 
-### 2024 · Algoritmos agénticos — múltiples autores
+## Puente transversal · Algoritmos agénticos (2024)
 
-ReAct (2022, **Shunyu Yao** et al., Princeton+Google) → Tree-of-Thoughts (2023, **Shunyu Yao** et al.) → MCTS sobre LLMs → tool use estructurado → planning con verificación. La IA vuelve a abrazar la búsqueda algorítmica clásica, pero con LLMs como heurística.
+Este pasaje no añade un hito de la categoría PARADIGMAS: remite al nodo canónico [[02_ALGORITMOS#2024 · Algoritmos agénticos]]. ReAct (2022, **Shunyu Yao** et al., Princeton+Google) → Tree-of-Thoughts (2023, **Shunyu Yao** et al.) → MCTS sobre LLMs → uso estructurado de herramientas → planificación con verificación. La IA vuelve a abrazar la búsqueda algorítmica clásica, pero con LLMs como heurística.
 
 No es una persona ni una empresa: es un patrón que emerge en paralelo en múltiples laboratorios. El resultado: agentes capaces de descomponer tareas, usar herramientas, verificar resultados e iterar. Base de Cursor, Claude Code, Devin.
 
